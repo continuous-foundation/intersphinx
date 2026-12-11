@@ -1,0 +1,3303 @@
+{
+ "project": "Python Packaging User Guide",
+ "version": "",
+ "entries": [
+  {
+   "name": "404",
+   "type": "std:doc",
+   "location": "404/",
+   "display": "Page not found",
+   "priority": -1
+  },
+  {
+   "name": "Binary Distribution",
+   "type": "std:term",
+   "location": "glossary/#term-Binary-Distribution",
+   "priority": -1
+  },
+  {
+   "name": "Build Backend",
+   "type": "std:term",
+   "location": "glossary/#term-Build-Backend",
+   "priority": -1
+  },
+  {
+   "name": "Build Frontend",
+   "type": "std:term",
+   "location": "glossary/#term-Build-Frontend",
+   "priority": -1
+  },
+  {
+   "name": "Built Distribution",
+   "type": "std:term",
+   "location": "glossary/#term-Built-Distribution",
+   "priority": -1
+  },
+  {
+   "name": "Built Metadata",
+   "type": "std:term",
+   "location": "glossary/#term-Built-Metadata",
+   "priority": -1
+  },
+  {
+   "name": "Core Metadata",
+   "type": "std:term",
+   "location": "glossary/#term-Core-Metadata",
+   "priority": -1
+  },
+  {
+   "name": "Core Metadata Field",
+   "type": "std:term",
+   "location": "glossary/#term-Core-Metadata-Field",
+   "priority": -1
+  },
+  {
+   "name": "Distribution Archive",
+   "type": "std:term",
+   "location": "glossary/#term-Distribution-Archive",
+   "priority": -1
+  },
+  {
+   "name": "Distribution Package",
+   "type": "std:term",
+   "location": "glossary/#term-Distribution-Package",
+   "priority": -1
+  },
+  {
+   "name": "Egg",
+   "type": "std:term",
+   "location": "glossary/#term-Egg",
+   "priority": -1
+  },
+  {
+   "name": "Extension Module",
+   "type": "std:term",
+   "location": "glossary/#term-Extension-Module",
+   "priority": -1
+  },
+  {
+   "name": "Import Package",
+   "type": "std:term",
+   "location": "glossary/#term-Import-Package",
+   "priority": -1
+  },
+  {
+   "name": "Installed Project",
+   "type": "std:term",
+   "location": "glossary/#term-Installed-Project",
+   "priority": -1
+  },
+  {
+   "name": "Known Good Set (KGS)",
+   "type": "std:term",
+   "location": "glossary/#term-Known-Good-Set-KGS",
+   "priority": -1
+  },
+  {
+   "name": "License Classifier",
+   "type": "std:term",
+   "location": "glossary/#term-License-Classifier",
+   "priority": -1
+  },
+  {
+   "name": "License Directory",
+   "type": "std:term",
+   "location": "glossary/#term-License-Directory",
+   "priority": -1
+  },
+  {
+   "name": "License Expression",
+   "type": "std:term",
+   "location": "glossary/#term-License-Expression",
+   "priority": -1
+  },
+  {
+   "name": "License Identifier",
+   "type": "std:term",
+   "location": "glossary/#term-License-Identifier",
+   "priority": -1
+  },
+  {
+   "name": "Module",
+   "type": "std:term",
+   "location": "glossary/#term-Module",
+   "priority": -1
+  },
+  {
+   "name": "Namespace Package",
+   "type": "std:term",
+   "location": "glossary/#term-Namespace-Package",
+   "priority": -1
+  },
+  {
+   "name": "Package Index",
+   "type": "std:term",
+   "location": "glossary/#term-Package-Index",
+   "priority": -1
+  },
+  {
+   "name": "Per Project Index",
+   "type": "std:term",
+   "location": "glossary/#term-Per-Project-Index",
+   "priority": -1
+  },
+  {
+   "name": "Project",
+   "type": "std:term",
+   "location": "glossary/#term-Project",
+   "priority": -1
+  },
+  {
+   "name": "Project Root Directory",
+   "type": "std:term",
+   "location": "glossary/#term-Project-Root-Directory",
+   "priority": -1
+  },
+  {
+   "name": "Project Source Metadata",
+   "type": "std:term",
+   "location": "glossary/#term-Project-Source-Metadata",
+   "priority": -1
+  },
+  {
+   "name": "Project Source Tree",
+   "type": "std:term",
+   "location": "glossary/#term-Project-Source-Tree",
+   "priority": -1
+  },
+  {
+   "name": "Pure Module",
+   "type": "std:term",
+   "location": "glossary/#term-Pure-Module",
+   "priority": -1
+  },
+  {
+   "name": "Pyproject Metadata",
+   "type": "std:term",
+   "location": "glossary/#term-Pyproject-Metadata",
+   "priority": -1
+  },
+  {
+   "name": "Pyproject Metadata Key",
+   "type": "std:term",
+   "location": "glossary/#term-Pyproject-Metadata-Key",
+   "priority": -1
+  },
+  {
+   "name": "Pyproject Metadata Subkey",
+   "type": "std:term",
+   "location": "glossary/#term-Pyproject-Metadata-Subkey",
+   "priority": -1
+  },
+  {
+   "name": "Python Package Index (PyPI)",
+   "type": "std:term",
+   "location": "glossary/#term-Python-Package-Index-PyPI",
+   "priority": -1
+  },
+  {
+   "name": "Python Packaging Authority (PyPA)",
+   "type": "std:term",
+   "location": "glossary/#term-Python-Packaging-Authority-PyPA",
+   "priority": -1
+  },
+  {
+   "name": "Release",
+   "type": "std:term",
+   "location": "glossary/#term-Release",
+   "priority": -1
+  },
+  {
+   "name": "Requirement",
+   "type": "std:term",
+   "location": "glossary/#term-Requirement",
+   "priority": -1
+  },
+  {
+   "name": "Requirement Specifier",
+   "type": "std:term",
+   "location": "glossary/#term-Requirement-Specifier",
+   "priority": -1
+  },
+  {
+   "name": "Requirements File",
+   "type": "std:term",
+   "location": "glossary/#term-Requirements-File",
+   "priority": -1
+  },
+  {
+   "name": "Root License Directory",
+   "type": "std:term",
+   "location": "glossary/#term-Root-License-Directory",
+   "priority": -1
+  },
+  {
+   "name": "SPDX Expression",
+   "type": "std:term",
+   "location": "glossary/#term-SPDX-Expression",
+   "priority": -1
+  },
+  {
+   "name": "SPDX Identifier",
+   "type": "std:term",
+   "location": "glossary/#term-SPDX-Identifier",
+   "priority": -1
+  },
+  {
+   "name": "Source Archive",
+   "type": "std:term",
+   "location": "glossary/#term-Source-Archive",
+   "priority": -1
+  },
+  {
+   "name": "Source Distribution (or \"sdist\")",
+   "type": "std:term",
+   "location": "glossary/#term-Source-Distribution-or-sdist",
+   "priority": -1
+  },
+  {
+   "name": "System Package",
+   "type": "std:term",
+   "location": "glossary/#term-System-Package",
+   "priority": -1
+  },
+  {
+   "name": "Version Specifier",
+   "type": "std:term",
+   "location": "glossary/#term-Version-Specifier",
+   "priority": -1
+  },
+  {
+   "name": "Virtual Environment",
+   "type": "std:term",
+   "location": "glossary/#term-Virtual-Environment",
+   "priority": -1
+  },
+  {
+   "name": "Wheel",
+   "type": "std:term",
+   "location": "glossary/#term-Wheel",
+   "priority": -1
+  },
+  {
+   "name": "Wheel Format",
+   "type": "std:term",
+   "location": "glossary/#term-Wheel-Format",
+   "priority": -1
+  },
+  {
+   "name": "Wheel Project",
+   "type": "std:term",
+   "location": "glossary/#term-Wheel-Project",
+   "priority": -1
+  },
+  {
+   "name": "Working Set",
+   "type": "std:term",
+   "location": "glossary/#term-Working-Set",
+   "priority": -1
+  },
+  {
+   "name": "aim-for-stable-releases",
+   "type": "std:label",
+   "location": "discussions/downstream-packaging/#aim-for-stable-releases",
+   "display": "Aim for stable releases",
+   "priority": -1
+  },
+  {
+   "name": "analyzing-pypi-package-downloads",
+   "type": "std:label",
+   "location": "guides/analyzing-pypi-package-downloads/#analyzing-pypi-package-downloads",
+   "display": "Analyzing PyPI package downloads",
+   "priority": -1
+  },
+  {
+   "name": "android",
+   "type": "std:label",
+   "location": "specifications/platform-compatibility-tags/#android",
+   "display": "Android",
+   "priority": -1
+  },
+  {
+   "name": "appendix",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#appendix",
+   "display": "Appendix: Data models for Transparency Log Entries",
+   "priority": -1
+  },
+  {
+   "name": "attestation-object",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#attestation-object",
+   "display": "Attestation objects",
+   "priority": -1
+  },
+  {
+   "name": "attestation-verification",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#attestation-verification",
+   "display": "Attestation verification",
+   "priority": -1
+  },
+  {
+   "name": "author-email-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#author-email-optional",
+   "display": "Author-email",
+   "priority": -1
+  },
+  {
+   "name": "author-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#author-optional",
+   "display": "Author",
+   "priority": -1
+  },
+  {
+   "name": "bandersnatch",
+   "type": "std:label",
+   "location": "key_projects/#bandersnatch",
+   "priority": -1
+  },
+  {
+   "name": "binary extensions",
+   "type": "std:label",
+   "location": "guides/packaging-binary-extensions/#binary-extensions",
+   "display": "Packaging binary extensions",
+   "priority": -1
+  },
+  {
+   "name": "binary-distribution-format",
+   "type": "std:label",
+   "location": "specifications/binary-distribution-format/#binary-distribution-format",
+   "display": "Wheel distribution format",
+   "priority": -1
+  },
+  {
+   "name": "binary-distribution-format-import-wheel",
+   "type": "std:label",
+   "location": "specifications/binary-distribution-format/#binary-distribution-format-import-wheel",
+   "display": "Is it possible to import Python code directly from a wheel file?",
+   "priority": -1
+  },
+  {
+   "name": "bringing-your-own-python",
+   "type": "std:label",
+   "location": "overview/#bringing-your-own-python",
+   "display": "Bringing your own Python executable",
+   "priority": -1
+  },
+  {
+   "name": "build",
+   "type": "std:label",
+   "location": "key_projects/#build",
+   "priority": -1
+  },
+  {
+   "name": "build system version handling",
+   "type": "std:label",
+   "location": "discussions/single-source-version/#build-system-version-handling",
+   "display": "Build System Version Handling",
+   "priority": -1
+  },
+  {
+   "name": "build-details",
+   "type": "std:label",
+   "location": "specifications/build-details/#build-details",
+   "display": "build-details.json",
+   "priority": -1
+  },
+  {
+   "name": "build-details-v1.0",
+   "type": "std:label",
+   "location": "specifications/build-details/v1.0/#build-details-v1-0",
+   "display": "build-details.json v1.0",
+   "priority": -1
+  },
+  {
+   "name": "buildout",
+   "type": "std:label",
+   "location": "key_projects/#buildout",
+   "priority": -1
+  },
+  {
+   "name": "changes-to-provenance-objects",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#changes-to-provenance-objects",
+   "display": "Changes to provenance objects",
+   "priority": -1
+  },
+  {
+   "name": "choosing a versioning scheme",
+   "type": "std:label",
+   "location": "discussions/versioning/#choosing-a-versioning-scheme",
+   "display": "Versioning",
+   "priority": -1
+  },
+  {
+   "name": "choosing-a-versioning-scheme",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#choosing-a-versioning-scheme",
+   "display": "Configuring your project",
+   "priority": -1
+  },
+  {
+   "name": "choosing-build-backend",
+   "type": "std:label",
+   "location": "tutorials/packaging-projects/#choosing-build-backend",
+   "display": "Choosing a build backend",
+   "priority": -1
+  },
+  {
+   "name": "cibuildwheel",
+   "type": "std:label",
+   "location": "key_projects/#cibuildwheel",
+   "priority": -1
+  },
+  {
+   "name": "classifiers",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#classifiers",
+   "priority": -1
+  },
+  {
+   "name": "conda",
+   "type": "std:label",
+   "location": "key_projects/#conda",
+   "priority": -1
+  },
+  {
+   "name": "configuring metadata",
+   "type": "std:label",
+   "location": "tutorials/packaging-projects/#configuring-metadata",
+   "display": "Configuring metadata",
+   "priority": -1
+  },
+  {
+   "name": "console_scripts",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#console-scripts",
+   "display": "Creating executable scripts",
+   "priority": -1
+  },
+  {
+   "name": "contribute",
+   "type": "std:doc",
+   "location": "contribute/",
+   "display": "Contribute to this guide",
+   "priority": -1
+  },
+  {
+   "name": "contributing_style_guide",
+   "type": "std:label",
+   "location": "contribute/#contributing-style-guide",
+   "display": "Style guide",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata",
+   "display": "Core metadata specifications",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-author",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-author",
+   "display": "Author",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-author-email",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-author-email",
+   "display": "Author-email",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-classifier",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-classifier",
+   "display": "Classifier (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-description",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-description",
+   "display": "Description",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-description-content-type",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-description-content-type",
+   "display": "Description-Content-Type",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-download-url",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-download-url",
+   "display": "Download-URL",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-dynamic",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-dynamic",
+   "display": "Dynamic (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-home-page",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-home-page",
+   "display": "Home-page",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-import-name",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-import-name",
+   "display": "Import-Name (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-import-namespace",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-import-namespace",
+   "display": "Import-Namespace (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-keywords",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-keywords",
+   "display": "Keywords",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-license",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-license",
+   "display": "License",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-license-expression",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-license-expression",
+   "display": "License-Expression",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-license-file",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-license-file",
+   "display": "License-File (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-maintainer",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-maintainer",
+   "display": "Maintainer",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-maintainer-email",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-maintainer-email",
+   "display": "Maintainer-email",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-metadata-version",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-metadata-version",
+   "display": "Metadata-Version",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-name",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-name",
+   "display": "Name",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-obsoletes-dist",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-obsoletes-dist",
+   "display": "Obsoletes-Dist (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-platform",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-platform",
+   "display": "Platform (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-project-url",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-project-url",
+   "display": "Project-URL (multiple-use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-provides-dist",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-provides-dist",
+   "display": "Provides-Dist (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-provides-extra",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-provides-extra",
+   "display": "Provides-Extra (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-requires-dist",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-requires-dist",
+   "display": "Requires-Dist (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-requires-external",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-requires-external",
+   "display": "Requires-External (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-requires-python",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-requires-python",
+   "display": "Requires-Python",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-summary",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-summary",
+   "display": "Summary",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-supported-platform",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-supported-platform",
+   "display": "Supported-Platform (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "core-metadata-version",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#core-metadata-version",
+   "display": "Version",
+   "priority": -1
+  },
+  {
+   "name": "cpython-stable-abi",
+   "type": "std:label",
+   "location": "guides/packaging-binary-extensions/#cpython-stable-abi",
+   "display": "ABI Compatibility",
+   "priority": -1
+  },
+  {
+   "name": "create-an-account",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#create-an-account",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "creating and using virtual environments",
+   "type": "std:label",
+   "location": "tutorials/installing-packages/#creating-and-using-virtual-environments",
+   "display": "Creating Virtual Environments",
+   "priority": -1
+  },
+  {
+   "name": "creating-command-line-tools",
+   "type": "std:label",
+   "location": "guides/creating-command-line-tools/#creating-command-line-tools",
+   "display": "Creating and packaging command-line tools",
+   "priority": -1
+  },
+  {
+   "name": "data files",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#data-files",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "debian-ubuntu",
+   "type": "std:label",
+   "location": "guides/installing-using-linux-tools/#debian-ubuntu",
+   "display": "Debian/Ubuntu and derivatives",
+   "priority": -1
+  },
+  {
+   "name": "declaring-project-metadata",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#declaring-project-metadata",
+   "display": "pyproject.toml specification",
+   "priority": -1
+  },
+  {
+   "name": "declaring-project-metadata-dynamic",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#declaring-project-metadata-dynamic",
+   "display": "dynamic",
+   "priority": -1
+  },
+  {
+   "name": "dependency-groups",
+   "type": "std:label",
+   "location": "specifications/dependency-groups/#dependency-groups",
+   "display": "Dependency Groups",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifier-history",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifier-history",
+   "display": "History",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers",
+   "display": "Dependency specifiers",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers-environment-marker-fields",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers-environment-marker-fields",
+   "display": "Defined environment marker fields",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers-environment-markers",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers-environment-markers",
+   "display": "Environment Markers",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers-extras",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers-extras",
+   "display": "Extras",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers-grammar",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers-grammar",
+   "display": "Complete Grammar",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers-names",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers-names",
+   "display": "Names",
+   "priority": -1
+  },
+  {
+   "name": "dependency-specifiers-versions",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#dependency-specifiers-versions",
+   "display": "Versions",
+   "priority": -1
+  },
+  {
+   "name": "depending-on-a-separate-ecosystem",
+   "type": "std:label",
+   "location": "overview/#depending-on-a-separate-ecosystem",
+   "display": "Depending on a separate software distribution ecosystem",
+   "priority": -1
+  },
+  {
+   "name": "description",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#description",
+   "priority": -1
+  },
+  {
+   "name": "description-content-type-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#description-content-type-optional",
+   "display": "Description-Content-Type",
+   "priority": -1
+  },
+  {
+   "name": "description-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#description-optional",
+   "display": "Description",
+   "priority": -1
+  },
+  {
+   "name": "devpi",
+   "type": "std:label",
+   "location": "key_projects/#devpi",
+   "priority": -1
+  },
+  {
+   "name": "direct-url",
+   "type": "std:label",
+   "location": "specifications/direct-url/#direct-url",
+   "display": "Recording the Direct URL Origin of installed distributions",
+   "priority": -1
+  },
+  {
+   "name": "direct-url-data-structure",
+   "type": "std:label",
+   "location": "specifications/direct-url-data-structure/#direct-url-data-structure",
+   "display": "Direct URL Data Structure",
+   "priority": -1
+  },
+  {
+   "name": "direct-url-data-structure-archive",
+   "type": "std:label",
+   "location": "specifications/direct-url-data-structure/#direct-url-data-structure-archive",
+   "display": "Archive URLs",
+   "priority": -1
+  },
+  {
+   "name": "direct-url-data-structure-local-directory",
+   "type": "std:label",
+   "location": "specifications/direct-url-data-structure/#direct-url-data-structure-local-directory",
+   "display": "Local directories",
+   "priority": -1
+  },
+  {
+   "name": "direct-url-data-structure-registered-vcs",
+   "type": "std:label",
+   "location": "specifications/direct-url-data-structure/#direct-url-data-structure-registered-vcs",
+   "display": "Registered VCS",
+   "priority": -1
+  },
+  {
+   "name": "direct-url-data-structure-subdirectories",
+   "type": "std:label",
+   "location": "specifications/direct-url-data-structure/#direct-url-data-structure-subdirectories",
+   "display": "Projects in subdirectories",
+   "priority": -1
+  },
+  {
+   "name": "direct-url-data-structure-vcs",
+   "type": "std:label",
+   "location": "specifications/direct-url-data-structure/#direct-url-data-structure-vcs",
+   "display": "VCS URLs",
+   "priority": -1
+  },
+  {
+   "name": "discussions/deploying-python-applications",
+   "type": "std:doc",
+   "location": "discussions/deploying-python-applications/",
+   "display": "Deploying Python applications",
+   "priority": -1
+  },
+  {
+   "name": "discussions/distribution-package-vs-import-package",
+   "type": "std:doc",
+   "location": "discussions/distribution-package-vs-import-package/",
+   "display": "Distribution package vs. import package",
+   "priority": -1
+  },
+  {
+   "name": "discussions/downstream-packaging",
+   "type": "std:doc",
+   "location": "discussions/downstream-packaging/",
+   "display": "Supporting downstream packaging",
+   "priority": -1
+  },
+  {
+   "name": "discussions/index",
+   "type": "std:doc",
+   "location": "discussions/",
+   "display": "Discussions",
+   "priority": -1
+  },
+  {
+   "name": "discussions/install-requires-vs-requirements",
+   "type": "std:doc",
+   "location": "discussions/install-requires-vs-requirements/",
+   "display": "install_requires vs requirements files",
+   "priority": -1
+  },
+  {
+   "name": "discussions/package-formats",
+   "type": "std:doc",
+   "location": "discussions/package-formats/",
+   "display": "Package Formats",
+   "priority": -1
+  },
+  {
+   "name": "discussions/setup-py-deprecated",
+   "type": "std:doc",
+   "location": "discussions/setup-py-deprecated/",
+   "display": "Is setup.py deprecated?",
+   "priority": -1
+  },
+  {
+   "name": "discussions/single-source-version",
+   "type": "std:doc",
+   "location": "discussions/single-source-version/",
+   "display": "Single-sourcing the Project Version",
+   "priority": -1
+  },
+  {
+   "name": "discussions/src-layout-vs-flat-layout",
+   "type": "std:doc",
+   "location": "discussions/src-layout-vs-flat-layout/",
+   "display": "src layout vs flat layout",
+   "priority": -1
+  },
+  {
+   "name": "discussions/versioning",
+   "type": "std:doc",
+   "location": "discussions/versioning/",
+   "display": "Versioning",
+   "priority": -1
+  },
+  {
+   "name": "dist-info-sbom-directory",
+   "type": "std:label",
+   "location": "specifications/binary-distribution-format/#dist-info-sbom-directory",
+   "display": "The .dist-info/sboms/ directory",
+   "priority": -1
+  },
+  {
+   "name": "distlib",
+   "type": "std:label",
+   "location": "key_projects/#distlib",
+   "priority": -1
+  },
+  {
+   "name": "distributing-packages",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#distributing-packages",
+   "display": "Packaging and distributing projects",
+   "priority": -1
+  },
+  {
+   "name": "distribution-package-vs-import-package",
+   "type": "std:label",
+   "location": "discussions/distribution-package-vs-import-package/#distribution-package-vs-import-package",
+   "display": "Distribution package vs. import package",
+   "priority": -1
+  },
+  {
+   "name": "distutils",
+   "type": "std:label",
+   "location": "key_projects/#distutils",
+   "priority": -1
+  },
+  {
+   "name": "downstream-packaging",
+   "type": "std:label",
+   "location": "discussions/downstream-packaging/#downstream-packaging",
+   "display": "Supporting downstream packaging",
+   "priority": -1
+  },
+  {
+   "name": "dropping support for older python versions",
+   "type": "std:label",
+   "location": "guides/dropping-older-python-versions/#dropping-support-for-older-python-versions",
+   "display": "Dropping support for older Python versions",
+   "priority": -1
+  },
+  {
+   "name": "dumb-pypi",
+   "type": "std:label",
+   "location": "key_projects/#dumb-pypi",
+   "priority": -1
+  },
+  {
+   "name": "egg-format",
+   "type": "std:label",
+   "location": "discussions/package-formats/#egg-format",
+   "display": "What about eggs?",
+   "priority": -1
+  },
+  {
+   "name": "enscons",
+   "type": "std:label",
+   "location": "key_projects/#enscons",
+   "priority": -1
+  },
+  {
+   "name": "ensurepip",
+   "type": "std:label",
+   "location": "key_projects/#ensurepip",
+   "priority": -1
+  },
+  {
+   "name": "entry-points",
+   "type": "std:label",
+   "location": "specifications/entry-points/#entry-points",
+   "display": "Entry points specification",
+   "priority": -1
+  },
+  {
+   "name": "environment-marker-fields",
+   "type": "std:label",
+   "location": "specifications/dependency-specifiers/#environment-marker-fields",
+   "display": "Defined environment marker fields",
+   "priority": -1
+  },
+  {
+   "name": "extension-module-tool-recommendations",
+   "type": "std:label",
+   "location": "guides/tool-recommendations/#extension-module-tool-recommendations",
+   "display": "Build backends for extension modules",
+   "priority": -1
+  },
+  {
+   "name": "externally-managed-environments",
+   "type": "std:label",
+   "location": "specifications/externally-managed-environments/#externally-managed-environments",
+   "display": "Externally Managed Environments",
+   "priority": -1
+  },
+  {
+   "name": "file-yanking",
+   "type": "std:label",
+   "location": "specifications/file-yanking/#file-yanking",
+   "display": "File Yanking",
+   "priority": -1
+  },
+  {
+   "name": "flit",
+   "type": "std:label",
+   "location": "key_projects/#flit",
+   "priority": -1
+  },
+  {
+   "name": "flow",
+   "type": "std:doc",
+   "location": "flow/",
+   "display": "The Packaging Flow",
+   "priority": -1
+  },
+  {
+   "name": "generating archives",
+   "type": "std:label",
+   "location": "tutorials/packaging-projects/#generating-archives",
+   "display": "Generating distribution archives",
+   "priority": -1
+  },
+  {
+   "name": "genindex",
+   "type": "std:label",
+   "location": "genindex/",
+   "display": "Index",
+   "priority": -1
+  },
+  {
+   "name": "glossary",
+   "type": "std:doc",
+   "location": "glossary/",
+   "display": "Glossary",
+   "priority": -1
+  },
+  {
+   "name": "guides/analyzing-pypi-package-downloads",
+   "type": "std:doc",
+   "location": "guides/analyzing-pypi-package-downloads/",
+   "display": "Analyzing PyPI package downloads",
+   "priority": -1
+  },
+  {
+   "name": "guides/creating-and-discovering-plugins",
+   "type": "std:doc",
+   "location": "guides/creating-and-discovering-plugins/",
+   "display": "Creating and discovering plugins",
+   "priority": -1
+  },
+  {
+   "name": "guides/creating-command-line-tools",
+   "type": "std:doc",
+   "location": "guides/creating-command-line-tools/",
+   "display": "Creating and packaging command-line tools",
+   "priority": -1
+  },
+  {
+   "name": "guides/distributing-packages-using-setuptools",
+   "type": "std:doc",
+   "location": "guides/distributing-packages-using-setuptools/",
+   "display": "Packaging and distributing projects",
+   "priority": -1
+  },
+  {
+   "name": "guides/dropping-older-python-versions",
+   "type": "std:doc",
+   "location": "guides/dropping-older-python-versions/",
+   "display": "Dropping support for older Python versions",
+   "priority": -1
+  },
+  {
+   "name": "guides/hosting-your-own-index",
+   "type": "std:doc",
+   "location": "guides/hosting-your-own-index/",
+   "display": "Hosting your own simple repository",
+   "priority": -1
+  },
+  {
+   "name": "guides/index",
+   "type": "std:doc",
+   "location": "guides/",
+   "display": "Guides",
+   "priority": -1
+  },
+  {
+   "name": "guides/index-mirrors-and-caches",
+   "type": "std:doc",
+   "location": "guides/index-mirrors-and-caches/",
+   "display": "Package index mirrors and caches",
+   "priority": -1
+  },
+  {
+   "name": "guides/installing-scientific-packages",
+   "type": "std:doc",
+   "location": "guides/installing-scientific-packages/",
+   "display": "Installing scientific packages",
+   "priority": -1
+  },
+  {
+   "name": "guides/installing-stand-alone-command-line-tools",
+   "type": "std:doc",
+   "location": "guides/installing-stand-alone-command-line-tools/",
+   "display": "Installing stand alone command line tools",
+   "priority": -1
+  },
+  {
+   "name": "guides/installing-using-linux-tools",
+   "type": "std:doc",
+   "location": "guides/installing-using-linux-tools/",
+   "display": "Installing pip/setuptools/wheel with Linux Package Managers",
+   "priority": -1
+  },
+  {
+   "name": "guides/installing-using-pip-and-virtual-environments",
+   "type": "std:doc",
+   "location": "guides/installing-using-pip-and-virtual-environments/",
+   "display": "Install packages in a virtual environment using pip and venv",
+   "priority": -1
+  },
+  {
+   "name": "guides/installing-using-virtualenv",
+   "type": "std:doc",
+   "location": "guides/installing-using-virtualenv/",
+   "display": "Installing packages using virtualenv",
+   "priority": -1
+  },
+  {
+   "name": "guides/licensing-examples-and-user-scenarios",
+   "type": "std:doc",
+   "location": "guides/licensing-examples-and-user-scenarios/",
+   "display": "Licensing examples and user scenarios",
+   "priority": -1
+  },
+  {
+   "name": "guides/making-a-pypi-friendly-readme",
+   "type": "std:doc",
+   "location": "guides/making-a-pypi-friendly-readme/",
+   "display": "Making a PyPI-friendly README",
+   "priority": -1
+  },
+  {
+   "name": "guides/modernize-setup-py-project",
+   "type": "std:doc",
+   "location": "guides/modernize-setup-py-project/",
+   "display": "How to modernize a setup.py based project?",
+   "priority": -1
+  },
+  {
+   "name": "guides/packaging-binary-extensions",
+   "type": "std:doc",
+   "location": "guides/packaging-binary-extensions/",
+   "display": "Packaging binary extensions",
+   "priority": -1
+  },
+  {
+   "name": "guides/packaging-namespace-packages",
+   "type": "std:doc",
+   "location": "guides/packaging-namespace-packages/",
+   "display": "Packaging namespace packages",
+   "priority": -1
+  },
+  {
+   "name": "guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows",
+   "type": "std:doc",
+   "location": "guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/",
+   "display": "Publishing package distribution releases using GitHub Actions CI/CD workflows",
+   "priority": -1
+  },
+  {
+   "name": "guides/section-build-and-publish",
+   "type": "std:doc",
+   "location": "guides/section-build-and-publish/",
+   "display": "Building and Publishing",
+   "priority": -1
+  },
+  {
+   "name": "guides/section-hosting",
+   "type": "std:doc",
+   "location": "guides/section-hosting/",
+   "display": "Hosting",
+   "priority": -1
+  },
+  {
+   "name": "guides/section-install",
+   "type": "std:doc",
+   "location": "guides/section-install/",
+   "display": "Installation",
+   "priority": -1
+  },
+  {
+   "name": "guides/tool-recommendations",
+   "type": "std:doc",
+   "location": "guides/tool-recommendations/",
+   "display": "Tool recommendations",
+   "priority": -1
+  },
+  {
+   "name": "guides/using-testpypi",
+   "type": "std:doc",
+   "location": "guides/using-testpypi/",
+   "display": "Using TestPyPI",
+   "priority": -1
+  },
+  {
+   "name": "guides/writing-pyproject-toml",
+   "type": "std:doc",
+   "location": "guides/writing-pyproject-toml/",
+   "display": "Writing your pyproject.toml",
+   "priority": -1
+  },
+  {
+   "name": "hatch",
+   "type": "std:label",
+   "location": "key_projects/#hatch",
+   "priority": -1
+  },
+  {
+   "name": "home-page-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#home-page-optional",
+   "display": "Home-page",
+   "priority": -1
+  },
+  {
+   "name": "hosting your own simple repository",
+   "type": "std:label",
+   "location": "guides/hosting-your-own-index/#hosting-your-own-simple-repository",
+   "display": "Hosting your own simple repository",
+   "priority": -1
+  },
+  {
+   "name": "index",
+   "type": "std:doc",
+   "location": "",
+   "display": "Python Packaging User Guide",
+   "priority": -1
+  },
+  {
+   "name": "index-hosted-attestations",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#index-hosted-attestations",
+   "display": "Index hosted attestations",
+   "priority": -1
+  },
+  {
+   "name": "initial-files",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#initial-files",
+   "display": "Configuring your project",
+   "priority": -1
+  },
+  {
+   "name": "inline-script-metadata",
+   "type": "std:label",
+   "location": "specifications/inline-script-metadata/#inline-script-metadata",
+   "display": "Inline script metadata",
+   "priority": -1
+  },
+  {
+   "name": "install-requires",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#install-requires",
+   "display": "Configuring your project",
+   "priority": -1
+  },
+  {
+   "name": "install_requires vs requirements files",
+   "type": "std:label",
+   "location": "discussions/install-requires-vs-requirements/#install-requires-vs-requirements-files",
+   "priority": -1
+  },
+  {
+   "name": "installing pip/setuptools/wheel with linux package managers",
+   "type": "std:label",
+   "location": "guides/installing-using-linux-tools/#installing-pip-setuptools-wheel-with-linux-package-managers",
+   "display": "Installing pip/setuptools/wheel with Linux Package Managers",
+   "priority": -1
+  },
+  {
+   "name": "installing-packages",
+   "type": "std:label",
+   "location": "tutorials/installing-packages/#installing-packages",
+   "display": "Installing Packages",
+   "priority": -1
+  },
+  {
+   "name": "installing-stand-alone-command-line-tools",
+   "type": "std:label",
+   "location": "guides/installing-stand-alone-command-line-tools/#installing-stand-alone-command-line-tools",
+   "display": "Installing stand alone command line tools",
+   "priority": -1
+  },
+  {
+   "name": "installing_requirements",
+   "type": "std:label",
+   "location": "tutorials/installing-packages/#installing-requirements",
+   "display": "Requirements for Installing Packages",
+   "priority": -1
+  },
+  {
+   "name": "ios",
+   "type": "std:label",
+   "location": "specifications/platform-compatibility-tags/#ios",
+   "display": "iOS",
+   "priority": -1
+  },
+  {
+   "name": "json-schemas",
+   "type": "std:label",
+   "location": "specifications/schemas/#json-schemas",
+   "display": "JSON Schemas",
+   "priority": -1
+  },
+  {
+   "name": "json-serialization",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#json-serialization",
+   "display": "JSON Serialization",
+   "priority": -1
+  },
+  {
+   "name": "key_projects",
+   "type": "std:doc",
+   "location": "key_projects/",
+   "display": "Project Summaries",
+   "priority": -1
+  },
+  {
+   "name": "keywords-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#keywords-optional",
+   "display": "Keywords",
+   "priority": -1
+  },
+  {
+   "name": "license",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#license",
+   "priority": -1
+  },
+  {
+   "name": "license-and-license-files",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#license-and-license-files",
+   "display": "license and license-files",
+   "priority": -1
+  },
+  {
+   "name": "license-expression-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#license-expression-optional",
+   "display": "License-Expression",
+   "priority": -1
+  },
+  {
+   "name": "license-file-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#license-file-optional",
+   "display": "License-File (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "license-files",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#license-files",
+   "priority": -1
+  },
+  {
+   "name": "license-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#license-optional",
+   "display": "License",
+   "priority": -1
+  },
+  {
+   "name": "license-txt",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#license-txt",
+   "display": "Configuring your project",
+   "priority": -1
+  },
+  {
+   "name": "licensing-example-advanced",
+   "type": "std:label",
+   "location": "guides/licensing-examples-and-user-scenarios/#licensing-example-advanced",
+   "display": "Advanced example",
+   "priority": -1
+  },
+  {
+   "name": "licensing-example-basic",
+   "type": "std:label",
+   "location": "guides/licensing-examples-and-user-scenarios/#licensing-example-basic",
+   "display": "Basic example",
+   "priority": -1
+  },
+  {
+   "name": "licensing-examples-and-user-scenarios",
+   "type": "std:label",
+   "location": "guides/licensing-examples-and-user-scenarios/#licensing-examples-and-user-scenarios",
+   "display": "Licensing examples and user scenarios",
+   "priority": -1
+  },
+  {
+   "name": "local-version-identifiers",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#local-version-identifiers",
+   "display": "Local version identifiers",
+   "priority": -1
+  },
+  {
+   "name": "lock-file-spec",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#lock-file-spec",
+   "display": "pylock.toml Specification",
+   "priority": -1
+  },
+  {
+   "name": "mac-os-x-installers-and-package-managers",
+   "type": "std:label",
+   "location": "guides/installing-scientific-packages/#mac-os-x-installers-and-package-managers",
+   "display": "macOS installers and package managers",
+   "priority": -1
+  },
+  {
+   "name": "macos",
+   "type": "std:label",
+   "location": "specifications/platform-compatibility-tags/#macos",
+   "display": "macOS",
+   "priority": -1
+  },
+  {
+   "name": "maintainer-email-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#maintainer-email-optional",
+   "display": "Maintainer-email",
+   "priority": -1
+  },
+  {
+   "name": "maintainer-optional",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#maintainer-optional",
+   "display": "Maintainer",
+   "priority": -1
+  },
+  {
+   "name": "managing-dependencies",
+   "type": "std:label",
+   "location": "tutorials/managing-dependencies/#managing-dependencies",
+   "display": "Managing Application Dependencies",
+   "priority": -1
+  },
+  {
+   "name": "manifest-in",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#manifest-in",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "manylinux",
+   "type": "std:label",
+   "location": "specifications/platform-compatibility-tags/#manylinux",
+   "priority": -1
+  },
+  {
+   "name": "maturin",
+   "type": "std:label",
+   "location": "key_projects/#maturin",
+   "display": "Maturin",
+   "priority": -1
+  },
+  {
+   "name": "meson-python",
+   "type": "std:label",
+   "location": "key_projects/#meson-python",
+   "priority": -1
+  },
+  {
+   "name": "metadata-classifier",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#metadata-classifier",
+   "display": "Classifier (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "metadata_provides_extra",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#metadata-provides-extra",
+   "display": "Provides-Extra (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "modernize-setup-py-project",
+   "type": "std:label",
+   "location": "guides/modernize-setup-py-project/#modernize-setup-py-project",
+   "display": "How to modernize a setup.py based project?",
+   "priority": -1
+  },
+  {
+   "name": "modindex",
+   "type": "std:label",
+   "location": "py-modindex/",
+   "display": "Module Index",
+   "priority": -1
+  },
+  {
+   "name": "multibuild",
+   "type": "std:label",
+   "location": "key_projects/#multibuild",
+   "priority": -1
+  },
+  {
+   "name": "name-format",
+   "type": "std:label",
+   "location": "specifications/name-normalization/#name-format",
+   "display": "Name format",
+   "priority": -1
+  },
+  {
+   "name": "name-normalization",
+   "type": "std:label",
+   "location": "specifications/name-normalization/#name-normalization",
+   "display": "Name normalization",
+   "priority": -1
+  },
+  {
+   "name": "native-namespace-packages",
+   "type": "std:label",
+   "location": "guides/packaging-namespace-packages/#native-namespace-packages",
+   "display": "Native namespace packages",
+   "priority": -1
+  },
+  {
+   "name": "no-internet-access-in-builds",
+   "type": "std:label",
+   "location": "discussions/downstream-packaging/#no-internet-access-in-builds",
+   "display": "Do not use the Internet during the build process",
+   "priority": -1
+  },
+  {
+   "name": "numpy and the science stack",
+   "type": "std:label",
+   "location": "guides/installing-scientific-packages/#numpy-and-the-science-stack",
+   "display": "Installing scientific packages",
+   "priority": -1
+  },
+  {
+   "name": "other-dependency-management-tools",
+   "type": "std:label",
+   "location": "tutorials/managing-dependencies/#other-dependency-management-tools",
+   "display": "Other Tools for Application Dependency Management",
+   "priority": -1
+  },
+  {
+   "name": "overview",
+   "type": "std:doc",
+   "location": "overview/",
+   "display": "Overview of Python Packaging",
+   "priority": -1
+  },
+  {
+   "name": "package data",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#package-data",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "package-formats",
+   "type": "std:label",
+   "location": "discussions/package-formats/#package-formats",
+   "display": "Package Formats",
+   "priority": -1
+  },
+  {
+   "name": "packages",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#packages",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "packaging",
+   "type": "std:label",
+   "location": "key_projects/#packaging",
+   "priority": -1
+  },
+  {
+   "name": "packaging your project",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#packaging-your-project",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "packaging-applications",
+   "type": "std:label",
+   "location": "overview/#packaging-applications",
+   "display": "Packaging Python applications",
+   "priority": -1
+  },
+  {
+   "name": "packaging-namespace-packages",
+   "type": "std:label",
+   "location": "guides/packaging-namespace-packages/#packaging-namespace-packages",
+   "display": "Packaging namespace packages",
+   "priority": -1
+  },
+  {
+   "name": "packaging-schemas",
+   "type": "std:label",
+   "location": "specifications/schemas/#packaging-schemas",
+   "display": "JSON Schemas",
+   "priority": -1
+  },
+  {
+   "name": "packaging-specifications",
+   "type": "std:label",
+   "location": "specifications/#packaging-specifications",
+   "display": "Python Packaging Specifications",
+   "priority": -1
+  },
+  {
+   "name": "payload-and-signature-generation",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#payload-and-signature-generation",
+   "display": "Attestation statement and signature generation",
+   "priority": -1
+  },
+  {
+   "name": "pdm",
+   "type": "std:label",
+   "location": "key_projects/#pdm",
+   "priority": -1
+  },
+  {
+   "name": "pex",
+   "type": "std:label",
+   "location": "key_projects/#pex",
+   "priority": -1
+  },
+  {
+   "name": "pip",
+   "type": "std:label",
+   "location": "key_projects/#pip",
+   "priority": -1
+  },
+  {
+   "name": "pip-tools",
+   "type": "std:label",
+   "location": "key_projects/#pip-tools",
+   "priority": -1
+  },
+  {
+   "name": "pipenv",
+   "type": "std:label",
+   "location": "key_projects/#pipenv",
+   "display": "Pipenv",
+   "priority": -1
+  },
+  {
+   "name": "pipenv-user-base",
+   "type": "std:label",
+   "location": "tutorials/managing-dependencies/#pipenv-user-base",
+   "priority": -1
+  },
+  {
+   "name": "pipx",
+   "type": "std:label",
+   "location": "key_projects/#pipx",
+   "priority": -1
+  },
+  {
+   "name": "piwheels",
+   "type": "std:label",
+   "location": "key_projects/#piwheels",
+   "priority": -1
+  },
+  {
+   "name": "platform wheels",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#platform-wheels",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "platform-compatibility-tags",
+   "type": "std:label",
+   "location": "specifications/platform-compatibility-tags/#platform-compatibility-tags",
+   "display": "Platform compatibility tags",
+   "priority": -1
+  },
+  {
+   "name": "plugin-entry-points",
+   "type": "std:label",
+   "location": "guides/creating-and-discovering-plugins/#plugin-entry-points",
+   "display": "Using package metadata",
+   "priority": -1
+  },
+  {
+   "name": "poetry",
+   "type": "std:label",
+   "location": "key_projects/#poetry",
+   "priority": -1
+  },
+  {
+   "name": "pre-release-versions",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#pre-release-versions",
+   "display": "Pre-releases",
+   "priority": -1
+  },
+  {
+   "name": "project-status-markers",
+   "type": "std:label",
+   "location": "specifications/project-status-markers/#project-status-markers",
+   "display": "Project Status Markers",
+   "priority": -1
+  },
+  {
+   "name": "project-url-label-normalization",
+   "type": "std:label",
+   "location": "specifications/well-known-project-urls/#project-url-label-normalization",
+   "display": "Label normalization",
+   "priority": -1
+  },
+  {
+   "name": "projects",
+   "type": "std:label",
+   "location": "key_projects/#projects",
+   "display": "Project Summaries",
+   "priority": -1
+  },
+  {
+   "name": "provenance-object",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#provenance-object",
+   "display": "Provenance objects",
+   "priority": -1
+  },
+  {
+   "name": "provide-complete-source-distributions",
+   "type": "std:label",
+   "location": "discussions/downstream-packaging/#provide-complete-source-distributions",
+   "display": "Provide complete source distributions",
+   "priority": -1
+  },
+  {
+   "name": "provides-extra-optional-multiple-use",
+   "type": "std:label",
+   "location": "specifications/core-metadata/#provides-extra-optional-multiple-use",
+   "display": "Provides-Extra (multiple use)",
+   "priority": -1
+  },
+  {
+   "name": "proxpi",
+   "type": "std:label",
+   "location": "key_projects/#proxpi",
+   "priority": -1
+  },
+  {
+   "name": "public-version-identifiers",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#public-version-identifiers",
+   "display": "Public version identifiers",
+   "priority": -1
+  },
+  {
+   "name": "pulppython",
+   "type": "std:label",
+   "location": "key_projects/#pulppython",
+   "display": "Pulp-python",
+   "priority": -1
+  },
+  {
+   "name": "pure python wheels",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#pure-python-wheels",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "py-modindex",
+   "type": "std:label",
+   "location": "py-modindex/",
+   "display": "Python Module Index",
+   "priority": -1
+  },
+  {
+   "name": "py-modules",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#py-modules",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "pylock-created-by",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-created-by",
+   "display": "created-by",
+   "priority": -1
+  },
+  {
+   "name": "pylock-default-groups",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-default-groups",
+   "display": "default-groups",
+   "priority": -1
+  },
+  {
+   "name": "pylock-dependency-groups",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-dependency-groups",
+   "display": "dependency-groups",
+   "priority": -1
+  },
+  {
+   "name": "pylock-environments",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-environments",
+   "display": "environments",
+   "priority": -1
+  },
+  {
+   "name": "pylock-extras",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-extras",
+   "display": "extras",
+   "priority": -1
+  },
+  {
+   "name": "pylock-lock-version",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-lock-version",
+   "display": "lock-version",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages",
+   "display": "[[packages]]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive",
+   "display": "[packages.archive]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive-hashes",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive-hashes",
+   "display": "[packages.archive.hashes]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive-path",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive-path",
+   "display": "packages.archive.path",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive-size",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive-size",
+   "display": "packages.archive.size",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive-subdirectory",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive-subdirectory",
+   "display": "packages.archive.subdirectory",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive-upload-time",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive-upload-time",
+   "display": "packages.archive.upload-time",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-archive-url",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-archive-url",
+   "display": "packages.archive.url",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-attestation-identities",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-attestation-identities",
+   "display": "[[packages.attestation-identities]]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-attestation-identities-kind",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-attestation-identities-kind",
+   "display": "packages.attestation-identities.kind",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-dependencies",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-dependencies",
+   "display": "[[packages.dependencies]]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-directory",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-directory",
+   "display": "[packages.directory]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-directory-editable",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-directory-editable",
+   "display": "packages.directory.editable",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-directory-path",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-directory-path",
+   "display": "packages.directory.path",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-directory-subdirectory",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-directory-subdirectory",
+   "display": "packages.directory.subdirectory",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-index",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-index",
+   "display": "packages.index",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-marker",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-marker",
+   "display": "packages.marker",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-name",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-name",
+   "display": "packages.name",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-requires-python",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-requires-python",
+   "display": "packages.requires-python",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist",
+   "display": "[packages.sdist]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist-hashes",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist-hashes",
+   "display": "packages.sdist.hashes",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist-name",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist-name",
+   "display": "packages.sdist.name",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist-path",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist-path",
+   "display": "packages.sdist.path",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist-size",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist-size",
+   "display": "packages.sdist.size",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist-upload-time",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist-upload-time",
+   "display": "packages.sdist.upload-time",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-sdist-url",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-sdist-url",
+   "display": "packages.sdist.url",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-tool",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-tool",
+   "display": "[packages.tool]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs",
+   "display": "[packages.vcs]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs-commit-id",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs-commit-id",
+   "display": "packages.vcs.commit-id",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs-path",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs-path",
+   "display": "packages.vcs.path",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs-requested-revision",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs-requested-revision",
+   "display": "packages.vcs.requested-revision",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs-subdirectory",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs-subdirectory",
+   "display": "packages.vcs.subdirectory",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs-type",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs-type",
+   "display": "packages.vcs.type",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-vcs-url",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-vcs-url",
+   "display": "packages.vcs.url",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-version",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-version",
+   "display": "packages.version",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels",
+   "display": "[[packages.wheels]]",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels-hashes",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels-hashes",
+   "display": "packages.wheels.hashes",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels-name",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels-name",
+   "display": "packages.wheels.name",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels-path",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels-path",
+   "display": "packages.wheels.path",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels-size",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels-size",
+   "display": "packages.wheels.size",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels-upload-time",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels-upload-time",
+   "display": "packages.wheels.upload-time",
+   "priority": -1
+  },
+  {
+   "name": "pylock-packages-wheels-url",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-packages-wheels-url",
+   "display": "packages.wheels.url",
+   "priority": -1
+  },
+  {
+   "name": "pylock-requires-python",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-requires-python",
+   "display": "requires-python",
+   "priority": -1
+  },
+  {
+   "name": "pylock-toml-spec",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-toml-spec",
+   "display": "pylock.toml Specification",
+   "priority": -1
+  },
+  {
+   "name": "pylock-tool",
+   "type": "std:label",
+   "location": "specifications/pylock-toml/#pylock-tool",
+   "display": "[tool]",
+   "priority": -1
+  },
+  {
+   "name": "pypa-schemas",
+   "type": "std:label",
+   "location": "specifications/schemas/#pypa-schemas",
+   "display": "JSON Schemas",
+   "priority": -1
+  },
+  {
+   "name": "pypa-specifications",
+   "type": "std:label",
+   "location": "specifications/#pypa-specifications",
+   "display": "Python Packaging Specifications",
+   "priority": -1
+  },
+  {
+   "name": "pypa_projects",
+   "type": "std:label",
+   "location": "key_projects/#pypa-projects",
+   "display": "PyPA Projects",
+   "priority": -1
+  },
+  {
+   "name": "pypi mirrors and caches",
+   "type": "std:label",
+   "location": "guides/index-mirrors-and-caches/#pypi-mirrors-and-caches",
+   "display": "Package index mirrors and caches",
+   "priority": -1
+  },
+  {
+   "name": "pypi.org",
+   "type": "std:term",
+   "location": "glossary/#term-pypi.org",
+   "priority": -1
+  },
+  {
+   "name": "pypirc",
+   "type": "std:label",
+   "location": "specifications/pypirc/#pypirc",
+   "display": "The .pypirc file",
+   "priority": -1
+  },
+  {
+   "name": "pypiserver",
+   "type": "std:label",
+   "location": "key_projects/#pypiserver",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-build-system-table",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-build-system-table",
+   "display": "Declaring build system dependencies: the [build-system] table",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-guide-build-system-table",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#pyproject-guide-build-system-table",
+   "display": "Declaring the build backend",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-project-table",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-project-table",
+   "display": "Declaring project metadata: the [project] table",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-authors",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-authors",
+   "display": "authors/maintainers",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-classifiers",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-classifiers",
+   "display": "classifiers",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-dependencies",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-dependencies",
+   "display": "dependencies",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-description",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-description",
+   "display": "description",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-dynamic",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-dynamic",
+   "display": "dynamic",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-entry-points",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-entry-points",
+   "display": "Entry points",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-gui-scripts",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-gui-scripts",
+   "display": "Entry points",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-import-names",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-import-names",
+   "display": "import-names",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-import-namespaces",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-import-namespaces",
+   "display": "import-namespaces",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-keywords",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-keywords",
+   "display": "keywords",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-license",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-license",
+   "display": "license",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-license-files",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-license-files",
+   "display": "license-files",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-license-legacy",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-license-legacy",
+   "display": "Legacy specification",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-maintainers",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-maintainers",
+   "display": "authors/maintainers",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-name",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-name",
+   "display": "name",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-optional-dependencies",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-optional-dependencies",
+   "display": "optional-dependencies",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-readme",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-readme",
+   "display": "readme",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-requires-python",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-requires-python",
+   "display": "requires-python",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-scripts",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-scripts",
+   "display": "Entry points",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-spec",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-spec",
+   "display": "pyproject.toml specification",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-urls",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-urls",
+   "display": "urls",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-toml-version",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-toml-version",
+   "display": "version",
+   "priority": -1
+  },
+  {
+   "name": "pyproject-tool-table",
+   "type": "std:label",
+   "location": "specifications/pyproject-toml/#pyproject-tool-table",
+   "display": "Arbitrary tool configuration: the [tool] table",
+   "priority": -1
+  },
+  {
+   "name": "pyproject.toml",
+   "type": "std:term",
+   "location": "glossary/#term-pyproject.toml",
+   "priority": -1
+  },
+  {
+   "name": "pyscaffold",
+   "type": "std:label",
+   "location": "key_projects/#pyscaffold",
+   "display": "PyScaffold",
+   "priority": -1
+  },
+  {
+   "name": "python-binary-distributions",
+   "type": "std:label",
+   "location": "overview/#python-binary-distributions",
+   "display": "Python built distributions",
+   "priority": -1
+  },
+  {
+   "name": "python-built-distributions",
+   "type": "std:label",
+   "location": "overview/#python-built-distributions",
+   "display": "Python built distributions",
+   "priority": -1
+  },
+  {
+   "name": "python_requires",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#python-requires",
+   "display": "requires-python",
+   "priority": -1
+  },
+  {
+   "name": "readme-rst-readme-md",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#readme-rst-readme-md",
+   "display": "Configuring your project",
+   "priority": -1
+  },
+  {
+   "name": "readme_renderer",
+   "type": "std:label",
+   "location": "key_projects/#readme-renderer",
+   "priority": -1
+  },
+  {
+   "name": "recording-installed-packages",
+   "type": "std:label",
+   "location": "specifications/recording-installed-packages/#recording-installed-packages",
+   "display": "Recording installed projects",
+   "priority": -1
+  },
+  {
+   "name": "register-your-project",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#register-your-project",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "requirements-for-packaging-and-distributing",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#requirements-for-packaging-and-distributing",
+   "display": "Configuring your project",
+   "priority": -1
+  },
+  {
+   "name": "requires-python",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#requires-python",
+   "priority": -1
+  },
+  {
+   "name": "running-cli-from-source-src-layout",
+   "type": "std:label",
+   "location": "discussions/src-layout-vs-flat-layout/#running-cli-from-source-src-layout",
+   "display": "Running a command-line interface from source with src-layout",
+   "priority": -1
+  },
+  {
+   "name": "runtime-version-access",
+   "type": "std:label",
+   "location": "discussions/versioning/#runtime-version-access",
+   "display": "Accessing version information at runtime",
+   "priority": -1
+  },
+  {
+   "name": "scikit-build",
+   "type": "std:label",
+   "location": "key_projects/#scikit-build",
+   "priority": -1
+  },
+  {
+   "name": "scikit-build-core",
+   "type": "std:label",
+   "location": "key_projects/#scikit-build-core",
+   "priority": -1
+  },
+  {
+   "name": "scripts",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#scripts",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "sdist-archive-features",
+   "type": "std:label",
+   "location": "specifications/source-distribution-format/#sdist-archive-features",
+   "display": "Source distribution archive features",
+   "priority": -1
+  },
+  {
+   "name": "search",
+   "type": "std:label",
+   "location": "search/",
+   "display": "Search Page",
+   "priority": -1
+  },
+  {
+   "name": "self-referential-extras",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#self-referential-extras",
+   "priority": -1
+  },
+  {
+   "name": "setup() args",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#setup-args",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "setup() name",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#setup-name",
+   "display": "name",
+   "priority": -1
+  },
+  {
+   "name": "setup-cfg",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#setup-cfg",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "setup-py",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#setup-py",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "setup-py-deprecated",
+   "type": "std:label",
+   "location": "discussions/setup-py-deprecated/#setup-py-deprecated",
+   "display": "Is setup.py deprecated?",
+   "priority": -1
+  },
+  {
+   "name": "setup.cfg",
+   "type": "std:term",
+   "location": "glossary/#term-setup.cfg",
+   "priority": -1
+  },
+  {
+   "name": "setup.py",
+   "type": "std:term",
+   "location": "glossary/#term-setup.py",
+   "priority": -1
+  },
+  {
+   "name": "setuptools",
+   "type": "std:label",
+   "location": "key_projects/#setuptools",
+   "display": "Setuptools",
+   "priority": -1
+  },
+  {
+   "name": "shared/build-backend-tabs",
+   "type": "std:doc",
+   "location": "shared/build-backend-tabs/",
+   "display": "<no title>",
+   "priority": -1
+  },
+  {
+   "name": "shiv",
+   "type": "std:label",
+   "location": "key_projects/#shiv",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-api",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-api",
+   "display": "Simple repository API",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-api-base",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-api-base",
+   "display": "Base API",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-api-error-responses",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-api-error-responses",
+   "display": "Error Responses",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-api-json",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-api-json",
+   "display": "JSON-based Simple API for Python Package Indexes",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-api-metadata-file",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-api-metadata-file",
+   "display": "Serve Distribution Metadata in the Simple Repository API",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-api-versioning",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-api-versioning",
+   "display": "Versioning PyPI’s Simple API",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-history",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-history",
+   "display": "History",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-html-project-detail",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-html-project-detail",
+   "display": "Project Detail",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-html-project-list",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-html-project-list",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-html-serialization",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-html-serialization",
+   "display": "HTML Serialization",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-json-project-detail",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-json-project-detail",
+   "display": "Project Detail",
+   "priority": -1
+  },
+  {
+   "name": "simple-repository-json-project-list",
+   "type": "std:label",
+   "location": "specifications/simple-repository-api/#simple-repository-json-project-list",
+   "display": "Project List",
+   "priority": -1
+  },
+  {
+   "name": "simpleindex",
+   "type": "std:label",
+   "location": "key_projects/#simpleindex",
+   "priority": -1
+  },
+  {
+   "name": "single-source-version",
+   "type": "std:label",
+   "location": "discussions/single-source-version/#single-source-version",
+   "display": "Single-sourcing the Project Version",
+   "priority": -1
+  },
+  {
+   "name": "source-distribution-format",
+   "type": "std:label",
+   "location": "specifications/source-distribution-format/#source-distribution-format",
+   "display": "Source distribution format",
+   "priority": -1
+  },
+  {
+   "name": "source-distribution-format-sdist",
+   "type": "std:label",
+   "location": "specifications/source-distribution-format/#source-distribution-format-sdist",
+   "display": "Source distribution file name",
+   "priority": -1
+  },
+  {
+   "name": "source-distribution-format-source-tree",
+   "type": "std:label",
+   "location": "specifications/source-distribution-format/#source-distribution-format-source-tree",
+   "display": "Source trees",
+   "priority": -1
+  },
+  {
+   "name": "source-distributions",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#source-distributions",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "spack",
+   "type": "std:label",
+   "location": "key_projects/#spack",
+   "display": "Spack",
+   "priority": -1
+  },
+  {
+   "name": "specifications/binary-distribution-format",
+   "type": "std:doc",
+   "location": "specifications/binary-distribution-format/",
+   "display": "Wheel distribution format",
+   "priority": -1
+  },
+  {
+   "name": "specifications/build-details/index",
+   "type": "std:doc",
+   "location": "specifications/build-details/",
+   "display": "build-details.json",
+   "priority": -1
+  },
+  {
+   "name": "specifications/build-details/v1.0",
+   "type": "std:doc",
+   "location": "specifications/build-details/v1.0/",
+   "display": "build-details.json v1.0",
+   "priority": -1
+  },
+  {
+   "name": "specifications/core-metadata",
+   "type": "std:doc",
+   "location": "specifications/core-metadata/",
+   "display": "Core metadata specifications",
+   "priority": -1
+  },
+  {
+   "name": "specifications/dependency-groups",
+   "type": "std:doc",
+   "location": "specifications/dependency-groups/",
+   "display": "Dependency Groups",
+   "priority": -1
+  },
+  {
+   "name": "specifications/dependency-specifiers",
+   "type": "std:doc",
+   "location": "specifications/dependency-specifiers/",
+   "display": "Dependency specifiers",
+   "priority": -1
+  },
+  {
+   "name": "specifications/direct-url",
+   "type": "std:doc",
+   "location": "specifications/direct-url/",
+   "display": "Recording the Direct URL Origin of installed distributions",
+   "priority": -1
+  },
+  {
+   "name": "specifications/direct-url-data-structure",
+   "type": "std:doc",
+   "location": "specifications/direct-url-data-structure/",
+   "display": "Direct URL Data Structure",
+   "priority": -1
+  },
+  {
+   "name": "specifications/entry-points",
+   "type": "std:doc",
+   "location": "specifications/entry-points/",
+   "display": "Entry points specification",
+   "priority": -1
+  },
+  {
+   "name": "specifications/externally-managed-environments",
+   "type": "std:doc",
+   "location": "specifications/externally-managed-environments/",
+   "display": "Externally Managed Environments",
+   "priority": -1
+  },
+  {
+   "name": "specifications/file-yanking",
+   "type": "std:doc",
+   "location": "specifications/file-yanking/",
+   "display": "File Yanking",
+   "priority": -1
+  },
+  {
+   "name": "specifications/glob-patterns",
+   "type": "std:doc",
+   "location": "specifications/glob-patterns/",
+   "display": "glob patterns",
+   "priority": -1
+  },
+  {
+   "name": "specifications/index",
+   "type": "std:doc",
+   "location": "specifications/",
+   "display": "Python Packaging Specifications",
+   "priority": -1
+  },
+  {
+   "name": "specifications/index-hosted-attestations",
+   "type": "std:doc",
+   "location": "specifications/index-hosted-attestations/",
+   "display": "Index hosted attestations",
+   "priority": -1
+  },
+  {
+   "name": "specifications/inline-script-metadata",
+   "type": "std:doc",
+   "location": "specifications/inline-script-metadata/",
+   "display": "Inline script metadata",
+   "priority": -1
+  },
+  {
+   "name": "specifications/license-expression",
+   "type": "std:doc",
+   "location": "specifications/license-expression/",
+   "display": "License Expression",
+   "priority": -1
+  },
+  {
+   "name": "specifications/name-normalization",
+   "type": "std:doc",
+   "location": "specifications/name-normalization/",
+   "display": "Names and normalization",
+   "priority": -1
+  },
+  {
+   "name": "specifications/platform-compatibility-tags",
+   "type": "std:doc",
+   "location": "specifications/platform-compatibility-tags/",
+   "display": "Platform compatibility tags",
+   "priority": -1
+  },
+  {
+   "name": "specifications/project-status-markers",
+   "type": "std:doc",
+   "location": "specifications/project-status-markers/",
+   "display": "Project Status Markers",
+   "priority": -1
+  },
+  {
+   "name": "specifications/pylock-toml",
+   "type": "std:doc",
+   "location": "specifications/pylock-toml/",
+   "display": "pylock.toml Specification",
+   "priority": -1
+  },
+  {
+   "name": "specifications/pypirc",
+   "type": "std:doc",
+   "location": "specifications/pypirc/",
+   "display": "The .pypirc file",
+   "priority": -1
+  },
+  {
+   "name": "specifications/pyproject-toml",
+   "type": "std:doc",
+   "location": "specifications/pyproject-toml/",
+   "display": "pyproject.toml specification",
+   "priority": -1
+  },
+  {
+   "name": "specifications/recording-installed-packages",
+   "type": "std:doc",
+   "location": "specifications/recording-installed-packages/",
+   "display": "Recording installed projects",
+   "priority": -1
+  },
+  {
+   "name": "specifications/schemas/index",
+   "type": "std:doc",
+   "location": "specifications/schemas/",
+   "display": "JSON Schemas",
+   "priority": -1
+  },
+  {
+   "name": "specifications/section-distribution-formats",
+   "type": "std:doc",
+   "location": "specifications/section-distribution-formats/",
+   "display": "Package Distribution File Formats",
+   "priority": -1
+  },
+  {
+   "name": "specifications/section-distribution-metadata",
+   "type": "std:doc",
+   "location": "specifications/section-distribution-metadata/",
+   "display": "Package Distribution Metadata",
+   "priority": -1
+  },
+  {
+   "name": "specifications/section-installation-metadata",
+   "type": "std:doc",
+   "location": "specifications/section-installation-metadata/",
+   "display": "Package Installation Metadata",
+   "priority": -1
+  },
+  {
+   "name": "specifications/section-package-indices",
+   "type": "std:doc",
+   "location": "specifications/section-package-indices/",
+   "display": "Package Index Interfaces",
+   "priority": -1
+  },
+  {
+   "name": "specifications/section-python-description-formats",
+   "type": "std:doc",
+   "location": "specifications/section-python-description-formats/",
+   "display": "Python Description Formats",
+   "priority": -1
+  },
+  {
+   "name": "specifications/section-reproducible-environments",
+   "type": "std:doc",
+   "location": "specifications/section-reproducible-environments/",
+   "display": "Reproducible Environments",
+   "priority": -1
+  },
+  {
+   "name": "specifications/simple-repository-api",
+   "type": "std:doc",
+   "location": "specifications/simple-repository-api/",
+   "display": "Simple repository API",
+   "priority": -1
+  },
+  {
+   "name": "specifications/source-distribution-format",
+   "type": "std:doc",
+   "location": "specifications/source-distribution-format/",
+   "display": "Source distribution format",
+   "priority": -1
+  },
+  {
+   "name": "specifications/version-specifiers",
+   "type": "std:doc",
+   "location": "specifications/version-specifiers/",
+   "display": "Version specifiers",
+   "priority": -1
+  },
+  {
+   "name": "specifications/virtual-environments",
+   "type": "std:doc",
+   "location": "specifications/virtual-environments/",
+   "display": "Virtual Environments",
+   "priority": -1
+  },
+  {
+   "name": "specifications/well-known-project-urls",
+   "type": "std:doc",
+   "location": "specifications/well-known-project-urls/",
+   "display": "Well-known Project URLs in Metadata",
+   "priority": -1
+  },
+  {
+   "name": "src-layout-vs-flat-layout",
+   "type": "std:label",
+   "location": "discussions/src-layout-vs-flat-layout/#src-layout-vs-flat-layout",
+   "display": "src layout vs flat layout",
+   "priority": -1
+  },
+  {
+   "name": "support",
+   "type": "std:doc",
+   "location": "support/",
+   "display": "How to Get Support",
+   "priority": -1
+  },
+  {
+   "name": "support-downstream-testing",
+   "type": "std:label",
+   "location": "discussions/downstream-packaging/#support-downstream-testing",
+   "display": "Support downstream testing",
+   "priority": -1
+  },
+  {
+   "name": "support-system-dependencies-in-builds",
+   "type": "std:label",
+   "location": "discussions/downstream-packaging/#support-system-dependencies-in-builds",
+   "display": "Support building against system dependencies",
+   "priority": -1
+  },
+  {
+   "name": "tool recommendations",
+   "type": "std:label",
+   "location": "guides/tool-recommendations/#tool-recommendations",
+   "display": "Tool recommendations",
+   "priority": -1
+  },
+  {
+   "name": "trove-classifiers",
+   "type": "std:label",
+   "location": "key_projects/#trove-classifiers",
+   "priority": -1
+  },
+  {
+   "name": "trusted-publishing",
+   "type": "std:label",
+   "location": "guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#trusted-publishing",
+   "display": "Publishing package distribution releases using GitHub Actions CI/CD workflows",
+   "priority": -1
+  },
+  {
+   "name": "tutorials/index",
+   "type": "std:doc",
+   "location": "tutorials/",
+   "display": "Tutorials",
+   "priority": -1
+  },
+  {
+   "name": "tutorials/installing-packages",
+   "type": "std:doc",
+   "location": "tutorials/installing-packages/",
+   "display": "Installing Packages",
+   "priority": -1
+  },
+  {
+   "name": "tutorials/managing-dependencies",
+   "type": "std:doc",
+   "location": "tutorials/managing-dependencies/",
+   "display": "Managing Application Dependencies",
+   "priority": -1
+  },
+  {
+   "name": "tutorials/packaging-projects",
+   "type": "std:doc",
+   "location": "tutorials/packaging-projects/",
+   "display": "Packaging Python Projects",
+   "priority": -1
+  },
+  {
+   "name": "twine",
+   "type": "std:label",
+   "location": "key_projects/#twine",
+   "priority": -1
+  },
+  {
+   "name": "upload-endpoint",
+   "type": "std:label",
+   "location": "specifications/index-hosted-attestations/#upload-endpoint",
+   "display": "Upload endpoint changes",
+   "priority": -1
+  },
+  {
+   "name": "upload-your-distributions",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#upload-your-distributions",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "uploading your project to pypi",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#uploading-your-project-to-pypi",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "using-test-pypi",
+   "type": "std:label",
+   "location": "guides/using-testpypi/#using-test-pypi",
+   "display": "Using TestPyPI",
+   "priority": -1
+  },
+  {
+   "name": "uv",
+   "type": "std:label",
+   "location": "key_projects/#uv",
+   "priority": -1
+  },
+  {
+   "name": "venv",
+   "type": "std:label",
+   "location": "key_projects/#venv",
+   "priority": -1
+  },
+  {
+   "name": "version-specifiers",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#version-specifiers",
+   "display": "Version specifiers",
+   "priority": -1
+  },
+  {
+   "name": "version-specifiers-compatible-release",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#version-specifiers-compatible-release",
+   "display": "Compatible release",
+   "priority": -1
+  },
+  {
+   "name": "version-specifiers-normalization",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#version-specifiers-normalization",
+   "display": "Normalization",
+   "priority": -1
+  },
+  {
+   "name": "version-specifiers-regex",
+   "type": "std:label",
+   "location": "specifications/version-specifiers/#version-specifiers-regex",
+   "display": "Appendix: Parsing version strings with regular expressions",
+   "priority": -1
+  },
+  {
+   "name": "versioning",
+   "type": "std:label",
+   "location": "discussions/versioning/#versioning",
+   "display": "Versioning",
+   "priority": -1
+  },
+  {
+   "name": "virtual-environments",
+   "type": "std:label",
+   "location": "specifications/virtual-environments/#virtual-environments",
+   "display": "Virtual Environments",
+   "priority": -1
+  },
+  {
+   "name": "virtualenv",
+   "type": "std:label",
+   "location": "key_projects/#virtualenv",
+   "priority": -1
+  },
+  {
+   "name": "warehouse",
+   "type": "std:label",
+   "location": "key_projects/#warehouse",
+   "display": "Warehouse",
+   "priority": -1
+  },
+  {
+   "name": "well-known-labels",
+   "type": "std:label",
+   "location": "specifications/well-known-project-urls/#well-known-labels",
+   "display": "Well-known labels",
+   "priority": -1
+  },
+  {
+   "name": "well-known-project-urls",
+   "type": "std:label",
+   "location": "specifications/well-known-project-urls/#well-known-project-urls",
+   "display": "Well-known Project URLs in Metadata",
+   "priority": -1
+  },
+  {
+   "name": "wheel",
+   "type": "std:label",
+   "location": "key_projects/#wheel",
+   "priority": -1
+  },
+  {
+   "name": "wheel vs egg",
+   "type": "std:label",
+   "location": "discussions/package-formats/#wheel-vs-egg",
+   "display": "What about eggs?",
+   "priority": -1
+  },
+  {
+   "name": "wheel-distribution-format",
+   "type": "std:label",
+   "location": "specifications/binary-distribution-format/#wheel-distribution-format",
+   "display": "Wheel distribution format",
+   "priority": -1
+  },
+  {
+   "name": "wheel-file-name-spec",
+   "type": "std:label",
+   "location": "specifications/binary-distribution-format/#wheel-file-name-spec",
+   "display": "File name convention",
+   "priority": -1
+  },
+  {
+   "name": "wheels",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#wheels",
+   "display": "Building and publishing",
+   "priority": -1
+  },
+  {
+   "name": "workflow-definition",
+   "type": "std:label",
+   "location": "guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/#workflow-definition",
+   "display": "Creating a workflow definition",
+   "priority": -1
+  },
+  {
+   "name": "working-in-development-mode",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#working-in-development-mode",
+   "display": "Editable installs",
+   "priority": -1
+  },
+  {
+   "name": "writing-pyproject-toml",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#writing-pyproject-toml",
+   "display": "Writing your pyproject.toml",
+   "priority": -1
+  },
+  {
+   "name": "writing-pyproject-toml-urls",
+   "type": "std:label",
+   "location": "guides/writing-pyproject-toml/#writing-pyproject-toml-urls",
+   "display": "urls",
+   "priority": -1
+  },
+  {
+   "name": "your-package",
+   "type": "std:label",
+   "location": "guides/distributing-packages-using-setuptools/#your-package",
+   "display": "Setuptools configuration",
+   "priority": -1
+  },
+  {
+   "name": "zestreleaser",
+   "type": "std:label",
+   "location": "key_projects/#zestreleaser",
+   "display": "zest.releaser",
+   "priority": -1
+  }
+ ]
+}

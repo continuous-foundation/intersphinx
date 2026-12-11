@@ -21,6 +21,8 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run lint:format
       - run: bun run lint
+      - run: bun run copy:version
+      - run: bun run typecheck
   test:
     if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest

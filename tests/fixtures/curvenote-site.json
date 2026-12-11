@@ -1,0 +1,74 @@
+{
+ "project": "Site Indexes",
+ "version": "",
+ "entries": [
+  {
+   "name": "index",
+   "type": "std:doc",
+   "location": "",
+   "display": "Overview"
+  },
+  {
+   "name": "methods",
+   "type": "std:doc",
+   "location": "methods",
+   "display": "Methods"
+  },
+  {
+   "name": "glossary",
+   "type": "std:doc",
+   "location": "glossary",
+   "display": "Glossary"
+  },
+  {
+   "name": "sec-background",
+   "type": "std:label",
+   "location": "#sec-background",
+   "display": "Background"
+  },
+  {
+   "name": "fig-rain",
+   "type": "std:label",
+   "location": "#fig-rain",
+   "display": "Figure 1:Rainfall over the catchment."
+  },
+  {
+   "name": "eq-energy",
+   "type": "std:label",
+   "location": "#eq-energy"
+  },
+  {
+   "name": "tbl-sites",
+   "type": "std:label",
+   "location": "#tbl-sites",
+   "display": "Table 1:Field sites"
+  },
+  {
+   "name": "sec-method",
+   "type": "std:label",
+   "location": "methods#sec-method",
+   "display": "Method"
+  },
+  {
+   "name": "code-count",
+   "type": "std:label",
+   "location": "methods#code-count",
+   "display": "Program 1:Counting drops"
+  },
+  {
+   "name": "thm-conservation",
+   "type": "std:label",
+   "location": "methods#thm-conservation"
+  },
+  {
+   "name": "term-watershed",
+   "type": "std:label",
+   "location": "glossary#term-watershed"
+  },
+  {
+   "name": "term-catchment",
+   "type": "std:label",
+   "location": "glossary#term-catchment"
+  }
+ ]
+}

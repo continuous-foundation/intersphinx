@@ -1,0 +1,4991 @@
+{
+ "project": "MyST Markdown Guide",
+ "version": "undefined",
+ "entries": [
+  {
+   "name": "installing",
+   "type": "std:doc",
+   "location": "installing",
+   "display": "Install the MyST Markdown Command Line Interface",
+   "priority": -1
+  },
+  {
+   "name": "quickstart",
+   "type": "std:doc",
+   "location": "quickstart",
+   "display": "Get Started",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-myst-documents",
+   "type": "std:doc",
+   "location": "quickstart-myst-documents",
+   "display": "Scientific Articles",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-executable-documents",
+   "type": "std:doc",
+   "location": "quickstart-executable-documents",
+   "display": "Executable Documents",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-static-exports",
+   "type": "std:doc",
+   "location": "quickstart-static-exports",
+   "display": "Export Static Documents",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-myst-markdown",
+   "type": "std:doc",
+   "location": "quickstart-myst-markdown",
+   "display": "Working with MyST Markdown",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-jupyter-lab-myst",
+   "type": "std:doc",
+   "location": "quickstart-jupyter-lab-myst",
+   "display": "MyST with Jupyter Interfaces",
+   "priority": -1
+  },
+  {
+   "name": "configuration",
+   "type": "std:doc",
+   "location": "configuration",
+   "display": "Configuration and content frontmatter",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter",
+   "type": "std:doc",
+   "location": "frontmatter",
+   "display": "Content frontmatter options",
+   "priority": -1
+  },
+  {
+   "name": "settings",
+   "type": "std:doc",
+   "location": "settings",
+   "display": "Project settings",
+   "priority": -1
+  },
+  {
+   "name": "table-of-contents",
+   "type": "std:doc",
+   "location": "table-of-contents",
+   "display": "Table of Contents",
+   "priority": -1
+  },
+  {
+   "name": "document-parts",
+   "type": "std:doc",
+   "location": "document-parts",
+   "display": "Document Parts",
+   "priority": -1
+  },
+  {
+   "name": "authorship",
+   "type": "std:doc",
+   "location": "authorship",
+   "display": "Authorship and attribution",
+   "priority": -1
+  },
+  {
+   "name": "typography",
+   "type": "std:doc",
+   "location": "typography",
+   "display": "Typography",
+   "priority": -1
+  },
+  {
+   "name": "admonitions",
+   "type": "std:doc",
+   "location": "admonitions",
+   "display": "Callouts & Admonitions",
+   "priority": -1
+  },
+  {
+   "name": "figures",
+   "type": "std:doc",
+   "location": "figures",
+   "display": "Images, Figures and Videos",
+   "priority": -1
+  },
+  {
+   "name": "math",
+   "type": "std:doc",
+   "location": "math",
+   "display": "Math and Equations",
+   "priority": -1
+  },
+  {
+   "name": "tables",
+   "type": "std:doc",
+   "location": "tables",
+   "display": "Tables",
+   "priority": -1
+  },
+  {
+   "name": "code",
+   "type": "std:doc",
+   "location": "code",
+   "display": "Code and Code-blocks",
+   "priority": -1
+  },
+  {
+   "name": "cross-references",
+   "type": "std:doc",
+   "location": "cross-references",
+   "display": "Cross-references",
+   "priority": -1
+  },
+  {
+   "name": "external-references",
+   "type": "std:doc",
+   "location": "external-references",
+   "display": "External References",
+   "priority": -1
+  },
+  {
+   "name": "embed",
+   "type": "std:doc",
+   "location": "embed",
+   "display": "Embed & Include Content",
+   "priority": -1
+  },
+  {
+   "name": "citations",
+   "type": "std:doc",
+   "location": "citations",
+   "display": "Citations and Bibliography",
+   "priority": -1
+  },
+  {
+   "name": "proofs-and-theorems",
+   "type": "std:doc",
+   "location": "proofs-and-theorems",
+   "display": "Proofs, Theorems and Algorithms",
+   "priority": -1
+  },
+  {
+   "name": "exercises",
+   "type": "std:doc",
+   "location": "exercises",
+   "display": "Exercises and Solutions",
+   "priority": -1
+  },
+  {
+   "name": "blocks",
+   "type": "std:doc",
+   "location": "blocks",
+   "display": "Blocks and Comments",
+   "priority": -1
+  },
+  {
+   "name": "diagrams",
+   "type": "std:doc",
+   "location": "diagrams",
+   "display": "Diagrams",
+   "priority": -1
+  },
+  {
+   "name": "asides",
+   "type": "std:doc",
+   "location": "asides",
+   "display": "Asides, Margin Content, and Sidebars",
+   "priority": -1
+  },
+  {
+   "name": "dropdowns-cards-and-tabs",
+   "type": "std:doc",
+   "location": "dropdowns-cards-and-tabs",
+   "display": "Dropdowns, Grids, Tabs and Cards",
+   "priority": -1
+  },
+  {
+   "name": "glossaries-and-terms",
+   "type": "std:doc",
+   "location": "glossaries-and-terms",
+   "display": "Glossaries, Terms, Index Pages, and Abbreviations",
+   "priority": -1
+  },
+  {
+   "name": "writing-in-latex",
+   "type": "std:doc",
+   "location": "writing-in-latex",
+   "display": "Writing in LaTeX",
+   "priority": -1
+  },
+  {
+   "name": "inline-options",
+   "type": "std:doc",
+   "location": "inline-options",
+   "display": "Inline Options",
+   "priority": -1
+  },
+  {
+   "name": "execute-notebooks",
+   "type": "std:doc",
+   "location": "execute-notebooks",
+   "display": "Execute Notebooks at Build Time",
+   "priority": -1
+  },
+  {
+   "name": "notebooks-with-markdown",
+   "type": "std:doc",
+   "location": "notebooks-with-markdown",
+   "display": "Executable Markdown Files",
+   "priority": -1
+  },
+  {
+   "name": "reuse-jupyter-outputs",
+   "type": "std:doc",
+   "location": "reuse-jupyter-outputs",
+   "display": "Embed and Reuse Jupyter Outputs",
+   "priority": -1
+  },
+  {
+   "name": "interactive-notebooks",
+   "type": "std:doc",
+   "location": "interactive-notebooks",
+   "display": "Generate and Display Rich Outputs",
+   "priority": -1
+  },
+  {
+   "name": "in-page-execution",
+   "type": "std:doc",
+   "location": "in-page-execution",
+   "display": "In-Page Execution",
+   "priority": -1
+  },
+  {
+   "name": "website-launch-buttons",
+   "type": "std:doc",
+   "location": "website-launch-buttons",
+   "display": "Launch Jupyter sessions",
+   "priority": -1
+  },
+  {
+   "name": "notebook-configuration",
+   "type": "std:doc",
+   "location": "notebook-configuration",
+   "display": "Add metadata to notebooks",
+   "priority": -1
+  },
+  {
+   "name": "md-vs-ipynb",
+   "type": "std:doc",
+   "location": "md-vs-ipynb",
+   "display": "How to choose between .ipynb and .md when writing Jupyter notebooks",
+   "priority": -1
+  },
+  {
+   "name": "website-templates",
+   "type": "std:doc",
+   "location": "website-templates",
+   "display": "Website Themes & Templates",
+   "priority": -1
+  },
+  {
+   "name": "website-navigation",
+   "type": "std:doc",
+   "location": "website-navigation",
+   "display": "Web Navigation, Structure, and Menus",
+   "priority": -1
+  },
+  {
+   "name": "website-metadata",
+   "type": "std:doc",
+   "location": "website-metadata",
+   "display": "Exposing MyST and Document Metadata",
+   "priority": -1
+  },
+  {
+   "name": "seo-and-social",
+   "type": "std:doc",
+   "location": "seo-and-social",
+   "display": "Search Engines and Social",
+   "priority": -1
+  },
+  {
+   "name": "website-style",
+   "type": "std:doc",
+   "location": "website-style",
+   "display": "Styles and CSS Classes",
+   "priority": -1
+  },
+  {
+   "name": "accessibility-and-performance",
+   "type": "std:doc",
+   "location": "accessibility-and-performance",
+   "display": "Accessibility and Performance",
+   "priority": -1
+  },
+  {
+   "name": "analytics",
+   "type": "std:doc",
+   "location": "analytics",
+   "display": "Adding Analytics to your MyST Website",
+   "priority": -1
+  },
+  {
+   "name": "website-downloads",
+   "type": "std:doc",
+   "location": "website-downloads",
+   "display": "Downloads, Links and Static Files",
+   "priority": -1
+  },
+  {
+   "name": "deployment",
+   "type": "std:doc",
+   "location": "deployment",
+   "display": "Host your MyST Site",
+   "priority": -1
+  },
+  {
+   "name": "deployment-github-pages",
+   "type": "std:doc",
+   "location": "deployment-github-pages",
+   "display": "Deploy to GitHub Pages",
+   "priority": -1
+  },
+  {
+   "name": "deployment-gitlab",
+   "type": "std:doc",
+   "location": "deployment-gitlab",
+   "display": "Deploy to GitLab Pages",
+   "priority": -1
+  },
+  {
+   "name": "deployment-curvenote",
+   "type": "std:doc",
+   "location": "deployment-curvenote",
+   "display": "Deploying to Curvenote",
+   "priority": -1
+  },
+  {
+   "name": "deployment-netlify",
+   "type": "std:doc",
+   "location": "deployment-netlify",
+   "display": "Deploying to Netlify",
+   "priority": -1
+  },
+  {
+   "name": "deployment-readthedocs",
+   "type": "std:doc",
+   "location": "deployment-readthedocs",
+   "display": "Deploy to Read the Docs",
+   "priority": -1
+  },
+  {
+   "name": "deployment-webserver",
+   "type": "std:doc",
+   "location": "deployment-webserver",
+   "display": "Deploy on an Apache web server (httpd)",
+   "priority": -1
+  },
+  {
+   "name": "website-landing-pages",
+   "type": "std:doc",
+   "location": "website-landing-pages",
+   "display": "Landing Pages",
+   "priority": -1
+  },
+  {
+   "name": "documents-exports",
+   "type": "std:doc",
+   "location": "documents-exports",
+   "display": "Exporting overview",
+   "priority": -1
+  },
+  {
+   "name": "creating-pdf-documents",
+   "type": "std:doc",
+   "location": "creating-pdf-documents",
+   "display": "Create a PDF",
+   "priority": -1
+  },
+  {
+   "name": "creating-word-documents",
+   "type": "std:doc",
+   "location": "creating-word-documents",
+   "display": "Microsoft Word",
+   "priority": -1
+  },
+  {
+   "name": "creating-jats-xml",
+   "type": "std:doc",
+   "location": "creating-jats-xml",
+   "display": "Working with JATS",
+   "priority": -1
+  },
+  {
+   "name": "creating-citation-cff",
+   "type": "std:doc",
+   "location": "creating-citation-cff",
+   "display": "Exporting CITATION.cff",
+   "priority": -1
+  },
+  {
+   "name": "plugins",
+   "type": "std:doc",
+   "location": "plugins",
+   "display": "Plugins",
+   "priority": -1
+  },
+  {
+   "name": "javascript-plugins",
+   "type": "std:doc",
+   "location": "javascript-plugins",
+   "display": "JavaScript Plugins",
+   "priority": -1
+  },
+  {
+   "name": "plugins-distribute",
+   "type": "std:doc",
+   "location": "plugins-distribute",
+   "display": "Package and distribute plugins",
+   "priority": -1
+  },
+  {
+   "name": "executable-plugins",
+   "type": "std:doc",
+   "location": "executable-plugins",
+   "display": "Write plugins in other languages",
+   "priority": -1
+  },
+  {
+   "name": "widgets",
+   "type": "std:doc",
+   "location": "widgets",
+   "display": "Widgets",
+   "priority": -1
+  },
+  {
+   "name": "plugins-debug",
+   "type": "std:doc",
+   "location": "plugins-debug",
+   "display": "Debug plugins",
+   "priority": -1
+  },
+  {
+   "name": "plugins-ast",
+   "type": "std:doc",
+   "location": "plugins-ast",
+   "display": "Generate MyST AST with Plugins",
+   "priority": -1
+  },
+  {
+   "name": "plugins-dry",
+   "type": "std:doc",
+   "location": "plugins-dry",
+   "display": "Reusable and custom document elements with plugins",
+   "priority": -1
+  },
+  {
+   "name": "plugins-reference",
+   "type": "std:doc",
+   "location": "plugins-reference",
+   "display": "Plugin API reference",
+   "priority": -1
+  },
+  {
+   "name": "install-node",
+   "type": "std:doc",
+   "location": "install-node",
+   "display": "Install NodeJS",
+   "priority": -1
+  },
+  {
+   "name": "update-myst",
+   "type": "std:doc",
+   "location": "update-myst",
+   "display": "Update the MyST Markdown Command Line Interface",
+   "priority": -1
+  },
+  {
+   "name": "commonmark",
+   "type": "std:doc",
+   "location": "commonmark",
+   "display": "CommonMark",
+   "priority": -1
+  },
+  {
+   "name": "syntax-overview",
+   "type": "std:doc",
+   "location": "syntax-overview",
+   "display": "MyST Syntax Overview",
+   "priority": -1
+  },
+  {
+   "name": "directives",
+   "type": "std:doc",
+   "location": "directives",
+   "display": "Directives",
+   "priority": -1
+  },
+  {
+   "name": "roles",
+   "type": "std:doc",
+   "location": "roles",
+   "display": "Roles",
+   "priority": -1
+  },
+  {
+   "name": "glossary",
+   "type": "std:doc",
+   "location": "glossary",
+   "display": "Glossary & Index",
+   "priority": -1
+  },
+  {
+   "name": "versions",
+   "type": "std:doc",
+   "location": "versions",
+   "display": "MyST Content Versions",
+   "priority": -1
+  },
+  {
+   "name": "overview",
+   "type": "std:doc",
+   "location": "overview",
+   "display": "Overview of the MyST stack",
+   "priority": -1
+  },
+  {
+   "name": "guiding-principles",
+   "type": "std:doc",
+   "location": "guiding-principles",
+   "display": "Guiding principles of MyST",
+   "priority": -1
+  },
+  {
+   "name": "background",
+   "type": "std:doc",
+   "location": "background",
+   "display": "History and background",
+   "priority": -1
+  },
+  {
+   "name": "contributing",
+   "type": "std:doc",
+   "location": "contributing",
+   "display": "Contribution Guide",
+   "priority": -1
+  },
+  {
+   "name": "developer",
+   "type": "std:doc",
+   "location": "developer",
+   "display": "Developer Guide",
+   "priority": -1
+  },
+  {
+   "name": "theme-developer",
+   "type": "std:doc",
+   "location": "theme-developer",
+   "display": "Develop a MyST Web Theme",
+   "priority": -1
+  },
+  {
+   "name": "contribute-templates",
+   "type": "std:doc",
+   "location": "contribute-templates",
+   "display": "Contribute a LaTeX, Word or Typst Template",
+   "priority": -1
+  },
+  {
+   "name": "contribute-docs",
+   "type": "std:doc",
+   "location": "contribute-docs",
+   "display": "Contribute to the MyST documentation",
+   "priority": -1
+  },
+  {
+   "name": "contribute-build-locally",
+   "type": "std:doc",
+   "location": "contribute-build-locally",
+   "display": "Installing & Building MyST Locally",
+   "priority": -1
+  },
+  {
+   "name": "contribute-add-feature",
+   "type": "std:doc",
+   "location": "contribute-add-feature",
+   "display": "Adding a New MyST Feature",
+   "priority": -1
+  },
+  {
+   "name": "developer-api",
+   "type": "std:doc",
+   "location": "developer-api",
+   "display": "MyST engine internals",
+   "priority": -1
+  },
+  {
+   "name": "cite",
+   "type": "std:doc",
+   "location": "cite",
+   "display": "Cite MyST Markdown",
+   "priority": -1
+  },
+  {
+   "name": "installing-myst-tabs",
+   "type": "std:label",
+   "location": "installing#installing-myst-tabs",
+   "priority": -1
+  },
+  {
+   "name": "installing-conda-forge",
+   "type": "std:label",
+   "location": "installing#installing-conda-forge",
+   "priority": -1
+  },
+  {
+   "name": "lookout-for-tutorial-actions",
+   "type": "std:label",
+   "location": "quickstart#lookout-for-tutorial-actions",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter-before",
+   "type": "std:label",
+   "location": "quickstart#frontmatter-before",
+   "display": "Figure 1:The myst theme for the 01-paper.md page without any changes made.",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter-site-title",
+   "type": "std:label",
+   "location": "quickstart#frontmatter-site-title",
+   "display": "Figure 2:The site title will control site meta tags, and the browser-tab title, which is appended to each page title in the book-theme.",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-cards",
+   "type": "std:label",
+   "location": "quickstart#quickstart-cards",
+   "priority": -1
+  },
+  {
+   "name": "quickstart-cards-code",
+   "type": "std:label",
+   "location": "quickstart#quickstart-cards-code",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter-before-pdf",
+   "type": "std:label",
+   "location": "quickstart-myst-documents#frontmatter-before-pdf",
+   "display": "Figure 1:The myst theme for the 01-paper.md page using inline document and author information.",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter-after",
+   "type": "std:label",
+   "location": "quickstart-myst-documents#frontmatter-after",
+   "display": "Figure 2:The MyST theme for the 01-paper.md page after the frontmatter changes are added. Compare this to what it looked like before in Figure 1. The structure of the HTML page has also been improved, including meta tags that are available to search engines and other programmatic indexers.",
+   "priority": -1
+  },
+  {
+   "name": "references",
+   "type": "std:label",
+   "location": "quickstart-myst-documents#references",
+   "display": "Figure 3:The references are shown automatically at the bottom of the page, and linked to the correct DOI source!",
+   "priority": -1
+  },
+  {
+   "name": "figure-hover",
+   "type": "std:label",
+   "location": "quickstart-myst-documents#figure-hover",
+   "display": "Figure 4:When you cross-reference content in MyST, they become hover-references, allowing you to stay in context when you are reading.",
+   "priority": -1
+  },
+  {
+   "name": "export-docx",
+   "type": "std:label",
+   "location": "quickstart-static-exports#export-docx",
+   "display": "Figure 1:Exporting your article to docx using myst export --docx.",
+   "priority": -1
+  },
+  {
+   "name": "export-pdf",
+   "type": "std:label",
+   "location": "quickstart-static-exports#export-pdf",
+   "display": "Figure 2:Exporting the article to a two column PDF with appropriate metadata to submit to a Journal.",
+   "priority": -1
+  },
+  {
+   "name": "jupyterlab-myst",
+   "type": "std:label",
+   "location": "quickstart-jupyter-lab-myst#jupyterlab-myst",
+   "display": "Figure 1:MyST in JupyterLab, showing frontmatter and admonitions that are natively rendered! 🎉",
+   "priority": -1
+  },
+  {
+   "name": "inline-expressions",
+   "type": "std:label",
+   "location": "quickstart-jupyter-lab-myst#inline-expressions",
+   "display": "Inline Expressions",
+   "priority": -1
+  },
+  {
+   "name": "fig:eval-array",
+   "type": "std:label",
+   "location": "quickstart-jupyter-lab-myst#fig-eval-array",
+   "display": "Figure 2:Use the {eval}`x` role to evaluate an expression, which can be text, an image, an equation, or even an ipywidgets slider.",
+   "priority": -1
+  },
+  {
+   "name": "field-behavior",
+   "type": "std:label",
+   "location": "configuration#field-behavior",
+   "display": "How project and page frontmatter interact",
+   "priority": -1
+  },
+  {
+   "name": "multiple-projects-deprecated",
+   "type": "std:label",
+   "location": "configuration#multiple-projects-deprecated",
+   "priority": -1
+  },
+  {
+   "name": "composing-myst-yml",
+   "type": "std:label",
+   "location": "configuration#composing-myst-yml",
+   "display": "Compose and extend configuration .yml files",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter",
+   "display": "Table 1:A list of available frontmatter fields and their behavior across projects and pages",
+   "priority": -1
+  },
+  {
+   "name": "titles",
+   "type": "std:label",
+   "location": "frontmatter#titles",
+   "display": "Titles",
+   "priority": -1
+  },
+  {
+   "name": "thumbnail-and-banner",
+   "type": "std:label",
+   "location": "frontmatter#thumbnail-and-banner",
+   "display": "Thumbnail & Banner",
+   "priority": -1
+  },
+  {
+   "name": "banner-example",
+   "type": "std:label",
+   "location": "frontmatter#banner-example",
+   "display": "Figure 1:Example of a banner in a site using the article-theme.",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter:authors",
+   "type": "std:label",
+   "location": "frontmatter#frontmatter-authors",
+   "display": "Authors",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-authors",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-authors",
+   "display": "Table 2:Frontmatter information for authors",
+   "priority": -1
+  },
+  {
+   "name": "social-links",
+   "type": "std:label",
+   "location": "frontmatter#social-links",
+   "display": "Social Links",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-social-links",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-social-links",
+   "display": "Table 3:Social Links for contributors and affiliations.",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-affiliations",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-affiliations",
+   "display": "Table 4:Frontmatter information for affiliations",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter:exports",
+   "type": "std:label",
+   "location": "frontmatter#frontmatter-exports",
+   "display": "Exports",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-exports",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-exports",
+   "display": "Table 5:Frontmatter export definitions",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter:downloads",
+   "type": "std:label",
+   "location": "frontmatter#frontmatter-downloads",
+   "display": "Downloads",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter-downloads",
+   "type": "std:label",
+   "location": "frontmatter#frontmatter-downloads-1",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter-downloads-code",
+   "type": "std:label",
+   "location": "frontmatter#frontmatter-downloads-code",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-downloads",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-downloads",
+   "display": "Table 6:Frontmatter download definitions",
+   "priority": -1
+  },
+  {
+   "name": "licenses",
+   "type": "std:label",
+   "location": "frontmatter#licenses",
+   "display": "Licenses",
+   "priority": -1
+  },
+  {
+   "name": "table-common-licenses",
+   "type": "std:label",
+   "location": "frontmatter#table-common-licenses",
+   "priority": -1
+  },
+  {
+   "name": "frontmatter:funding",
+   "type": "std:label",
+   "location": "frontmatter#frontmatter-funding",
+   "display": "Funding",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-venue",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-venue",
+   "display": "Table 8:Available Venue fields",
+   "priority": -1
+  },
+  {
+   "name": "publication-metadata",
+   "type": "std:label",
+   "location": "frontmatter#publication-metadata",
+   "display": "Publication Metadata",
+   "priority": -1
+  },
+  {
+   "name": "table-frontmatter-biblio",
+   "type": "std:label",
+   "location": "frontmatter#table-frontmatter-biblio",
+   "display": "Table 9:Available Volume and Issue fields",
+   "priority": -1
+  },
+  {
+   "name": "project-settings",
+   "type": "std:label",
+   "location": "settings#project-settings",
+   "display": "Available settings fields",
+   "priority": -1
+  },
+  {
+   "name": "setting:output_stderr",
+   "type": "std:label",
+   "location": "settings#setting-output-stderr",
+   "priority": -1
+  },
+  {
+   "name": "setting:output_stdout",
+   "type": "std:label",
+   "location": "settings#setting-output-stdout",
+   "priority": -1
+  },
+  {
+   "name": "setting:output_matplotlib_strings",
+   "type": "std:label",
+   "location": "settings#setting-output-matplotlib-strings",
+   "priority": -1
+  },
+  {
+   "name": "setting:parser:dollarmath",
+   "type": "std:label",
+   "location": "settings#setting-parser-dollarmath",
+   "priority": -1
+  },
+  {
+   "name": "setting:parser:strikethrough",
+   "type": "std:label",
+   "location": "settings#setting-parser-strikethrough",
+   "priority": -1
+  },
+  {
+   "name": "setting:infer_dois_from_urls",
+   "type": "std:label",
+   "location": "settings#setting-infer-dois-from-urls",
+   "priority": -1
+  },
+  {
+   "name": "setting:myst_to_tex:code_style",
+   "type": "std:label",
+   "location": "settings#setting-myst-to-tex-code-style",
+   "priority": -1
+  },
+  {
+   "name": "setting:myst_to_tex:beamer",
+   "type": "std:label",
+   "location": "settings#setting-myst-to-tex-beamer",
+   "priority": -1
+  },
+  {
+   "name": "setting:error_rules",
+   "type": "std:label",
+   "location": "settings#setting-error-rules",
+   "display": "Error Rules",
+   "priority": -1
+  },
+  {
+   "name": "toc-format",
+   "type": "std:label",
+   "location": "table-of-contents#toc-format",
+   "display": "Structure the Table of Contents",
+   "priority": -1
+  },
+  {
+   "name": "hidden-in-toc",
+   "type": "std:label",
+   "location": "table-of-contents#hidden-in-toc",
+   "display": "Hiding pages from the Table of Contents",
+   "priority": -1
+  },
+  {
+   "name": "searchable-in-toc",
+   "type": "std:label",
+   "location": "table-of-contents#searchable-in-toc",
+   "display": "Excluding pages from search",
+   "priority": -1
+  },
+  {
+   "name": "implicit-toc",
+   "type": "std:label",
+   "location": "table-of-contents#implicit-toc",
+   "display": "Implicit Table of Contents from filenames",
+   "priority": -1
+  },
+  {
+   "name": "project-exclude",
+   "type": "std:label",
+   "location": "table-of-contents#project-exclude",
+   "display": "Excluding Files",
+   "priority": -1
+  },
+  {
+   "name": "toc-format-legacy",
+   "type": "std:label",
+   "location": "table-of-contents#toc-format-legacy",
+   "display": "Compatibility with Jupyter Book v1",
+   "priority": -1
+  },
+  {
+   "name": "parts:project",
+   "type": "std:label",
+   "location": "document-parts#parts-project",
+   "display": "Parts in myst.yml Project configuration",
+   "priority": -1
+  },
+  {
+   "name": "parts:frontmatter",
+   "type": "std:label",
+   "location": "document-parts#parts-frontmatter",
+   "display": "Parts in Frontmatter",
+   "priority": -1
+  },
+  {
+   "name": "parts:blocks",
+   "type": "std:label",
+   "location": "document-parts#parts-blocks",
+   "display": "Parts with content blocks",
+   "priority": -1
+  },
+  {
+   "name": "parts:implicit",
+   "type": "std:label",
+   "location": "document-parts#parts-implicit",
+   "display": "Parts with specific header titles",
+   "priority": -1
+  },
+  {
+   "name": "parts:cell-tags",
+   "type": "std:label",
+   "location": "document-parts#parts-cell-tags",
+   "display": "Parts with Jupyter cell tags",
+   "priority": -1
+  },
+  {
+   "name": "parts:site",
+   "type": "std:label",
+   "location": "document-parts#parts-site",
+   "display": "Add website parts",
+   "priority": -1
+  },
+  {
+   "name": "parts-ast",
+   "type": "std:label",
+   "location": "document-parts#parts-ast",
+   "display": "How parts appear in the AST",
+   "priority": -1
+  },
+  {
+   "name": "ast-parse-helper",
+   "type": "std:label",
+   "location": "document-parts#ast-parse-helper",
+   "display": "Programmatically extract a part from an AST",
+   "priority": -1
+  },
+  {
+   "name": "affiliations",
+   "type": "std:label",
+   "location": "authorship#affiliations",
+   "display": "Affiliations",
+   "priority": -1
+  },
+  {
+   "name": "author:email",
+   "type": "std:label",
+   "location": "authorship#author-email",
+   "display": "Display author emails",
+   "priority": -1
+  },
+  {
+   "name": "credit-roles",
+   "type": "std:label",
+   "location": "authorship#credit-roles",
+   "display": "CRediT Contributor Roles",
+   "priority": -1
+  },
+  {
+   "name": "other-contributors",
+   "type": "std:label",
+   "location": "authorship#other-contributors",
+   "display": "Reviewers, Editors, Funding Recipients",
+   "priority": -1
+  },
+  {
+   "name": "keyboard-input",
+   "type": "std:label",
+   "location": "typography#keyboard-input",
+   "display": "Keyboard Input",
+   "priority": -1
+  },
+  {
+   "name": "abbr-role",
+   "type": "std:label",
+   "location": "typography#abbr-role",
+   "display": "Abbreviations",
+   "priority": -1
+  },
+  {
+   "name": "definition-lists",
+   "type": "std:label",
+   "location": "typography#definition-lists",
+   "display": "Definition Lists",
+   "priority": -1
+  },
+  {
+   "name": "footnotes",
+   "type": "std:label",
+   "location": "typography#footnotes",
+   "display": "Footnotes",
+   "priority": -1
+  },
+  {
+   "name": "admonitions-list",
+   "type": "std:label",
+   "location": "admonitions#admonitions-list",
+   "display": "Table 1:Named admonitions that can be used as directives",
+   "priority": -1
+  },
+  {
+   "name": "admonition-github-compatibility",
+   "type": "std:label",
+   "location": "admonitions#admonition-github-compatibility",
+   "priority": -1
+  },
+  {
+   "name": "admonition-dropdown",
+   "type": "std:label",
+   "location": "admonitions#admonition-dropdown",
+   "display": "Admonition Dropdown",
+   "priority": -1
+  },
+  {
+   "name": "image-directive",
+   "type": "std:label",
+   "location": "figures#image-directive",
+   "display": "Image directive",
+   "priority": -1
+  },
+  {
+   "name": "figure-directive",
+   "type": "std:label",
+   "location": "figures#figure-directive",
+   "display": "Figure directive",
+   "priority": -1
+  },
+  {
+   "name": "subfigure",
+   "type": "std:label",
+   "location": "figures#subfigure",
+   "display": "(a)Banff, Canada",
+   "priority": -1
+  },
+  {
+   "name": "fig_combined2",
+   "type": "std:label",
+   "location": "figures#fig-combined2",
+   "display": "(a)Banff, Canada",
+   "priority": -1
+  },
+  {
+   "name": "fig-grid",
+   "type": "std:label",
+   "location": "figures#fig-grid",
+   "display": "Figure 3:Pictures of fruit and the ocean.",
+   "priority": -1
+  },
+  {
+   "name": "figures:multiple-images",
+   "type": "std:label",
+   "location": "figures#figures-multiple-images",
+   "display": "Multiple Images",
+   "priority": -1
+  },
+  {
+   "name": "video:embed:platforms",
+   "type": "std:label",
+   "location": "figures#video-embed-platforms",
+   "display": "Embedding from video platforms",
+   "priority": -1
+  },
+  {
+   "name": "video:embed:youtube",
+   "type": "std:label",
+   "location": "figures#video-embed-youtube",
+   "display": "YouTube Videos",
+   "priority": -1
+  },
+  {
+   "name": "cross",
+   "type": "std:label",
+   "location": "math#cross",
+   "priority": -1
+  },
+  {
+   "name": "inline-math",
+   "type": "std:label",
+   "location": "math#inline-math",
+   "display": "Inline Math",
+   "priority": -1
+  },
+  {
+   "name": "dollar-math",
+   "type": "std:label",
+   "location": "math#dollar-math",
+   "display": "Dollar math equations",
+   "priority": -1
+  },
+  {
+   "name": "ams-environments",
+   "type": "std:label",
+   "location": "math#ams-environments",
+   "display": "Supported AMS Environments",
+   "priority": -1
+  },
+  {
+   "name": "referencing-equations",
+   "type": "std:label",
+   "location": "math#referencing-equations",
+   "display": "Referencing Equations",
+   "priority": -1
+  },
+  {
+   "name": "math-macros",
+   "type": "std:label",
+   "location": "math#math-macros",
+   "display": "Math Macros",
+   "priority": -1
+  },
+  {
+   "name": "typst-math",
+   "type": "std:label",
+   "location": "math#typst-math",
+   "display": "Typst-specific Math Content",
+   "priority": -1
+  },
+  {
+   "name": "tbl:areas-html-file",
+   "type": "std:label",
+   "location": "tables#tbl-areas-html-file",
+   "display": "Table 1:Area Comparisons (imported HTML file)",
+   "priority": -1
+  },
+  {
+   "name": "docs:literalinclude",
+   "type": "std:label",
+   "location": "code#docs-literalinclude",
+   "display": "Including Code Files",
+   "priority": -1
+  },
+  {
+   "name": "link-references",
+   "type": "std:label",
+   "location": "cross-references#link-references",
+   "display": "Reference using Links",
+   "priority": -1
+  },
+  {
+   "name": "reference:roles",
+   "type": "std:label",
+   "location": "cross-references#reference-roles",
+   "display": "Reference using MyST roles",
+   "priority": -1
+  },
+  {
+   "name": "ref-role",
+   "type": "std:label",
+   "location": "cross-references#ref-role",
+   "priority": -1
+  },
+  {
+   "name": "numref-role",
+   "type": "std:label",
+   "location": "cross-references#numref-role",
+   "priority": -1
+  },
+  {
+   "name": "eq-role",
+   "type": "std:label",
+   "location": "cross-references#eq-role",
+   "priority": -1
+  },
+  {
+   "name": "doc-role",
+   "type": "std:label",
+   "location": "cross-references#doc-role",
+   "priority": -1
+  },
+  {
+   "name": "download-role",
+   "type": "std:label",
+   "location": "website-downloads#download-role",
+   "display": "Inline download links with the {download} role",
+   "priority": -1
+  },
+  {
+   "name": "example-equation-targets",
+   "type": "std:label",
+   "location": "cross-references#example-equation-targets",
+   "priority": -1
+  },
+  {
+   "name": "targeting-headers",
+   "type": "std:label",
+   "location": "cross-references#targeting-headers",
+   "display": "Header Targets",
+   "priority": -1
+  },
+  {
+   "name": "header-numbering",
+   "type": "std:label",
+   "location": "cross-references#header-numbering",
+   "display": "Header Numbering",
+   "priority": -1
+  },
+  {
+   "name": "targeting-cells",
+   "type": "std:label",
+   "location": "cross-references#targeting-cells",
+   "display": "Notebook Cell Targets",
+   "priority": -1
+  },
+  {
+   "name": "fig-altair-horsepower",
+   "type": "std:label",
+   "location": "cross-references#fig-altair-horsepower",
+   "display": "Figure 1:This figure has been included from Generate and Display Rich Outputs and can be referred to in cross-references through a different label.",
+   "priority": -1
+  },
+  {
+   "name": "label-anything",
+   "type": "std:label",
+   "location": "cross-references#label-anything",
+   "display": "Label Anything",
+   "priority": -1
+  },
+  {
+   "name": "numbering",
+   "type": "std:label",
+   "location": "cross-references#numbering",
+   "display": "Numbering",
+   "priority": -1
+  },
+  {
+   "name": "myst-xref",
+   "type": "std:label",
+   "location": "external-references#myst-xref",
+   "display": "External MyST projects",
+   "priority": -1
+  },
+  {
+   "name": "myst-xref-config",
+   "type": "std:label",
+   "location": "external-references#myst-xref-config",
+   "display": "Program 1:Add references to your project configuration in your myst.yml, MyST will then provide access to all of content on those pages in links and embeds.",
+   "priority": -1
+  },
+  {
+   "name": "tbl:syntax-xref",
+   "type": "std:label",
+   "location": "external-references#tbl-syntax-xref",
+   "priority": -1
+  },
+  {
+   "name": "intersphinx",
+   "type": "std:label",
+   "location": "external-references#intersphinx",
+   "display": "Sphinx documentation",
+   "priority": -1
+  },
+  {
+   "name": "intersphinx-config",
+   "type": "std:label",
+   "location": "external-references#intersphinx-config",
+   "priority": -1
+  },
+  {
+   "name": "mylabel",
+   "type": "std:label",
+   "location": "embed#mylabel",
+   "display": "Figure 1:Here’s a cool figure.",
+   "priority": -1
+  },
+  {
+   "name": "docs:embed",
+   "type": "std:label",
+   "location": "embed#docs-embed",
+   "display": "The {embed} directive",
+   "priority": -1
+  },
+  {
+   "name": "embed-image-short-hand",
+   "type": "std:label",
+   "location": "embed#embed-image-short-hand",
+   "display": "The ![](#embed) short-hand",
+   "priority": -1
+  },
+  {
+   "name": "nice-sunset",
+   "type": "std:label",
+   "location": "embed#nice-sunset",
+   "priority": -1
+  },
+  {
+   "name": "sunset-figure",
+   "type": "std:label",
+   "location": "embed#sunset-figure",
+   "display": "Figure 2:Here’s a nice sunset with a caption!",
+   "priority": -1
+  },
+  {
+   "name": "docs:include",
+   "type": "std:label",
+   "location": "embed#docs-include",
+   "display": "The {include} directive",
+   "priority": -1
+  },
+  {
+   "name": "eg:equation-bank",
+   "type": "std:label",
+   "location": "embed#eg-equation-bank",
+   "priority": -1
+  },
+  {
+   "name": "doi-links",
+   "type": "std:label",
+   "location": "citations#doi-links",
+   "display": "Simple Referencing with a DOI Link",
+   "priority": -1
+  },
+  {
+   "name": "table-pandoc-citations",
+   "type": "std:label",
+   "location": "citations#table-pandoc-citations",
+   "display": "Table 1:Examples of Markdown citations",
+   "priority": -1
+  },
+  {
+   "name": "my-theorem",
+   "type": "std:label",
+   "location": "proofs-and-theorems#my-theorem",
+   "priority": -1
+  },
+  {
+   "name": "proof-list",
+   "type": "std:label",
+   "location": "proofs-and-theorems#proof-list",
+   "display": "Table 1:Proof kinds that can be used as directives",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof",
+   "display": "proof directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-arg",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-body",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-opts",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-class",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-label",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-enumerated",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-enumerator",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-proof-nonumber",
+   "type": "std:label",
+   "location": "proofs-and-theorems#directive-proof-nonumber",
+   "priority": -1
+  },
+  {
+   "name": "my-exercise",
+   "type": "std:label",
+   "location": "exercises#my-exercise",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise",
+   "type": "std:label",
+   "location": "exercises#directive-exercise",
+   "display": "exercise directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-arg",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-body",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-opts",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-class",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-label",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-enumerated",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-enumerator",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-nonumber",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-nonumber",
+   "priority": -1
+  },
+  {
+   "name": "directive-exercise-hidden",
+   "type": "std:label",
+   "location": "exercises#directive-exercise-hidden",
+   "priority": -1
+  },
+  {
+   "name": "my-solution",
+   "type": "std:label",
+   "location": "exercises#my-solution",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution",
+   "type": "std:label",
+   "location": "exercises#directive-solution",
+   "display": "solution directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-arg",
+   "type": "std:label",
+   "location": "exercises#directive-solution-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-body",
+   "type": "std:label",
+   "location": "exercises#directive-solution-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-opts",
+   "type": "std:label",
+   "location": "exercises#directive-solution-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-class",
+   "type": "std:label",
+   "location": "exercises#directive-solution-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-label",
+   "type": "std:label",
+   "location": "exercises#directive-solution-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-enumerated",
+   "type": "std:label",
+   "location": "exercises#directive-solution-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-enumerator",
+   "type": "std:label",
+   "location": "exercises#directive-solution-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-solution-hidden",
+   "type": "std:label",
+   "location": "exercises#directive-solution-hidden",
+   "priority": -1
+  },
+  {
+   "name": "nfactorial",
+   "type": "std:label",
+   "location": "exercises#nfactorial",
+   "priority": -1
+  },
+  {
+   "name": "nfactorial-solution",
+   "type": "std:label",
+   "location": "exercises#nfactorial-solution",
+   "priority": -1
+  },
+  {
+   "name": "nfactorial-notitle",
+   "type": "std:label",
+   "location": "exercises#nfactorial-notitle",
+   "priority": -1
+  },
+  {
+   "name": "nfactorial-notitle-solution",
+   "type": "std:label",
+   "location": "exercises#nfactorial-notitle-solution",
+   "priority": -1
+  },
+  {
+   "name": "ex1",
+   "type": "std:label",
+   "location": "exercises#ex1",
+   "priority": -1
+  },
+  {
+   "name": "exercise-aienofteas",
+   "type": "std:label",
+   "location": "exercises#exercise-aienofteas",
+   "priority": -1
+  },
+  {
+   "name": "div-and-span",
+   "type": "std:label",
+   "location": "blocks#div-and-span",
+   "display": "div and span elements",
+   "priority": -1
+  },
+  {
+   "name": "dropdowns",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#dropdowns",
+   "display": "Dropdowns",
+   "priority": -1
+  },
+  {
+   "name": "directive-card",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card",
+   "display": "card directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-arg",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-body",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-opts",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-class",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-label",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-enumerated",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-enumerator",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-url",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-url",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-header",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-header",
+   "priority": -1
+  },
+  {
+   "name": "directive-card-footer",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-card-footer",
+   "priority": -1
+  },
+  {
+   "name": "ui:buttons",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#ui-buttons",
+   "display": "Buttons",
+   "priority": -1
+  },
+  {
+   "name": "grids",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#grids",
+   "display": "Grids",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid",
+   "display": "grid directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-arg",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-body",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-opts",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-class",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-label",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-enumerated",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-grid-enumerator",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-grid-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set",
+   "display": "tab-set directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set-body",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set-opts",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set-class",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set-label",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set-enumerated",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-set-enumerator",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-set-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item",
+   "display": "tab-item directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-arg",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-body",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-opts",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-class",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-label",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-enumerated",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-enumerator",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-sync",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-sync",
+   "priority": -1
+  },
+  {
+   "name": "directive-tab-item-selected",
+   "type": "std:label",
+   "location": "dropdowns-cards-and-tabs#directive-tab-item-selected",
+   "priority": -1
+  },
+  {
+   "name": "term-glossary",
+   "type": "std:label",
+   "location": "glossaries-and-terms#term-glossary",
+   "priority": -1
+  },
+  {
+   "name": "term-term",
+   "type": "std:label",
+   "location": "glossaries-and-terms#term-term",
+   "priority": -1
+  },
+  {
+   "name": "term-index",
+   "type": "std:label",
+   "location": "glossaries-and-terms#term-index",
+   "priority": -1
+  },
+  {
+   "name": "term-index entry",
+   "type": "std:label",
+   "location": "glossaries-and-terms#term-index-entry",
+   "priority": -1
+  },
+  {
+   "name": "index-xkq5aplful",
+   "type": "std:label",
+   "location": "glossaries-and-terms#index-xkq5aplful",
+   "priority": -1
+  },
+  {
+   "name": "index-ibgux8vrxo",
+   "type": "std:label",
+   "location": "glossaries-and-terms#index-ibgux8vrxo",
+   "priority": -1
+  },
+  {
+   "name": "index-yuwtqeuydr",
+   "type": "std:label",
+   "location": "glossaries-and-terms#index-yuwtqeuydr",
+   "priority": -1
+  },
+  {
+   "name": "abbreviations",
+   "type": "std:label",
+   "location": "glossaries-and-terms#abbreviations",
+   "display": "Abbreviations",
+   "priority": -1
+  },
+  {
+   "name": "fig:latex-preview",
+   "type": "std:label",
+   "location": "writing-in-latex#fig-latex-preview",
+   "display": "Figure 1:The MyST server will serve the preview of your document and show live changes.",
+   "priority": -1
+  },
+  {
+   "name": "fig:latex-pipe",
+   "type": "std:label",
+   "location": "writing-in-latex#fig-latex-pipe",
+   "display": "Figure 2:The process of parsing and rendering LaTeX with MyST. The LaTeX content can be transformed into other modern PDF renders such as Typst or rendered online with the current MyST content.",
+   "priority": -1
+  },
+  {
+   "name": "latex-error-reporting",
+   "type": "std:label",
+   "location": "writing-in-latex#latex-error-reporting",
+   "display": "Error Reporting",
+   "priority": -1
+  },
+  {
+   "name": "fig:latex-errors",
+   "type": "std:label",
+   "location": "writing-in-latex#fig-latex-errors",
+   "display": "Figure 3:Error messages and warnings are specific and actionable using MyST.",
+   "priority": -1
+  },
+  {
+   "name": "install-jupyter-server",
+   "type": "std:label",
+   "location": "execute-notebooks#install-jupyter-server",
+   "display": "Install Jupyter Server",
+   "priority": -1
+  },
+  {
+   "name": "kernel-specification",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#kernel-specification",
+   "display": "Kernel specification",
+   "priority": -1
+  },
+  {
+   "name": "table-kernelspec",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#table-kernelspec",
+   "display": "Table 1:A list of available kernelspec fields",
+   "priority": -1
+  },
+  {
+   "name": "code-cell",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#code-cell",
+   "display": "Code cells with the {code-cell} directive",
+   "priority": -1
+  },
+  {
+   "name": "code-cell:linenos",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#code-cell-linenos",
+   "display": "Add line numbers and highlighting to {code-cell} directives",
+   "priority": -1
+  },
+  {
+   "name": "myst:inline-expressions",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#myst-inline-expressions",
+   "display": "Inline expressions with the {eval} role",
+   "priority": -1
+  },
+  {
+   "name": "compatibility-jupytext",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#compatibility-jupytext",
+   "display": "Compatibility with jupytext",
+   "priority": -1
+  },
+  {
+   "name": "execute-config",
+   "type": "std:label",
+   "location": "notebooks-with-markdown#execute-config",
+   "display": "Control of execution",
+   "priority": -1
+  },
+  {
+   "name": "reuse-jupyter-outputs",
+   "type": "std:label",
+   "location": "reuse-jupyter-outputs#reuse-jupyter-outputs",
+   "display": "Figure 1:A scientific article with two figures created in Jupyter Notebooks. Each figure can be labeled directly in the notebook and reused in any other page directly.",
+   "priority": -1
+  },
+  {
+   "name": "label-a-notebook-cell",
+   "type": "std:label",
+   "location": "reuse-jupyter-outputs#label-a-notebook-cell",
+   "display": "Label a Notebook Cell",
+   "priority": -1
+  },
+  {
+   "name": "mytable",
+   "type": "std:label",
+   "location": "reuse-jupyter-outputs#mytable",
+   "display": "Table 1:This is my table",
+   "priority": -1
+  },
+  {
+   "name": "myothertable",
+   "type": "std:label",
+   "location": "reuse-jupyter-outputs#myothertable",
+   "display": "Table 2:This is my table caption!",
+   "priority": -1
+  },
+  {
+   "name": "img:altair-horsepower",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-altair-horsepower",
+   "priority": -1
+  },
+  {
+   "name": "img:altair-horsepower-code",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-altair-horsepower-code",
+   "priority": -1
+  },
+  {
+   "name": "img:altair-horsepower-outputs",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-altair-horsepower-outputs",
+   "priority": -1
+  },
+  {
+   "name": "img:altair-horsepower-outputs-0",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-altair-horsepower-outputs-0",
+   "priority": -1
+  },
+  {
+   "name": "img:mpl",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-mpl",
+   "display": "Figure 1:Horsepower and miles per gallon, from vega_datasets",
+   "priority": -1
+  },
+  {
+   "name": "img:mpl-code",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-mpl-code",
+   "priority": -1
+  },
+  {
+   "name": "img:mpl-outputs",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-mpl-outputs",
+   "priority": -1
+  },
+  {
+   "name": "img:mpl-outputs-0",
+   "type": "std:label",
+   "location": "interactive-notebooks#img-mpl-outputs-0",
+   "priority": -1
+  },
+  {
+   "name": "tbl:data-cars",
+   "type": "std:label",
+   "location": "interactive-notebooks#tbl-data-cars",
+   "priority": -1
+  },
+  {
+   "name": "tbl:data-cars-code",
+   "type": "std:label",
+   "location": "interactive-notebooks#tbl-data-cars-code",
+   "priority": -1
+  },
+  {
+   "name": "tbl:data-cars-outputs",
+   "type": "std:label",
+   "location": "interactive-notebooks#tbl-data-cars-outputs",
+   "priority": -1
+  },
+  {
+   "name": "tbl:data-cars-outputs-0",
+   "type": "std:label",
+   "location": "interactive-notebooks#tbl-data-cars-outputs-0",
+   "priority": -1
+  },
+  {
+   "name": "notebooks:cell-visibility",
+   "type": "std:label",
+   "location": "interactive-notebooks#notebooks-cell-visibility",
+   "display": "Control cell visibility",
+   "priority": -1
+  },
+  {
+   "name": "binder-option-repository",
+   "type": "std:label",
+   "location": "in-page-execution#binder-option-repository",
+   "display": "Choose the repository for your kernel environment",
+   "priority": -1
+  },
+  {
+   "name": "binder-option-branch",
+   "type": "std:label",
+   "location": "in-page-execution#binder-option-branch",
+   "display": "Choose a branch or ref for your environment",
+   "priority": -1
+  },
+  {
+   "name": "binder-option-service",
+   "type": "std:label",
+   "location": "in-page-execution#binder-option-service",
+   "display": "Choose the BinderHub service for computation",
+   "priority": -1
+  },
+  {
+   "name": "binder-option-repoprovider",
+   "type": "std:label",
+   "location": "in-page-execution#binder-option-repoprovider",
+   "display": "Choose a repository provider other than GitHub",
+   "priority": -1
+  },
+  {
+   "name": "thebe-jupyter-server",
+   "type": "std:label",
+   "location": "in-page-execution#thebe-jupyter-server",
+   "display": "Use a local or remote Jupyter server for in-page execution",
+   "priority": -1
+  },
+  {
+   "name": "start-a-local-jupyter-server",
+   "type": "std:label",
+   "location": "in-page-execution#start-a-local-jupyter-server",
+   "display": "Start a local Jupyter server for in-page computation",
+   "priority": -1
+  },
+  {
+   "name": "jupyterlite",
+   "type": "std:label",
+   "location": "in-page-execution#jupyterlite",
+   "display": "Use JupyterLite and WebAssembly for in-page computation",
+   "priority": -1
+  },
+  {
+   "name": "notebook-tags",
+   "type": "std:label",
+   "location": "notebook-configuration#notebook-tags",
+   "display": "Tags for an entire notebook",
+   "priority": -1
+  },
+  {
+   "name": "notebook-tags-ipynb",
+   "type": "std:label",
+   "location": "notebook-configuration#notebook-tags-ipynb",
+   "display": "ipynb notebooks",
+   "priority": -1
+  },
+  {
+   "name": "notebook-cell-tags",
+   "type": "std:label",
+   "location": "notebook-configuration#notebook-cell-tags",
+   "display": "Tags for a cell in a notebook",
+   "priority": -1
+  },
+  {
+   "name": "tbl:notebook-cell-tags",
+   "type": "std:label",
+   "location": "notebook-configuration#tbl-notebook-cell-tags",
+   "display": "Table 1:Notebook cell tags with special meanings",
+   "priority": -1
+  },
+  {
+   "name": "default-web-themes",
+   "type": "std:label",
+   "location": "website-templates#default-web-themes",
+   "display": "Themes bundled with MyST",
+   "priority": -1
+  },
+  {
+   "name": "site-options",
+   "type": "std:label",
+   "location": "website-templates#site-options",
+   "display": "Site Options",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme",
+   "display": "book-theme template",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-opts",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-opts",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-hide_toc",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-hide-toc",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-hide_footer_links",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-hide-footer-links",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-hide_outline",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-hide-outline",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-hide_title_block",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-hide-title-block",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-hide_authors",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-hide-authors",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-hide_search",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-hide-search",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-outline_maxdepth",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-outline-maxdepth",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-twitter",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-twitter",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-favicon",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-favicon",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-logo",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-logo",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-logo_dark",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-logo-dark",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-logo_text",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-logo-text",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-logo_url",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-logo-url",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-logo_alt",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-logo-alt",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-analytics_google",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-analytics-google",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-analytics_plausible",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-analytics-plausible",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-numbered_references",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-numbered-references",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-folders",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-folders",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-internal_domains",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-internal-domains",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-book-theme-style",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-book-theme-style",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme",
+   "display": "article-theme template",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-opts",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-opts",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-hide_toc",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-hide-toc",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-hide_footer_links",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-hide-footer-links",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-hide_outline",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-hide-outline",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-hide_authors",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-hide-authors",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-outline_maxdepth",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-outline-maxdepth",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-twitter",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-twitter",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-favicon",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-favicon",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-logo",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-logo",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-logo_dark",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-logo-dark",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-logo_text",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-logo-text",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-logo_url",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-logo-url",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-logo_alt",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-logo-alt",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-analytics_google",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-analytics-google",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-analytics_plausible",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-analytics-plausible",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-numbered_references",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-numbered-references",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-folders",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-folders",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-internal_domains",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-internal-domains",
+   "priority": -1
+  },
+  {
+   "name": "template-site-myst-article-theme-style",
+   "type": "std:label",
+   "location": "website-templates#template-site-myst-article-theme-style",
+   "priority": -1
+  },
+  {
+   "name": "site-url-folders",
+   "type": "std:label",
+   "location": "website-templates#site-url-folders",
+   "display": "Folder-based URL structures",
+   "priority": -1
+  },
+  {
+   "name": "site-redirects",
+   "type": "std:label",
+   "location": "website-templates#site-redirects",
+   "display": "Redirect old URLs",
+   "priority": -1
+  },
+  {
+   "name": "site-options-page",
+   "type": "std:label",
+   "location": "website-templates#site-options-page",
+   "display": "Page Options",
+   "priority": -1
+  },
+  {
+   "name": "page-site-options-note",
+   "type": "std:label",
+   "location": "website-templates#page-site-options-note",
+   "priority": -1
+  },
+  {
+   "name": "navigation:header",
+   "type": "std:label",
+   "location": "website-navigation#navigation-header",
+   "display": "Header",
+   "priority": -1
+  },
+  {
+   "name": "site-navigation",
+   "type": "std:label",
+   "location": "website-navigation#site-navigation",
+   "display": "Site navigation",
+   "priority": -1
+  },
+  {
+   "name": "navigation:sidebar-primary",
+   "type": "std:label",
+   "location": "website-navigation#navigation-sidebar-primary",
+   "display": "Primary sidebar (Table of Contents)",
+   "priority": -1
+  },
+  {
+   "name": "navigation:content-window",
+   "type": "std:label",
+   "location": "website-navigation#navigation-content-window",
+   "display": "Content window",
+   "priority": -1
+  },
+  {
+   "name": "navigation:sidebar-secondary",
+   "type": "std:label",
+   "location": "website-navigation#navigation-sidebar-secondary",
+   "display": "Secondary sidebar",
+   "priority": -1
+  },
+  {
+   "name": "navigation:banner",
+   "type": "std:label",
+   "location": "website-navigation#navigation-banner",
+   "display": "Banner",
+   "priority": -1
+  },
+  {
+   "name": "navigation:footer",
+   "type": "std:label",
+   "location": "website-navigation#navigation-footer",
+   "display": "Footer",
+   "priority": -1
+  },
+  {
+   "name": "data-url",
+   "type": "std:label",
+   "location": "website-metadata#data-url",
+   "display": "Page document metadata as .json data URLs",
+   "priority": -1
+  },
+  {
+   "name": "myst-xref-json",
+   "type": "std:label",
+   "location": "website-metadata#myst-xref-json",
+   "display": "MyST cross-reference data with myst.xref.json",
+   "priority": -1
+  },
+  {
+   "name": "myst-xref-json-example",
+   "type": "std:label",
+   "location": "website-metadata#myst-xref-json-example",
+   "priority": -1
+  },
+  {
+   "name": "myst-xref-json-fields",
+   "type": "std:label",
+   "location": "website-metadata#myst-xref-json-fields",
+   "priority": -1
+  },
+  {
+   "name": "cors-settings",
+   "type": "std:label",
+   "location": "website-metadata#cors-settings",
+   "display": "Ensure your document is referenceable with CORS",
+   "priority": -1
+  },
+  {
+   "name": "style-sheet",
+   "type": "std:label",
+   "location": "website-style#style-sheet",
+   "display": "Add a Style Sheet (CSS) to your website",
+   "priority": -1
+  },
+  {
+   "name": "add-css-classes",
+   "type": "std:label",
+   "location": "website-style#add-css-classes",
+   "display": "Add CSS Classes to content and blocks",
+   "priority": -1
+  },
+  {
+   "name": "built-in-css",
+   "type": "std:label",
+   "location": "website-style#built-in-css",
+   "display": "Built-in CSS Classes",
+   "priority": -1
+  },
+  {
+   "name": "light-dark-css",
+   "type": "std:label",
+   "location": "website-style#light-dark-css",
+   "display": "Provide Light and Dark Mode images",
+   "priority": -1
+  },
+  {
+   "name": "a11y:monitor",
+   "type": "std:label",
+   "location": "accessibility-and-performance#a11y-monitor",
+   "display": "How we monitor accessibility",
+   "priority": -1
+  },
+  {
+   "name": "a11y:contribute",
+   "type": "std:label",
+   "location": "accessibility-and-performance#a11y-contribute",
+   "display": "Where can I follow along or contribute?",
+   "priority": -1
+  },
+  {
+   "name": "a11y:check-your-site",
+   "type": "std:label",
+   "location": "accessibility-and-performance#a11y-check-your-site",
+   "display": "How can I check the accessibility of my own site?",
+   "priority": -1
+  },
+  {
+   "name": "downloads:static-files",
+   "type": "std:label",
+   "location": "website-downloads#downloads-static-files",
+   "display": "Include static files with stable links",
+   "priority": -1
+  },
+  {
+   "name": "download-link",
+   "type": "std:label",
+   "location": "website-downloads#download-link",
+   "display": "Download panel with downloads: frontmatter",
+   "priority": -1
+  },
+  {
+   "name": "config-page-download",
+   "type": "std:label",
+   "location": "website-downloads#config-page-download",
+   "priority": -1
+  },
+  {
+   "name": "config-proj-download",
+   "type": "std:label",
+   "location": "website-downloads#config-proj-download",
+   "priority": -1
+  },
+  {
+   "name": "multiple-downloads",
+   "type": "std:label",
+   "location": "website-downloads#multiple-downloads",
+   "display": "Example: Define multiple downloads at once",
+   "priority": -1
+  },
+  {
+   "name": "include-exported-pdf",
+   "type": "std:label",
+   "location": "website-downloads#include-exported-pdf",
+   "display": "How to include an exported PDF with your site",
+   "priority": -1
+  },
+  {
+   "name": "deployment-comparison",
+   "type": "std:label",
+   "location": "deployment#deployment-comparison",
+   "display": "Table 1:High-Level Comparison of MyST Site Deployment Types",
+   "priority": -1
+  },
+  {
+   "name": "deploy:base-url",
+   "type": "std:label",
+   "location": "deployment#deploy-base-url",
+   "display": "Custom domains and the base URL",
+   "priority": -1
+  },
+  {
+   "name": "static-web-services-dropdown",
+   "type": "std:label",
+   "location": "deployment#static-web-services-dropdown",
+   "priority": -1
+  },
+  {
+   "name": "split-image-cta",
+   "type": "std:label",
+   "location": "website-landing-pages#split-image-cta",
+   "display": "Split-Image",
+   "priority": -1
+  },
+  {
+   "name": "justified-cta",
+   "type": "std:label",
+   "location": "website-landing-pages#justified-cta",
+   "display": "Justified",
+   "priority": -1
+  },
+  {
+   "name": "centered-cta",
+   "type": "std:label",
+   "location": "website-landing-pages#centered-cta",
+   "display": "Centered",
+   "priority": -1
+  },
+  {
+   "name": "logo-cloud-cta",
+   "type": "std:label",
+   "location": "website-landing-pages#logo-cloud-cta",
+   "display": "Logo Cloud",
+   "priority": -1
+  },
+  {
+   "name": "types-of-exports",
+   "type": "std:label",
+   "location": "documents-exports#types-of-exports",
+   "display": "List of formats you can export",
+   "priority": -1
+  },
+  {
+   "name": "table-export-docs",
+   "type": "std:label",
+   "location": "documents-exports#table-export-docs",
+   "display": "Table 1:Frontmatter Export Formats",
+   "priority": -1
+  },
+  {
+   "name": "exports-page-frontmatter",
+   "type": "std:label",
+   "location": "documents-exports#exports-page-frontmatter",
+   "priority": -1
+  },
+  {
+   "name": "articles-or-article",
+   "type": "std:label",
+   "location": "documents-exports#articles-or-article",
+   "priority": -1
+  },
+  {
+   "name": "export-templates",
+   "type": "std:label",
+   "location": "documents-exports#export-templates",
+   "display": "Choose a template",
+   "priority": -1
+  },
+  {
+   "name": "reuse-export-outputs",
+   "type": "std:label",
+   "location": "documents-exports#reuse-export-outputs",
+   "display": "Re-use export outputs for download buttons",
+   "priority": -1
+  },
+  {
+   "name": "export:myst",
+   "type": "std:label",
+   "location": "documents-exports#export-myst",
+   "display": "Export MyST Markdown from another document format",
+   "priority": -1
+  },
+  {
+   "name": "fig-export-to-pdf",
+   "type": "std:label",
+   "location": "creating-pdf-documents#fig-export-to-pdf",
+   "display": "Figure 1:Export to over 400 journal templates from a MyST Markdown file, which uses \\LaTeX and can create print-ready, multi-column, professional PDF documents.",
+   "priority": -1
+  },
+  {
+   "name": "myst-documents-tutorial-card",
+   "type": "std:label",
+   "location": "creating-pdf-documents#myst-documents-tutorial-card",
+   "priority": -1
+  },
+  {
+   "name": "export-frontmatter-pdf",
+   "type": "std:label",
+   "location": "creating-pdf-documents#export-frontmatter-pdf",
+   "priority": -1
+  },
+  {
+   "name": "render-latex",
+   "type": "std:label",
+   "location": "creating-pdf-documents#render-latex",
+   "display": "Rendering PDFs with \\LaTeX",
+   "priority": -1
+  },
+  {
+   "name": "install-latex",
+   "type": "std:label",
+   "location": "creating-pdf-documents#install-latex",
+   "display": "Install \\LaTeX",
+   "priority": -1
+  },
+  {
+   "name": "rendering-pdfs-with-typst",
+   "type": "std:label",
+   "location": "creating-pdf-documents#rendering-pdfs-with-typst",
+   "display": "LaTeX export gotchas",
+   "priority": -1
+  },
+  {
+   "name": "typst:install",
+   "type": "std:label",
+   "location": "creating-pdf-documents#typst-install",
+   "display": "How to install Typst",
+   "priority": -1
+  },
+  {
+   "name": "multi-article-exports",
+   "type": "std:label",
+   "location": "creating-pdf-documents#multi-article-exports",
+   "display": "Multi-Article Exports",
+   "priority": -1
+  },
+  {
+   "name": "fig-export-to-word",
+   "type": "std:label",
+   "location": "creating-word-documents#fig-export-to-word",
+   "display": "Figure 1:Export to a Microsoft Word document to easily share with your colleagues.",
+   "priority": -1
+  },
+  {
+   "name": "export-frontmatter-word",
+   "type": "std:label",
+   "location": "creating-word-documents#export-frontmatter-word",
+   "priority": -1
+  },
+  {
+   "name": "export-word-link",
+   "type": "std:label",
+   "location": "creating-word-documents#export-word-link",
+   "display": "Figure 2:Allow word to fix links for cross-references and citations.",
+   "priority": -1
+  },
+  {
+   "name": "convert-word-equations",
+   "type": "std:label",
+   "location": "creating-word-documents#convert-word-equations",
+   "display": "Figure 3:To fix equations in Word, use the equation toolbar to select LaTeX and from the dropdown select, all professional, then click convert.",
+   "priority": -1
+  },
+  {
+   "name": "plugins:use",
+   "type": "std:label",
+   "location": "plugins#plugins-use",
+   "display": "Use plugins in your MyST project",
+   "priority": -1
+  },
+  {
+   "name": "defining-a-new-directive",
+   "type": "std:label",
+   "location": "javascript-plugins#defining-a-new-directive",
+   "display": "Defining a new directive",
+   "priority": -1
+  },
+  {
+   "name": "picsum-js-source",
+   "type": "std:label",
+   "location": "javascript-plugins#picsum-js-source",
+   "display": "Program 1:A plugin to add an picsum directive that includes a beautiful, random picture based on a size and optional ID string.",
+   "priority": -1
+  },
+  {
+   "name": "plugins:multi-page",
+   "type": "std:label",
+   "location": "javascript-plugins#plugins-multi-page",
+   "priority": -1
+  },
+  {
+   "name": "plugin:distribute-url",
+   "type": "std:label",
+   "location": "plugins-distribute#plugin-distribute-url",
+   "display": "Distribute your plugin via a URL",
+   "priority": -1
+  },
+  {
+   "name": "executable-plugins",
+   "type": "std:label",
+   "location": "executable-plugins#executable-plugins",
+   "display": "How executable plugins work",
+   "priority": -1
+  },
+  {
+   "name": "debug-mode",
+   "type": "std:label",
+   "location": "plugins-debug#debug-mode",
+   "display": "Debug mode",
+   "priority": -1
+  },
+  {
+   "name": "plugins:ctx",
+   "type": "std:label",
+   "location": "plugins-ast#plugins-ctx",
+   "display": "Parse MyST markdown to AST in a directive or role",
+   "priority": -1
+  },
+  {
+   "name": "code:ast",
+   "type": "std:label",
+   "location": "plugins-ast#code-ast",
+   "display": "Program 1:The AST of a card directive, produced by the MyST sandbox.",
+   "priority": -1
+  },
+  {
+   "name": "plugins:api",
+   "type": "std:label",
+   "location": "plugins-reference#plugins-api",
+   "display": "MystPlugin",
+   "priority": -1
+  },
+  {
+   "name": "plugins:directive-spec",
+   "type": "std:label",
+   "location": "plugins-reference#plugins-directive-spec",
+   "display": "DirectiveSpec",
+   "priority": -1
+  },
+  {
+   "name": "plugins:role-spec",
+   "type": "std:label",
+   "location": "plugins-reference#plugins-role-spec",
+   "display": "RoleSpec",
+   "priority": -1
+  },
+  {
+   "name": "plugins:transform-spec",
+   "type": "std:label",
+   "location": "plugins-reference#plugins-transform-spec",
+   "display": "TransformSpec",
+   "priority": -1
+  },
+  {
+   "name": "plugins:warnings",
+   "type": "std:label",
+   "location": "plugins-reference#plugins-warnings",
+   "display": "Warnings and errors",
+   "priority": -1
+  },
+  {
+   "name": "setex-headings",
+   "type": "std:label",
+   "location": "commonmark#setex-headings",
+   "display": "Setext Headings",
+   "priority": -1
+  },
+  {
+   "name": "inline-links",
+   "type": "std:label",
+   "location": "commonmark#inline-links",
+   "display": "Inline links",
+   "priority": -1
+  },
+  {
+   "name": "md:image",
+   "type": "std:label",
+   "location": "commonmark#md-image",
+   "display": "Inline images",
+   "priority": -1
+  },
+  {
+   "name": "syntax:directives",
+   "type": "std:label",
+   "location": "syntax-overview#syntax-directives",
+   "display": "Directives",
+   "priority": -1
+  },
+  {
+   "name": "example-fence",
+   "type": "std:label",
+   "location": "syntax-overview#example-fence",
+   "priority": -1
+  },
+  {
+   "name": "nesting-content",
+   "type": "std:label",
+   "location": "syntax-overview#nesting-content",
+   "display": "Nesting content blocks in Markdown",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition",
+   "type": "std:label",
+   "location": "directives#directive-admonition",
+   "display": "admonition directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-arg",
+   "type": "std:label",
+   "location": "directives#directive-admonition-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-body",
+   "type": "std:label",
+   "location": "directives#directive-admonition-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-opts",
+   "type": "std:label",
+   "location": "directives#directive-admonition-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-class",
+   "type": "std:label",
+   "location": "directives#directive-admonition-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-label",
+   "type": "std:label",
+   "location": "directives#directive-admonition-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-admonition-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-admonition-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-icon",
+   "type": "std:label",
+   "location": "directives#directive-admonition-icon",
+   "priority": -1
+  },
+  {
+   "name": "directive-admonition-open",
+   "type": "std:label",
+   "location": "directives#directive-admonition-open",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside",
+   "type": "std:label",
+   "location": "directives#directive-aside",
+   "display": "aside directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-arg",
+   "type": "std:label",
+   "location": "directives#directive-aside-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-body",
+   "type": "std:label",
+   "location": "directives#directive-aside-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-opts",
+   "type": "std:label",
+   "location": "directives#directive-aside-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-class",
+   "type": "std:label",
+   "location": "directives#directive-aside-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-label",
+   "type": "std:label",
+   "location": "directives#directive-aside-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-aside-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-aside-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-aside-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography",
+   "type": "std:label",
+   "location": "directives#directive-bibliography",
+   "display": "bibliography directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography-opts",
+   "type": "std:label",
+   "location": "directives#directive-bibliography-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography-class",
+   "type": "std:label",
+   "location": "directives#directive-bibliography-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography-label",
+   "type": "std:label",
+   "location": "directives#directive-bibliography-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-bibliography-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-bibliography-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-bibliography-filter",
+   "type": "std:label",
+   "location": "directives#directive-bibliography-filter",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote",
+   "type": "std:label",
+   "location": "directives#directive-blockquote",
+   "display": "blockquote directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote-body",
+   "type": "std:label",
+   "location": "directives#directive-blockquote-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote-opts",
+   "type": "std:label",
+   "location": "directives#directive-blockquote-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote-class",
+   "type": "std:label",
+   "location": "directives#directive-blockquote-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote-label",
+   "type": "std:label",
+   "location": "directives#directive-blockquote-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-blockquote-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-blockquote-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-blockquote-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-code",
+   "type": "std:label",
+   "location": "directives#directive-code",
+   "display": "code directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-arg",
+   "type": "std:label",
+   "location": "directives#directive-code-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-body",
+   "type": "std:label",
+   "location": "directives#directive-code-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-opts",
+   "type": "std:label",
+   "location": "directives#directive-code-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-class",
+   "type": "std:label",
+   "location": "directives#directive-code-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-label",
+   "type": "std:label",
+   "location": "directives#directive-code-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-code-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-code-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-caption",
+   "type": "std:label",
+   "location": "directives#directive-code-caption",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-linenos",
+   "type": "std:label",
+   "location": "directives#directive-code-linenos",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-lineno-start",
+   "type": "std:label",
+   "location": "directives#directive-code-lineno-start",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-number-lines",
+   "type": "std:label",
+   "location": "directives#directive-code-number-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-emphasize-lines",
+   "type": "std:label",
+   "location": "directives#directive-code-emphasize-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-filename",
+   "type": "std:label",
+   "location": "directives#directive-code-filename",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell",
+   "type": "std:label",
+   "location": "directives#directive-code-cell",
+   "display": "code-cell directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-arg",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-body",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-opts",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-class",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-label",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-caption",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-caption",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-linenos",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-linenos",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-lineno-start",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-lineno-start",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-number-lines",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-number-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-emphasize-lines",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-emphasize-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-filename",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-filename",
+   "priority": -1
+  },
+  {
+   "name": "directive-code-cell-tags",
+   "type": "std:label",
+   "location": "directives#directive-code-cell-tags",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table",
+   "type": "std:label",
+   "location": "directives#directive-csv-table",
+   "display": "csv-table directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-arg",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-body",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-opts",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-class",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-label",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-header",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-header",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-header-rows",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-header-rows",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-align",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-align",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-delim",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-delim",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-keepspace",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-keepspace",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-quote",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-quote",
+   "priority": -1
+  },
+  {
+   "name": "directive-csv-table-escape",
+   "type": "std:label",
+   "location": "directives#directive-csv-table-escape",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown",
+   "type": "std:label",
+   "location": "directives#directive-dropdown",
+   "display": "dropdown directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-arg",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-body",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-opts",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-class",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-label",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-dropdown-open",
+   "type": "std:label",
+   "location": "directives#directive-dropdown-open",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed",
+   "type": "std:label",
+   "location": "directives#directive-embed",
+   "display": "embed directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-arg",
+   "type": "std:label",
+   "location": "directives#directive-embed-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-opts",
+   "type": "std:label",
+   "location": "directives#directive-embed-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-class",
+   "type": "std:label",
+   "location": "directives#directive-embed-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-label",
+   "type": "std:label",
+   "location": "directives#directive-embed-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-embed-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-embed-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-remove-input",
+   "type": "std:label",
+   "location": "directives#directive-embed-remove-input",
+   "priority": -1
+  },
+  {
+   "name": "directive-embed-remove-output",
+   "type": "std:label",
+   "location": "directives#directive-embed-remove-output",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure",
+   "type": "std:label",
+   "location": "directives#directive-figure",
+   "display": "figure directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-arg",
+   "type": "std:label",
+   "location": "directives#directive-figure-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-body",
+   "type": "std:label",
+   "location": "directives#directive-figure-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-opts",
+   "type": "std:label",
+   "location": "directives#directive-figure-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-class",
+   "type": "std:label",
+   "location": "directives#directive-figure-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-label",
+   "type": "std:label",
+   "location": "directives#directive-figure-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-figure-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-figure-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-height",
+   "type": "std:label",
+   "location": "directives#directive-figure-height",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-width",
+   "type": "std:label",
+   "location": "directives#directive-figure-width",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-alt",
+   "type": "std:label",
+   "location": "directives#directive-figure-alt",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-align",
+   "type": "std:label",
+   "location": "directives#directive-figure-align",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-remove-input",
+   "type": "std:label",
+   "location": "directives#directive-figure-remove-input",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-remove-output",
+   "type": "std:label",
+   "location": "directives#directive-figure-remove-output",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-placeholder",
+   "type": "std:label",
+   "location": "directives#directive-figure-placeholder",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-no-subfigures",
+   "type": "std:label",
+   "location": "directives#directive-figure-no-subfigures",
+   "priority": -1
+  },
+  {
+   "name": "directive-figure-kind",
+   "type": "std:label",
+   "location": "directives#directive-figure-kind",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary",
+   "type": "std:label",
+   "location": "directives#directive-glossary",
+   "display": "glossary directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary-body",
+   "type": "std:label",
+   "location": "directives#directive-glossary-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary-opts",
+   "type": "std:label",
+   "location": "directives#directive-glossary-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary-class",
+   "type": "std:label",
+   "location": "directives#directive-glossary-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary-label",
+   "type": "std:label",
+   "location": "directives#directive-glossary-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-glossary-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-glossary-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-glossary-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe",
+   "type": "std:label",
+   "location": "directives#directive-iframe",
+   "display": "iframe directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-arg",
+   "type": "std:label",
+   "location": "directives#directive-iframe-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-body",
+   "type": "std:label",
+   "location": "directives#directive-iframe-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-opts",
+   "type": "std:label",
+   "location": "directives#directive-iframe-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-class",
+   "type": "std:label",
+   "location": "directives#directive-iframe-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-label",
+   "type": "std:label",
+   "location": "directives#directive-iframe-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-iframe-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-iframe-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-width",
+   "type": "std:label",
+   "location": "directives#directive-iframe-width",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-align",
+   "type": "std:label",
+   "location": "directives#directive-iframe-align",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-title",
+   "type": "std:label",
+   "location": "directives#directive-iframe-title",
+   "priority": -1
+  },
+  {
+   "name": "directive-iframe-placeholder",
+   "type": "std:label",
+   "location": "directives#directive-iframe-placeholder",
+   "priority": -1
+  },
+  {
+   "name": "directive-image",
+   "type": "std:label",
+   "location": "directives#directive-image",
+   "display": "image directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-arg",
+   "type": "std:label",
+   "location": "directives#directive-image-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-opts",
+   "type": "std:label",
+   "location": "directives#directive-image-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-class",
+   "type": "std:label",
+   "location": "directives#directive-image-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-label",
+   "type": "std:label",
+   "location": "directives#directive-image-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-image-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-image-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-height",
+   "type": "std:label",
+   "location": "directives#directive-image-height",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-width",
+   "type": "std:label",
+   "location": "directives#directive-image-width",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-alt",
+   "type": "std:label",
+   "location": "directives#directive-image-alt",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-align",
+   "type": "std:label",
+   "location": "directives#directive-image-align",
+   "priority": -1
+  },
+  {
+   "name": "directive-image-title",
+   "type": "std:label",
+   "location": "directives#directive-image-title",
+   "priority": -1
+  },
+  {
+   "name": "directive-include",
+   "type": "std:label",
+   "location": "directives#directive-include",
+   "display": "include directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-arg",
+   "type": "std:label",
+   "location": "directives#directive-include-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-opts",
+   "type": "std:label",
+   "location": "directives#directive-include-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-class",
+   "type": "std:label",
+   "location": "directives#directive-include-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-label",
+   "type": "std:label",
+   "location": "directives#directive-include-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-include-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-include-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-literal",
+   "type": "std:label",
+   "location": "directives#directive-include-literal",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-lang",
+   "type": "std:label",
+   "location": "directives#directive-include-lang",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-caption",
+   "type": "std:label",
+   "location": "directives#directive-include-caption",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-linenos",
+   "type": "std:label",
+   "location": "directives#directive-include-linenos",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-lineno-start",
+   "type": "std:label",
+   "location": "directives#directive-include-lineno-start",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-number-lines",
+   "type": "std:label",
+   "location": "directives#directive-include-number-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-emphasize-lines",
+   "type": "std:label",
+   "location": "directives#directive-include-emphasize-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-filename",
+   "type": "std:label",
+   "location": "directives#directive-include-filename",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-start-line",
+   "type": "std:label",
+   "location": "directives#directive-include-start-line",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-start-at",
+   "type": "std:label",
+   "location": "directives#directive-include-start-at",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-start-after",
+   "type": "std:label",
+   "location": "directives#directive-include-start-after",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-end-line",
+   "type": "std:label",
+   "location": "directives#directive-include-end-line",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-end-at",
+   "type": "std:label",
+   "location": "directives#directive-include-end-at",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-end-before",
+   "type": "std:label",
+   "location": "directives#directive-include-end-before",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-lines",
+   "type": "std:label",
+   "location": "directives#directive-include-lines",
+   "priority": -1
+  },
+  {
+   "name": "directive-include-lineno-match",
+   "type": "std:label",
+   "location": "directives#directive-include-lineno-match",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table",
+   "type": "std:label",
+   "location": "directives#directive-list-table",
+   "display": "list-table directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-arg",
+   "type": "std:label",
+   "location": "directives#directive-list-table-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-body",
+   "type": "std:label",
+   "location": "directives#directive-list-table-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-opts",
+   "type": "std:label",
+   "location": "directives#directive-list-table-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-class",
+   "type": "std:label",
+   "location": "directives#directive-list-table-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-label",
+   "type": "std:label",
+   "location": "directives#directive-list-table-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-list-table-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-list-table-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-header-rows",
+   "type": "std:label",
+   "location": "directives#directive-list-table-header-rows",
+   "priority": -1
+  },
+  {
+   "name": "directive-list-table-align",
+   "type": "std:label",
+   "location": "directives#directive-list-table-align",
+   "priority": -1
+  },
+  {
+   "name": "directive-math",
+   "type": "std:label",
+   "location": "directives#directive-math",
+   "display": "math directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-body",
+   "type": "std:label",
+   "location": "directives#directive-math-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-opts",
+   "type": "std:label",
+   "location": "directives#directive-math-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-class",
+   "type": "std:label",
+   "location": "directives#directive-math-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-label",
+   "type": "std:label",
+   "location": "directives#directive-math-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-math-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-math-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-math-typst",
+   "type": "std:label",
+   "location": "directives#directive-math-typst",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast",
+   "type": "std:label",
+   "location": "directives#directive-mdast",
+   "display": "mdast directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast-arg",
+   "type": "std:label",
+   "location": "directives#directive-mdast-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast-opts",
+   "type": "std:label",
+   "location": "directives#directive-mdast-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast-class",
+   "type": "std:label",
+   "location": "directives#directive-mdast-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast-label",
+   "type": "std:label",
+   "location": "directives#directive-mdast-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-mdast-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-mdast-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-mdast-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid",
+   "type": "std:label",
+   "location": "directives#directive-mermaid",
+   "display": "mermaid directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid-body",
+   "type": "std:label",
+   "location": "directives#directive-mermaid-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid-opts",
+   "type": "std:label",
+   "location": "directives#directive-mermaid-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid-class",
+   "type": "std:label",
+   "location": "directives#directive-mermaid-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid-label",
+   "type": "std:label",
+   "location": "directives#directive-mermaid-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-mermaid-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-mermaid-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-mermaid-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst",
+   "type": "std:label",
+   "location": "directives#directive-myst",
+   "display": "myst directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-body",
+   "type": "std:label",
+   "location": "directives#directive-myst-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-opts",
+   "type": "std:label",
+   "location": "directives#directive-myst-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-class",
+   "type": "std:label",
+   "location": "directives#directive-myst-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-label",
+   "type": "std:label",
+   "location": "directives#directive-myst-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-myst-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-myst-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-myst-numbering",
+   "type": "std:label",
+   "location": "directives#directive-myst-numbering",
+   "priority": -1
+  },
+  {
+   "name": "directive-table",
+   "type": "std:label",
+   "location": "directives#directive-table",
+   "display": "table directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-arg",
+   "type": "std:label",
+   "location": "directives#directive-table-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-body",
+   "type": "std:label",
+   "location": "directives#directive-table-body",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-opts",
+   "type": "std:label",
+   "location": "directives#directive-table-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-class",
+   "type": "std:label",
+   "location": "directives#directive-table-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-label",
+   "type": "std:label",
+   "location": "directives#directive-table-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-table-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-table-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "directive-table-align",
+   "type": "std:label",
+   "location": "directives#directive-table-align",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc",
+   "type": "std:label",
+   "location": "directives#directive-toc",
+   "display": "toc directive",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-arg",
+   "type": "std:label",
+   "location": "directives#directive-toc-arg",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-opts",
+   "type": "std:label",
+   "location": "directives#directive-toc-opts",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-context",
+   "type": "std:label",
+   "location": "directives#directive-toc-context",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-depth",
+   "type": "std:label",
+   "location": "directives#directive-toc-depth",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-class",
+   "type": "std:label",
+   "location": "directives#directive-toc-class",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-label",
+   "type": "std:label",
+   "location": "directives#directive-toc-label",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-enumerated",
+   "type": "std:label",
+   "location": "directives#directive-toc-enumerated",
+   "priority": -1
+  },
+  {
+   "name": "directive-toc-enumerator",
+   "type": "std:label",
+   "location": "directives#directive-toc-enumerator",
+   "priority": -1
+  },
+  {
+   "name": "role-abbreviation",
+   "type": "std:label",
+   "location": "roles#role-abbreviation",
+   "display": "abbreviation role",
+   "priority": -1
+  },
+  {
+   "name": "role-button",
+   "type": "std:label",
+   "location": "roles#role-button",
+   "display": "button role",
+   "priority": -1
+  },
+  {
+   "name": "role-chemicalFormula",
+   "type": "std:label",
+   "location": "roles#role-chemicalformula",
+   "display": "chemicalFormula role",
+   "priority": -1
+  },
+  {
+   "name": "role-cite",
+   "type": "std:label",
+   "location": "roles#role-cite",
+   "display": "cite role",
+   "priority": -1
+  },
+  {
+   "name": "role-delete",
+   "type": "std:label",
+   "location": "roles#role-delete",
+   "display": "delete role",
+   "priority": -1
+  },
+  {
+   "name": "role-math",
+   "type": "std:label",
+   "location": "roles#role-math",
+   "display": "math role",
+   "priority": -1
+  },
+  {
+   "name": "role-ref",
+   "type": "std:label",
+   "location": "roles#role-ref",
+   "display": "ref role",
+   "priority": -1
+  },
+  {
+   "name": "role-doc",
+   "type": "std:label",
+   "location": "roles#role-doc",
+   "display": "doc role",
+   "priority": -1
+  },
+  {
+   "name": "role-download",
+   "type": "std:label",
+   "location": "roles#role-download",
+   "display": "download role",
+   "priority": -1
+  },
+  {
+   "name": "role-term",
+   "type": "std:label",
+   "location": "roles#role-term",
+   "display": "term role",
+   "priority": -1
+  },
+  {
+   "name": "role-si",
+   "type": "std:label",
+   "location": "roles#role-si",
+   "display": "si role",
+   "priority": -1
+  },
+  {
+   "name": "role-eval",
+   "type": "std:label",
+   "location": "roles#role-eval",
+   "display": "eval role",
+   "priority": -1
+  },
+  {
+   "name": "role-smallcaps",
+   "type": "std:label",
+   "location": "roles#role-smallcaps",
+   "display": "smallcaps role",
+   "priority": -1
+  },
+  {
+   "name": "role-subscript",
+   "type": "std:label",
+   "location": "roles#role-subscript",
+   "display": "subscript role",
+   "priority": -1
+  },
+  {
+   "name": "role-superscript",
+   "type": "std:label",
+   "location": "roles#role-superscript",
+   "display": "superscript role",
+   "priority": -1
+  },
+  {
+   "name": "role-underline",
+   "type": "std:label",
+   "location": "roles#role-underline",
+   "display": "underline role",
+   "priority": -1
+  },
+  {
+   "name": "role-keyboard",
+   "type": "std:label",
+   "location": "roles#role-keyboard",
+   "display": "keyboard role",
+   "priority": -1
+  },
+  {
+   "name": "glossary-page",
+   "type": "std:label",
+   "location": "glossary#glossary-page",
+   "display": "Glossary",
+   "priority": -1
+  },
+  {
+   "name": "term-commonmark",
+   "type": "std:label",
+   "location": "glossary#term-commonmark",
+   "priority": -1
+  },
+  {
+   "name": "term-project jupyter",
+   "type": "std:label",
+   "location": "glossary#term-project-jupyter",
+   "priority": -1
+  },
+  {
+   "name": "term-executable books project",
+   "type": "std:label",
+   "location": "glossary#term-executable-books-project",
+   "priority": -1
+  },
+  {
+   "name": "term-myst",
+   "type": "std:label",
+   "location": "glossary#term-myst",
+   "priority": -1
+  },
+  {
+   "name": "term-myst markdown",
+   "type": "std:label",
+   "location": "glossary#term-myst-markdown",
+   "priority": -1
+  },
+  {
+   "name": "term-myst-cli",
+   "type": "std:label",
+   "location": "glossary#term-myst-cli",
+   "priority": -1
+  },
+  {
+   "name": "term-sphinx",
+   "type": "std:label",
+   "location": "glossary#term-sphinx",
+   "priority": -1
+  },
+  {
+   "name": "term-restructuredtext",
+   "type": "std:label",
+   "location": "glossary#term-restructuredtext",
+   "priority": -1
+  },
+  {
+   "name": "term-binder",
+   "type": "std:label",
+   "location": "glossary#term-binder",
+   "priority": -1
+  },
+  {
+   "name": "term-binderhub",
+   "type": "std:label",
+   "location": "glossary#term-binderhub",
+   "priority": -1
+  },
+  {
+   "name": "term-google colab",
+   "type": "std:label",
+   "location": "glossary#term-google-colab",
+   "priority": -1
+  },
+  {
+   "name": "term-jupyterhub",
+   "type": "std:label",
+   "location": "glossary#term-jupyterhub",
+   "priority": -1
+  },
+  {
+   "name": "term-jupyter book",
+   "type": "std:label",
+   "location": "glossary#term-jupyter-book",
+   "priority": -1
+  },
+  {
+   "name": "term-myst document engine",
+   "type": "std:label",
+   "location": "glossary#term-myst-document-engine",
+   "priority": -1
+  },
+  {
+   "name": "term-myst specification",
+   "type": "std:label",
+   "location": "glossary#term-myst-specification",
+   "priority": -1
+  },
+  {
+   "name": "term-myst ast",
+   "type": "std:label",
+   "location": "glossary#term-myst-ast",
+   "priority": -1
+  },
+  {
+   "name": "term-ast node",
+   "type": "std:label",
+   "location": "glossary#term-ast-node",
+   "priority": -1
+  },
+  {
+   "name": "term-root ast node",
+   "type": "std:label",
+   "location": "glossary#term-root-ast-node",
+   "priority": -1
+  },
+  {
+   "name": "term-myst renderer",
+   "type": "std:label",
+   "location": "glossary#term-myst-renderer",
+   "priority": -1
+  },
+  {
+   "name": "term-myst theme",
+   "type": "std:label",
+   "location": "glossary#term-myst-theme",
+   "priority": -1
+  },
+  {
+   "name": "index-page",
+   "type": "std:label",
+   "location": "glossary#index-page",
+   "display": "Index",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-a",
+   "type": "std:label",
+   "location": "glossary#index-heading-a",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-b",
+   "type": "std:label",
+   "location": "glossary#index-heading-b",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-c",
+   "type": "std:label",
+   "location": "glossary#index-heading-c",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-e",
+   "type": "std:label",
+   "location": "glossary#index-heading-e",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-g",
+   "type": "std:label",
+   "location": "glossary#index-heading-g",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-i",
+   "type": "std:label",
+   "location": "glossary#index-heading-i",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-j",
+   "type": "std:label",
+   "location": "glossary#index-heading-j",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-m",
+   "type": "std:label",
+   "location": "glossary#index-heading-m",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-p",
+   "type": "std:label",
+   "location": "glossary#index-heading-p",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-r",
+   "type": "std:label",
+   "location": "glossary#index-heading-r",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-s",
+   "type": "std:label",
+   "location": "glossary#index-heading-s",
+   "priority": -1
+  },
+  {
+   "name": "index-heading-t",
+   "type": "std:label",
+   "location": "glossary#index-heading-t",
+   "priority": -1
+  },
+  {
+   "name": "overview-build-process",
+   "type": "std:label",
+   "location": "overview#overview-build-process",
+   "display": "Overview of the MyST build process",
+   "priority": -1
+  },
+  {
+   "name": "overview-parsing",
+   "type": "std:label",
+   "location": "overview#overview-parsing",
+   "display": "How does parsing work?",
+   "priority": -1
+  },
+  {
+   "name": "overview-transformers",
+   "type": "std:label",
+   "location": "overview#overview-transformers",
+   "display": "How do MyST Transformers work?",
+   "priority": -1
+  },
+  {
+   "name": "overview-themes",
+   "type": "std:label",
+   "location": "overview#overview-themes",
+   "display": "How do MyST themes and templates work?",
+   "priority": -1
+  },
+  {
+   "name": "term-templates",
+   "type": "std:label",
+   "location": "overview#term-templates",
+   "priority": -1
+  },
+  {
+   "name": "term-themes",
+   "type": "std:label",
+   "location": "overview#term-themes",
+   "priority": -1
+  },
+  {
+   "name": "contributing:workflow",
+   "type": "std:label",
+   "location": "contributing#contributing-workflow",
+   "display": "Contribution workflow",
+   "priority": -1
+  },
+  {
+   "name": "architecture",
+   "type": "std:label",
+   "location": "developer#architecture",
+   "display": "Architecture underlying a MyST build",
+   "priority": -1
+  },
+  {
+   "name": "diagram-app",
+   "type": "std:label",
+   "location": "developer#diagram-app",
+   "priority": -1
+  },
+  {
+   "name": "develop-renderers-themes",
+   "type": "std:label",
+   "location": "developer#develop-renderers-themes",
+   "display": "Concepts: Renderers, themes, and templates",
+   "priority": -1
+  },
+  {
+   "name": "term-renderer",
+   "type": "std:label",
+   "location": "developer#term-renderer",
+   "priority": -1
+  },
+  {
+   "name": "develop:transforms",
+   "type": "std:label",
+   "location": "developer#develop-transforms",
+   "display": "Concepts: MyST Transformers",
+   "priority": -1
+  },
+  {
+   "name": "developer:mystmd",
+   "type": "std:label",
+   "location": "developer#developer-mystmd",
+   "display": "Local development: mystmd",
+   "priority": -1
+  },
+  {
+   "name": "local-docs-workflows",
+   "type": "std:label",
+   "location": "developer#local-docs-workflows",
+   "display": "Local docs workflows (preview/build)",
+   "priority": -1
+  },
+  {
+   "name": "myst-api-server",
+   "type": "std:label",
+   "location": "developer#myst-api-server",
+   "display": "The MyST API server",
+   "priority": -1
+  },
+  {
+   "name": "howto:release",
+   "type": "std:label",
+   "location": "developer#howto-release",
+   "display": "How to make a release",
+   "priority": -1
+  },
+  {
+   "name": "release:coordination",
+   "type": "std:label",
+   "location": "developer#release-coordination",
+   "display": "Coordinating the release with the team",
+   "priority": -1
+  },
+  {
+   "name": "release:mystmd",
+   "type": "std:label",
+   "location": "developer#release-mystmd",
+   "display": "Publish a mystmd release to NPM, PyPI and Conda",
+   "priority": -1
+  },
+  {
+   "name": "release:new-package",
+   "type": "std:label",
+   "location": "developer#release-new-package",
+   "display": "Publishing a new NPM package for the first time",
+   "priority": -1
+  },
+  {
+   "name": "release:myst-theme",
+   "type": "std:label",
+   "location": "developer#release-myst-theme",
+   "display": "Publish a release of myst-theme",
+   "priority": -1
+  },
+  {
+   "name": "release:github",
+   "type": "std:label",
+   "location": "developer#release-github",
+   "display": "Automated releases on GitHub",
+   "priority": -1
+  },
+  {
+   "name": "release:docs",
+   "type": "std:label",
+   "location": "developer#release-docs",
+   "display": "Update documentation",
+   "priority": -1
+  },
+  {
+   "name": "release:share",
+   "type": "std:label",
+   "location": "developer#release-share",
+   "display": "Create and share a blog post",
+   "priority": -1
+  },
+  {
+   "name": "developer:testing",
+   "type": "std:label",
+   "location": "developer#developer-testing",
+   "display": "Testing",
+   "priority": -1
+  },
+  {
+   "name": "changesets:myst-cli",
+   "type": "std:label",
+   "location": "developer#changesets-myst-cli",
+   "display": "What if changesets doesn’t bump mystmd or myst-cli?",
+   "priority": -1
+  },
+  {
+   "name": "docs:update-mystmd.org",
+   "type": "std:label",
+   "location": "contribute-docs#docs-update-mystmd-org",
+   "display": "How to update the live website at mystmd.org",
+   "priority": -1
+  },
+  {
+   "name": "about:mystmd.org",
+   "type": "std:label",
+   "location": "contribute-docs#about-mystmd-org",
+   "display": "About the mystmd.org documentation and theme infrastructure",
+   "priority": -1
+  },
+  {
+   "name": "mystmd-theme-location",
+   "type": "std:label",
+   "location": "contribute-docs#mystmd-theme-location",
+   "display": "Where is the mystmd.org theme located?",
+   "priority": -1
+  },
+  {
+   "name": "mystmd-org-update-packages",
+   "type": "std:label",
+   "location": "contribute-docs#mystmd-org-update-packages",
+   "display": "How do I update the myst package versions used by the mystmd.org theme?",
+   "priority": -1
+  },
+  {
+   "name": "team-vercel-deployment",
+   "type": "std:label",
+   "location": "contribute-docs#team-vercel-deployment",
+   "display": "Where is the Vercel deployment that serves the mystmd.org theme?",
+   "priority": -1
+  },
+  {
+   "name": "jb-vs-md",
+   "type": "std:label",
+   "location": "contribute-docs#jb-vs-md",
+   "display": "How to choose what to document in jupyterbook.org vs. mystmd.org?",
+   "priority": -1
+  },
+  {
+   "name": "export-excalidraw",
+   "type": "std:label",
+   "location": "contribute-docs#export-excalidraw",
+   "priority": -1
+  },
+  {
+   "name": "defining-roles",
+   "type": "std:label",
+   "location": "contribute-add-feature#defining-roles",
+   "display": "Defining a Role",
+   "priority": -1
+  },
+  {
+   "name": "main-md",
+   "type": "std:label",
+   "location": "contribute-add-feature#main-md",
+   "priority": -1
+  },
+  {
+   "name": "api:pipeline",
+   "type": "std:label",
+   "location": "developer-api#api-pipeline",
+   "display": "Build pipeline",
+   "priority": -1
+  },
+  {
+   "name": "api:session",
+   "type": "std:label",
+   "location": "developer-api#api-session",
+   "display": "Session",
+   "priority": -1
+  },
+  {
+   "name": "api:session-cache",
+   "type": "std:label",
+   "location": "developer-api#api-session-cache",
+   "display": "Session cache: ISessionWithCache",
+   "priority": -1
+  },
+  {
+   "name": "api:document-data",
+   "type": "std:label",
+   "location": "developer-api#api-document-data",
+   "display": "Document data",
+   "priority": -1
+  },
+  {
+   "name": "api:ast",
+   "type": "std:label",
+   "location": "developer-api#api-ast",
+   "display": "AST node types",
+   "priority": -1
+  },
+  {
+   "name": "api:link-transformer",
+   "type": "std:label",
+   "location": "developer-api#api-link-transformer",
+   "display": "Link transformers",
+   "priority": -1
+  },
+  {
+   "name": "api:config",
+   "type": "std:label",
+   "location": "developer-api#api-config",
+   "display": "Where the other types live",
+   "priority": -1
+  }
+ ]
+}

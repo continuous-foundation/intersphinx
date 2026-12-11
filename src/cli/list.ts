@@ -1,18 +1,17 @@
 import { Command } from 'commander';
+import fs from 'fs';
 import chalk from 'chalk';
-import { clirun, getSession, tic } from 'myst-cli-utils';
-import type { ISession } from 'myst-cli-utils';
+import { debug, run, tic } from './run.js';
 import { Inventory } from '../intersphinx.js';
 
-export function summarizeInvFile(session: ISession, inv: Inventory) {
+export function summarizeInvFile(inv: Inventory) {
   Object.entries(inv.data).forEach(([domainName, domain]) => {
     const numEntries = Object.keys(domain).length;
-    session.log.info(`${chalk.yellow(domainName)} ${numEntries}`);
+    console.log(`${chalk.yellow(domainName)} ${numEntries}`);
   });
 }
 
 export async function searchInvFile(
-  session: ISession,
   path: string,
   opts?: { domain?: string; limit?: number; includes?: string; summary?: boolean },
 ) {
@@ -25,10 +24,10 @@ export async function searchInvFile(
   const inv = new Inventory({ path });
   const url = path.startsWith('http') ? `${inv.path}/` : '';
   const toc = tic();
-  await inv.load();
-  session.log.debug(toc('Inventory loaded in %s'));
+  await inv.load({ readFile: fs.promises.readFile });
+  debug(`Inventory loaded in ${toc()}`);
   if (opts?.summary) {
-    summarizeInvFile(session, inv);
+    summarizeInvFile(inv);
     return;
   }
   let count = 0;
@@ -51,7 +50,7 @@ export async function searchInvFile(
         location.toLowerCase().includes(search) ||
         display?.toLowerCase().includes(search)
       ) {
-        session.log.info(
+        console.log(
           `${chalk.yellow(domainName)} ${display ? chalk.blue(display) : ''} (${chalk.red.bold(
             ref,
           )})\n  ${url}${location}`,
@@ -70,7 +69,7 @@ function makeListCLI(program: Command) {
     .option('--domain <domain>', 'Limit to a specific domain')
     .option('--includes <includes>', 'includes this search term', (n) => n.toLowerCase())
     .option('--limit <limit>', 'Limit the printing to the first n entries', (n) => Number(n))
-    .action(clirun(searchInvFile, { program, getSession }));
+    .action(run(program, searchInvFile));
   return command;
 }
 
