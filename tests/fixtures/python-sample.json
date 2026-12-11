@@ -1,0 +1,1266 @@
+{
+ "project": "Python",
+ "version": "3.15",
+ "entries": [
+  {
+   "name": "CO_ASYNC_GENERATOR",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_ASYNC_GENERATOR",
+   "priority": 1
+  },
+  {
+   "name": "CO_COROUTINE",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_COROUTINE",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_ABSOLUTE_IMPORT",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_ABSOLUTE_IMPORT",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_ANNOTATIONS",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_ANNOTATIONS",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_DIVISION",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_DIVISION",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_GENERATOR_STOP",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_GENERATOR_STOP",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_PRINT_FUNCTION",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_PRINT_FUNCTION",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_UNICODE_LITERALS",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_UNICODE_LITERALS",
+   "priority": 1
+  },
+  {
+   "name": "CO_FUTURE_WITH_STATEMENT",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_FUTURE_WITH_STATEMENT",
+   "priority": 1
+  },
+  {
+   "name": "CO_GENERATOR",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_GENERATOR",
+   "priority": 1
+  },
+  {
+   "name": "CO_HAS_DOCSTRING",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_HAS_DOCSTRING",
+   "priority": 1
+  },
+  {
+   "name": "CO_ITERABLE_COROUTINE",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_ITERABLE_COROUTINE",
+   "priority": 1
+  },
+  {
+   "name": "CO_METHOD",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_METHOD",
+   "priority": 1
+  },
+  {
+   "name": "CO_NESTED",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_NESTED",
+   "priority": 1
+  },
+  {
+   "name": "CO_NEWLOCALS",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_NEWLOCALS",
+   "priority": 1
+  },
+  {
+   "name": "CO_OPTIMIZED",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_OPTIMIZED",
+   "priority": 1
+  },
+  {
+   "name": "CO_VARARGS",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_VARARGS",
+   "priority": 1
+  },
+  {
+   "name": "CO_VARKEYWORDS",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.CO_VARKEYWORDS",
+   "priority": 1
+  },
+  {
+   "name": "METH_CLASS",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_CLASS",
+   "priority": 1
+  },
+  {
+   "name": "METH_COEXIST",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_COEXIST",
+   "priority": 1
+  },
+  {
+   "name": "METH_FASTCALL",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_FASTCALL",
+   "priority": 1
+  },
+  {
+   "name": "METH_KEYWORDS",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_KEYWORDS",
+   "priority": 1
+  },
+  {
+   "name": "METH_METHOD",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_METHOD",
+   "priority": 1
+  },
+  {
+   "name": "METH_NOARGS",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_NOARGS",
+   "priority": 1
+  },
+  {
+   "name": "METH_O",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_O",
+   "priority": 1
+  },
+  {
+   "name": "METH_STATIC",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_STATIC",
+   "priority": 1
+  },
+  {
+   "name": "METH_VARARGS",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.METH_VARARGS",
+   "priority": 1
+  },
+  {
+   "name": "PYLONG_BITS_IN_DIGIT",
+   "type": "c:macro",
+   "location": "c-api/long.html#c.PYLONG_BITS_IN_DIGIT",
+   "priority": 1
+  },
+  {
+   "name": "PYMEM_DOMAIN_MEM",
+   "type": "c:macro",
+   "location": "c-api/memory.html#c.PYMEM_DOMAIN_MEM",
+   "priority": 1
+  },
+  {
+   "name": "PYMEM_DOMAIN_OBJ",
+   "type": "c:macro",
+   "location": "c-api/memory.html#c.PYMEM_DOMAIN_OBJ",
+   "priority": 1
+  },
+  {
+   "name": "PYMEM_DOMAIN_RAW",
+   "type": "c:macro",
+   "location": "c-api/memory.html#c.PYMEM_DOMAIN_RAW",
+   "priority": 1
+  },
+  {
+   "name": "PYSTATS_MAX_UOP_ID",
+   "type": "c:macro",
+   "location": "c-api/profiling.html#c.PYSTATS_MAX_UOP_ID",
+   "priority": 1
+  },
+  {
+   "name": "PYTHON_ABI_STRING",
+   "type": "c:macro",
+   "location": "c-api/module.html#c.PYTHON_ABI_STRING",
+   "priority": 1
+  },
+  {
+   "name": "PYTHON_ABI_VERSION",
+   "type": "c:macro",
+   "location": "c-api/module.html#c.PYTHON_ABI_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PYTHON_API_STRING",
+   "type": "c:macro",
+   "location": "c-api/module.html#c.PYTHON_API_STRING",
+   "priority": 1
+  },
+  {
+   "name": "PYTHON_API_VERSION",
+   "type": "c:macro",
+   "location": "c-api/module.html#c.PYTHON_API_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PYTHREAD_INVALID_THREAD_ID",
+   "type": "c:macro",
+   "location": "c-api/threads.html#c.PYTHREAD_INVALID_THREAD_ID",
+   "priority": 1
+  },
+  {
+   "name": "PY_AUDIT_READ",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.PY_AUDIT_READ",
+   "priority": 1
+  },
+  {
+   "name": "PY_BIG_ENDIAN",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_BIG_ENDIAN",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_ALNUM",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_ALNUM",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_ALPHA",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_ALPHA",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_DIGIT",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_DIGIT",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_LOWER",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_LOWER",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_SPACE",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_SPACE",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_UPPER",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_UPPER",
+   "priority": 1
+  },
+  {
+   "name": "PY_CTF_XDIGIT",
+   "type": "c:macro",
+   "location": "c-api/conversion.html#c.PY_CTF_XDIGIT",
+   "priority": 1
+  },
+  {
+   "name": "PY_CXX_CONST",
+   "type": "c:macro",
+   "location": "c-api/arg.html#c.PY_CXX_CONST",
+   "priority": 1
+  },
+  {
+   "name": "PY_DWORD_MAX",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_DWORD_MAX",
+   "priority": 1
+  },
+  {
+   "name": "PY_FOREACH_CODE_EVENT",
+   "type": "c:macro",
+   "location": "c-api/code.html#c.PY_FOREACH_CODE_EVENT",
+   "priority": 1
+  },
+  {
+   "name": "PY_FOREACH_DICT_EVENT",
+   "type": "c:macro",
+   "location": "c-api/dict.html#c.PY_FOREACH_DICT_EVENT",
+   "priority": 1
+  },
+  {
+   "name": "PY_FOREACH_FUNC_EVENT",
+   "type": "c:macro",
+   "location": "c-api/function.html#c.PY_FOREACH_FUNC_EVENT",
+   "priority": 1
+  },
+  {
+   "name": "PY_FORMAT_SIZE_T",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_FORMAT_SIZE_T",
+   "priority": 1
+  },
+  {
+   "name": "PY_HAVE_THREAD_NATIVE_ID",
+   "type": "c:macro",
+   "location": "c-api/threads.html#c.PY_HAVE_THREAD_NATIVE_ID",
+   "priority": 1
+  },
+  {
+   "name": "PY_INT32_T",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_INT32_T",
+   "priority": 1
+  },
+  {
+   "name": "PY_INT64_T",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_INT64_T",
+   "priority": 1
+  },
+  {
+   "name": "PY_INVALID_STACK_EFFECT",
+   "type": "c:macro",
+   "location": "c-api/veryhigh.html#c.PY_INVALID_STACK_EFFECT",
+   "priority": 1
+  },
+  {
+   "name": "PY_LITTLE_ENDIAN",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_LITTLE_ENDIAN",
+   "priority": 1
+  },
+  {
+   "name": "PY_LLONG_MAX",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_LLONG_MAX",
+   "priority": 1
+  },
+  {
+   "name": "PY_LLONG_MIN",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_LLONG_MIN",
+   "priority": 1
+  },
+  {
+   "name": "PY_LOCK_ACQUIRED",
+   "type": "c:enumerator",
+   "location": "c-api/synchronization.html#c.PY_LOCK_ACQUIRED",
+   "priority": 1
+  },
+  {
+   "name": "PY_LOCK_FAILURE",
+   "type": "c:enumerator",
+   "location": "c-api/synchronization.html#c.PY_LOCK_FAILURE",
+   "priority": 1
+  },
+  {
+   "name": "PY_LOCK_INTR",
+   "type": "c:enumerator",
+   "location": "c-api/synchronization.html#c.PY_LOCK_INTR",
+   "priority": 1
+  },
+  {
+   "name": "PY_LONG_LONG",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_LONG_LONG",
+   "priority": 1
+  },
+  {
+   "name": "PY_MAJOR_VERSION",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_MAJOR_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PY_MICRO_VERSION",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_MICRO_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PY_MINOR_VERSION",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_MINOR_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_BRANCH",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_BRANCH",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_BRANCH_LEFT",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_BRANCH_LEFT",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_BRANCH_RIGHT",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_BRANCH_RIGHT",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_CALL",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_CALL",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_C_RAISE",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_C_RAISE",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_C_RETURN",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_C_RETURN",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_EXCEPTION_HANDLED",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_EXCEPTION_HANDLED",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_INSTRUCTION",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_INSTRUCTION",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_JUMP",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_JUMP",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_LINE",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_LINE",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_PY_RESUME",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_PY_RESUME",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_PY_RETURN",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_PY_RETURN",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_PY_START",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_PY_START",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_PY_THROW",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_PY_THROW",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_PY_UNWIND",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_PY_UNWIND",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_PY_YIELD",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_PY_YIELD",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_RAISE",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_RAISE",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_RERAISE",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_RERAISE",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_EVENT_STOP_ITERATION",
+   "type": "c:macro",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_EVENT_STOP_ITERATION",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_IS_INSTRUMENTED_EVENT",
+   "type": "c:function",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_IS_INSTRUMENTED_EVENT",
+   "priority": 1
+  },
+  {
+   "name": "PY_MONITORING_IS_INSTRUMENTED_EVENT.ev",
+   "type": "c:functionParam",
+   "location": "c-api/monitoring.html#c.PY_MONITORING_IS_INSTRUMENTED_EVENT",
+   "priority": 1
+  },
+  {
+   "name": "PY_RELEASE_LEVEL",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_RELEASE_LEVEL",
+   "priority": 1
+  },
+  {
+   "name": "PY_RELEASE_LEVEL_ALPHA",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_RELEASE_LEVEL_ALPHA",
+   "priority": 1
+  },
+  {
+   "name": "PY_RELEASE_LEVEL_BETA",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_RELEASE_LEVEL_BETA",
+   "priority": 1
+  },
+  {
+   "name": "PY_RELEASE_LEVEL_FINAL",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_RELEASE_LEVEL_FINAL",
+   "priority": 1
+  },
+  {
+   "name": "PY_RELEASE_LEVEL_GAMMA",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_RELEASE_LEVEL_GAMMA",
+   "priority": 1
+  },
+  {
+   "name": "PY_RELEASE_SERIAL",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_RELEASE_SERIAL",
+   "priority": 1
+  },
+  {
+   "name": "PY_SIZE_MAX",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_SIZE_MAX",
+   "priority": 1
+  },
+  {
+   "name": "PY_SSIZE_T_MAX",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_SSIZE_T_MAX",
+   "priority": 1
+  },
+  {
+   "name": "PY_SSIZE_T_MIN",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_SSIZE_T_MIN",
+   "priority": 1
+  },
+  {
+   "name": "PY_STDIOTEXTMODE",
+   "type": "c:macro",
+   "location": "c-api/file.html#c.PY_STDIOTEXTMODE",
+   "priority": 1
+  },
+  {
+   "name": "PY_TIMEOUT_MAX",
+   "type": "c:member",
+   "location": "c-api/synchronization.html#c.PY_TIMEOUT_MAX",
+   "priority": 1
+  },
+  {
+   "name": "PY_TIMEOUT_T",
+   "type": "c:macro",
+   "location": "c-api/synchronization.html#c.PY_TIMEOUT_T",
+   "priority": 1
+  },
+  {
+   "name": "PY_UINT32_T",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_UINT32_T",
+   "priority": 1
+  },
+  {
+   "name": "PY_UINT64_T",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_UINT64_T",
+   "priority": 1
+  },
+  {
+   "name": "PY_ULLONG_MAX",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PY_ULLONG_MAX",
+   "priority": 1
+  },
+  {
+   "name": "PY_VECTORCALL_ARGUMENTS_OFFSET",
+   "type": "c:macro",
+   "location": "c-api/call.html#c.PY_VECTORCALL_ARGUMENTS_OFFSET",
+   "priority": 1
+  },
+  {
+   "name": "PY_VERSION",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PY_VERSION_HEX",
+   "type": "c:macro",
+   "location": "c-api/apiabiversion.html#c.PY_VERSION_HEX",
+   "priority": 1
+  },
+  {
+   "name": "PY_WRITE_RESTRICTED",
+   "type": "c:macro",
+   "location": "c-api/structures.html#c.PY_WRITE_RESTRICTED",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo",
+   "type": "c:type",
+   "location": "c-api/stable.html#c.PyABIInfo",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo.abi_version",
+   "type": "c:member",
+   "location": "c-api/stable.html#c.PyABIInfo.abi_version",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo.abiinfo_major_version",
+   "type": "c:member",
+   "location": "c-api/stable.html#c.PyABIInfo.abiinfo_major_version",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo.abiinfo_minor_version",
+   "type": "c:member",
+   "location": "c-api/stable.html#c.PyABIInfo.abiinfo_minor_version",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo.build_version",
+   "type": "c:member",
+   "location": "c-api/stable.html#c.PyABIInfo.build_version",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo.flags",
+   "type": "c:member",
+   "location": "c-api/stable.html#c.PyABIInfo.flags",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_Check",
+   "type": "c:function",
+   "location": "c-api/stable.html#c.PyABIInfo_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_Check.info",
+   "type": "c:functionParam",
+   "location": "c-api/stable.html#c.PyABIInfo_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_Check.module_name",
+   "type": "c:functionParam",
+   "location": "c-api/stable.html#c.PyABIInfo_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_DEFAULT_ABI_VERSION",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_DEFAULT_ABI_VERSION",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_DEFAULT_FLAGS",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_DEFAULT_FLAGS",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_FREETHREADED",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_FREETHREADED",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_FREETHREADING_AGNOSTIC",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_FREETHREADING_AGNOSTIC",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_GIL",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_GIL",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_INTERNAL",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_INTERNAL",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_STABLE",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_STABLE",
+   "priority": 1
+  },
+  {
+   "name": "PyABIInfo_VAR",
+   "type": "c:macro",
+   "location": "c-api/stable.html#c.PyABIInfo_VAR",
+   "priority": 1
+  },
+  {
+   "name": "PyAIter_Check",
+   "type": "c:function",
+   "location": "c-api/iter.html#c.PyAIter_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyAIter_Check.o",
+   "type": "c:functionParam",
+   "location": "c-api/iter.html#c.PyAIter_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyAPI_DATA",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PyAPI_DATA",
+   "priority": 1
+  },
+  {
+   "name": "PyAPI_FUNC",
+   "type": "c:macro",
+   "location": "c-api/intro.html#c.PyAPI_FUNC",
+   "priority": 1
+  },
+  {
+   "name": "PyASCIIObject",
+   "type": "c:type",
+   "location": "c-api/unicode.html#c.PyASCIIObject",
+   "priority": 1
+  },
+  {
+   "name": "PyAnyDict_Check",
+   "type": "c:function",
+   "location": "c-api/dict.html#c.PyAnyDict_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyAnyDict_Check.p",
+   "type": "c:functionParam",
+   "location": "c-api/dict.html#c.PyAnyDict_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyAnyDict_CheckExact",
+   "type": "c:function",
+   "location": "c-api/dict.html#c.PyAnyDict_CheckExact",
+   "priority": 1
+  },
+  {
+   "name": "PyAnyDict_CheckExact.p",
+   "type": "c:functionParam",
+   "location": "c-api/dict.html#c.PyAnyDict_CheckExact",
+   "priority": 1
+  },
+  {
+   "name": "PyAnySet_Check",
+   "type": "c:function",
+   "location": "c-api/set.html#c.PyAnySet_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyAnySet_Check.p",
+   "type": "c:functionParam",
+   "location": "c-api/set.html#c.PyAnySet_Check",
+   "priority": 1
+  },
+  {
+   "name": "PyAnySet_CheckExact",
+   "type": "c:function",
+   "location": "c-api/set.html#c.PyAnySet_CheckExact",
+   "priority": 1
+  },
+  {
+   "name": "PyAnySet_CheckExact.p",
+   "type": "c:functionParam",
+   "location": "c-api/set.html#c.PyAnySet_CheckExact",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_Parse",
+   "type": "c:function",
+   "location": "c-api/arg.html#c.PyArg_Parse",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_Parse.args",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_Parse",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_Parse.format",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_Parse",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArray",
+   "type": "c:function",
+   "location": "c-api/arg.html#c.PyArg_ParseArray",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArray.args",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArray",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArray.format",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArray",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArray.nargs",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArray",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArrayAndKeywords",
+   "type": "c:function",
+   "location": "c-api/arg.html#c.PyArg_ParseArrayAndKeywords",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArrayAndKeywords.args",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArrayAndKeywords",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArrayAndKeywords.format",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArrayAndKeywords",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArrayAndKeywords.kwlist",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArrayAndKeywords",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArrayAndKeywords.kwnames",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArrayAndKeywords",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseArrayAndKeywords.nargs",
+   "type": "c:functionParam",
+   "location": "c-api/arg.html#c.PyArg_ParseArrayAndKeywords",
+   "priority": 1
+  },
+  {
+   "name": "PyArg_ParseTuple",
+   "type": "c:function",
+   "location": "c-api/arg.html#c.PyArg_ParseTuple",
+   "priority": 1
+  },
+  {
+   "name": "os.path.join",
+   "type": "py:function",
+   "location": "library/os.path.html#os.path.join",
+   "priority": 1
+  },
+  {
+   "name": "re.Match",
+   "type": "py:class",
+   "location": "library/re.html#re.Match",
+   "priority": 1
+  },
+  {
+   "name": "re.match",
+   "type": "py:function",
+   "location": "library/re.html#re.match",
+   "priority": 1
+  },
+  {
+   "name": "...",
+   "type": "std:term",
+   "location": "glossary.html#term-...",
+   "priority": -1
+  },
+  {
+   "name": ">>>",
+   "type": "std:term",
+   "location": "glossary.html#term-0",
+   "priority": -1
+  },
+  {
+   "name": "BDFL",
+   "type": "std:term",
+   "location": "glossary.html#term-BDFL",
+   "priority": -1
+  },
+  {
+   "name": "CPU-bound",
+   "type": "std:term",
+   "location": "glossary.html#term-CPU-bound",
+   "priority": -1
+  },
+  {
+   "name": "CPython",
+   "type": "std:term",
+   "location": "glossary.html#term-CPython",
+   "priority": -1
+  },
+  {
+   "name": "EAFP",
+   "type": "std:term",
+   "location": "glossary.html#term-EAFP",
+   "priority": -1
+  },
+  {
+   "name": "GIL",
+   "type": "std:term",
+   "location": "glossary.html#term-GIL",
+   "priority": -1
+  },
+  {
+   "name": "I/O-bound",
+   "type": "std:term",
+   "location": "glossary.html#term-I-O-bound",
+   "priority": -1
+  },
+  {
+   "name": "IDLE",
+   "type": "std:term",
+   "location": "glossary.html#term-IDLE",
+   "priority": -1
+  },
+  {
+   "name": "LBYL",
+   "type": "std:term",
+   "location": "glossary.html#term-LBYL",
+   "priority": -1
+  },
+  {
+   "name": "MRO",
+   "type": "std:term",
+   "location": "glossary.html#term-MRO",
+   "priority": -1
+  },
+  {
+   "name": "PEP",
+   "type": "std:term",
+   "location": "glossary.html#term-PEP",
+   "priority": -1
+  },
+  {
+   "name": "Python 3000",
+   "type": "std:term",
+   "location": "glossary.html#term-Python-3000",
+   "priority": -1
+  },
+  {
+   "name": "Pythonic",
+   "type": "std:term",
+   "location": "glossary.html#term-Pythonic",
+   "priority": -1
+  },
+  {
+   "name": "REPL",
+   "type": "std:term",
+   "location": "glossary.html#term-REPL",
+   "priority": -1
+  },
+  {
+   "name": "Zen of Python",
+   "type": "std:term",
+   "location": "glossary.html#term-Zen-of-Python",
+   "priority": -1
+  },
+  {
+   "name": "__future__",
+   "type": "std:term",
+   "location": "glossary.html#term-__future__",
+   "priority": -1
+  },
+  {
+   "name": "__slots__",
+   "type": "std:term",
+   "location": "glossary.html#term-__slots__",
+   "priority": -1
+  },
+  {
+   "name": "abstract base class",
+   "type": "std:term",
+   "location": "glossary.html#term-abstract-base-class",
+   "priority": -1
+  },
+  {
+   "name": "annotate function",
+   "type": "std:term",
+   "location": "glossary.html#term-annotate-function",
+   "priority": -1
+  },
+  {
+   "name": "annotation",
+   "type": "std:term",
+   "location": "glossary.html#term-annotation",
+   "priority": -1
+  },
+  {
+   "name": "argument",
+   "type": "std:term",
+   "location": "glossary.html#term-argument",
+   "priority": -1
+  },
+  {
+   "name": "asynchronous context manager",
+   "type": "std:term",
+   "location": "glossary.html#term-asynchronous-context-manager",
+   "priority": -1
+  },
+  {
+   "name": "asynchronous generator",
+   "type": "std:term",
+   "location": "glossary.html#term-asynchronous-generator",
+   "priority": -1
+  },
+  {
+   "name": "asynchronous generator function",
+   "type": "std:term",
+   "location": "glossary.html#term-asynchronous-generator-function",
+   "priority": -1
+  },
+  {
+   "name": "asynchronous generator iterator",
+   "type": "std:term",
+   "location": "glossary.html#term-asynchronous-generator-iterator",
+   "priority": -1
+  },
+  {
+   "name": "asynchronous iterable",
+   "type": "std:term",
+   "location": "glossary.html#term-asynchronous-iterable",
+   "priority": -1
+  },
+  {
+   "name": "asynchronous iterator",
+   "type": "std:term",
+   "location": "glossary.html#term-asynchronous-iterator",
+   "priority": -1
+  },
+  {
+   "name": "atomic operation",
+   "type": "std:term",
+   "location": "glossary.html#term-atomic-operation",
+   "priority": -1
+  },
+  {
+   "name": "attached thread state",
+   "type": "std:term",
+   "location": "glossary.html#term-attached-thread-state",
+   "priority": -1
+  },
+  {
+   "name": "attribute",
+   "type": "std:term",
+   "location": "glossary.html#term-attribute",
+   "priority": -1
+  },
+  {
+   "name": "awaitable",
+   "type": "std:term",
+   "location": "glossary.html#term-awaitable",
+   "priority": -1
+  },
+  {
+   "name": "binary file",
+   "type": "std:term",
+   "location": "glossary.html#term-binary-file",
+   "priority": -1
+  },
+  {
+   "name": "borrowed reference",
+   "type": "std:term",
+   "location": "glossary.html#term-borrowed-reference",
+   "priority": -1
+  },
+  {
+   "name": "bytecode",
+   "type": "std:term",
+   "location": "glossary.html#term-bytecode",
+   "priority": -1
+  },
+  {
+   "name": "bytes-like object",
+   "type": "std:term",
+   "location": "glossary.html#term-bytes-like-object",
+   "priority": -1
+  },
+  {
+   "name": "callable",
+   "type": "std:term",
+   "location": "glossary.html#term-callable",
+   "priority": -1
+  },
+  {
+   "name": "callback",
+   "type": "std:term",
+   "location": "glossary.html#term-callback",
+   "priority": -1
+  },
+  {
+   "name": "class",
+   "type": "std:term",
+   "location": "glossary.html#term-class",
+   "priority": -1
+  },
+  {
+   "name": "class variable",
+   "type": "std:term",
+   "location": "glossary.html#term-class-variable",
+   "priority": -1
+  },
+  {
+   "name": "closure variable",
+   "type": "std:term",
+   "location": "glossary.html#term-closure-variable",
+   "priority": -1
+  },
+  {
+   "name": "complex number",
+   "type": "std:term",
+   "location": "glossary.html#term-complex-number",
+   "priority": -1
+  },
+  {
+   "name": "concurrency",
+   "type": "std:term",
+   "location": "glossary.html#term-concurrency",
+   "priority": -1
+  },
+  {
+   "name": "concurrent modification",
+   "type": "std:term",
+   "location": "glossary.html#term-concurrent-modification",
+   "priority": -1
+  },
+  {
+   "name": "context",
+   "type": "std:term",
+   "location": "glossary.html#term-context",
+   "priority": -1
+  },
+  {
+   "name": "context management protocol",
+   "type": "std:term",
+   "location": "glossary.html#term-context-management-protocol",
+   "priority": -1
+  },
+  {
+   "name": "context manager",
+   "type": "std:term",
+   "location": "glossary.html#term-context-manager",
+   "priority": -1
+  },
+  {
+   "name": "context variable",
+   "type": "std:term",
+   "location": "glossary.html#term-context-variable",
+   "priority": -1
+  },
+  {
+   "name": "contiguous",
+   "type": "std:term",
+   "location": "glossary.html#term-contiguous",
+   "priority": -1
+  },
+  {
+   "name": "coroutine",
+   "type": "std:term",
+   "location": "glossary.html#term-coroutine",
+   "priority": -1
+  },
+  {
+   "name": "coroutine function",
+   "type": "std:term",
+   "location": "glossary.html#term-coroutine-function",
+   "priority": -1
+  },
+  {
+   "name": "current context",
+   "type": "std:term",
+   "location": "glossary.html#term-current-context",
+   "priority": -1
+  },
+  {
+   "name": "cyclic isolate",
+   "type": "std:term",
+   "location": "glossary.html#term-cyclic-isolate",
+   "priority": -1
+  },
+  {
+   "name": "data race",
+   "type": "std:term",
+   "location": "glossary.html#term-data-race",
+   "priority": -1
+  },
+  {
+   "name": "deadlock",
+   "type": "std:term",
+   "location": "glossary.html#term-deadlock",
+   "priority": -1
+  },
+  {
+   "name": "decorator",
+   "type": "std:term",
+   "location": "glossary.html#term-decorator",
+   "priority": -1
+  },
+  {
+   "name": "descriptor",
+   "type": "std:term",
+   "location": "glossary.html#term-descriptor",
+   "priority": -1
+  }
+ ]
+}

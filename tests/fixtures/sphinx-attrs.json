@@ -1,0 +1,1123 @@
+{
+ "project": "attrs",
+ "version": "26.1",
+ "entries": [
+  {
+   "name": "attr",
+   "type": "py:module",
+   "location": "api-attr.html#module-attr",
+   "priority": 0
+  },
+  {
+   "name": "attr.Attribute",
+   "type": "py:class",
+   "location": "api-attr.html#attr.Attribute",
+   "priority": 1
+  },
+  {
+   "name": "attr.NOTHING",
+   "type": "py:data",
+   "location": "api-attr.html#attr.NOTHING",
+   "priority": 1
+  },
+  {
+   "name": "attr.VersionInfo",
+   "type": "py:class",
+   "location": "api-attr.html#attr.VersionInfo",
+   "priority": 1
+  },
+  {
+   "name": "attr._make.Attribute",
+   "type": "py:class",
+   "location": "api.html#attrs.Attribute",
+   "priority": -1
+  },
+  {
+   "name": "attr._make.ClassProps",
+   "type": "py:class",
+   "location": "api.html#attrs.ClassProps",
+   "priority": -1
+  },
+  {
+   "name": "attr._make.ClassProps.Hashability",
+   "type": "py:class",
+   "location": "api.html#attrs.ClassProps.Hashability",
+   "priority": -1
+  },
+  {
+   "name": "attr._make.ClassProps.KeywordOnly",
+   "type": "py:class",
+   "location": "api.html#attrs.ClassProps.KeywordOnly",
+   "priority": -1
+  },
+  {
+   "name": "attr._make.Converter",
+   "type": "py:class",
+   "location": "api.html#attrs.Converter",
+   "priority": -1
+  },
+  {
+   "name": "attr._make.Factory",
+   "type": "py:class",
+   "location": "api.html#attrs.Factory",
+   "priority": -1
+  },
+  {
+   "name": "attr._version_info.VersionInfo",
+   "type": "py:class",
+   "location": "api-attr.html#attr.VersionInfo",
+   "priority": -1
+  },
+  {
+   "name": "attr.asdict",
+   "type": "py:function",
+   "location": "api-attr.html#attr.asdict",
+   "priority": 1
+  },
+  {
+   "name": "attr.assoc",
+   "type": "py:function",
+   "location": "api-attr.html#attr.assoc",
+   "priority": 1
+  },
+  {
+   "name": "attr.astuple",
+   "type": "py:function",
+   "location": "api-attr.html#attr.astuple",
+   "priority": 1
+  },
+  {
+   "name": "attr.attrs",
+   "type": "py:function",
+   "location": "api-attr.html#attr.attrs",
+   "priority": 1
+  },
+  {
+   "name": "attr.cmp_using",
+   "type": "py:function",
+   "location": "api-attr.html#attr.cmp_using",
+   "priority": 1
+  },
+  {
+   "name": "attr.converters",
+   "type": "py:module",
+   "location": "api-attr.html#module-attr.converters",
+   "priority": 0
+  },
+  {
+   "name": "attr.define",
+   "type": "py:function",
+   "location": "api-attr.html#attr.define",
+   "priority": 1
+  },
+  {
+   "name": "attr.evolve",
+   "type": "py:function",
+   "location": "api-attr.html#attr.evolve",
+   "priority": 1
+  },
+  {
+   "name": "attr.exceptions",
+   "type": "py:module",
+   "location": "api-attr.html#module-attr.exceptions",
+   "priority": 0
+  },
+  {
+   "name": "attr.exceptions.AttrsAttributeNotFoundError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.AttrsAttributeNotFoundError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.DefaultAlreadySetError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.DefaultAlreadySetError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.FrozenAttributeError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.FrozenAttributeError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.FrozenError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.FrozenError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.FrozenInstanceError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.FrozenInstanceError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.NotAnAttrsClassError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.NotAnAttrsClassError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.NotCallableError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.NotCallableError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.PythonTooOldError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.PythonTooOldError",
+   "priority": -1
+  },
+  {
+   "name": "attr.exceptions.UnannotatedAttributeError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.UnannotatedAttributeError",
+   "priority": -1
+  },
+  {
+   "name": "attr.field",
+   "type": "py:function",
+   "location": "api-attr.html#attr.field",
+   "priority": 1
+  },
+  {
+   "name": "attr.fields",
+   "type": "py:function",
+   "location": "api-attr.html#attr.fields",
+   "priority": 1
+  },
+  {
+   "name": "attr.fields_dict",
+   "type": "py:function",
+   "location": "api-attr.html#attr.fields_dict",
+   "priority": 1
+  },
+  {
+   "name": "attr.filters",
+   "type": "py:module",
+   "location": "api-attr.html#module-attr.filters",
+   "priority": 0
+  },
+  {
+   "name": "attr.filters.exclude",
+   "type": "py:function",
+   "location": "api-attr.html#attr.filters.exclude",
+   "priority": 1
+  },
+  {
+   "name": "attr.filters.include",
+   "type": "py:function",
+   "location": "api-attr.html#attr.filters.include",
+   "priority": 1
+  },
+  {
+   "name": "attr.frozen",
+   "type": "py:function",
+   "location": "api-attr.html#attr.frozen",
+   "priority": 1
+  },
+  {
+   "name": "attr.get_run_validators",
+   "type": "py:function",
+   "location": "api-attr.html#attr.get_run_validators",
+   "priority": 1
+  },
+  {
+   "name": "attr.has",
+   "type": "py:function",
+   "location": "api-attr.html#attr.has",
+   "priority": 1
+  },
+  {
+   "name": "attr.ib",
+   "type": "py:function",
+   "location": "api-attr.html#attr.ib",
+   "priority": 1
+  },
+  {
+   "name": "attr.make_class",
+   "type": "py:function",
+   "location": "api-attr.html#attr.make_class",
+   "priority": 1
+  },
+  {
+   "name": "attr.mutable",
+   "type": "py:function",
+   "location": "api-attr.html#attr.mutable",
+   "priority": 1
+  },
+  {
+   "name": "attr.resolve_types",
+   "type": "py:function",
+   "location": "api-attr.html#attr.resolve_types",
+   "priority": 1
+  },
+  {
+   "name": "attr.s",
+   "type": "py:function",
+   "location": "api-attr.html#attr.s",
+   "priority": 1
+  },
+  {
+   "name": "attr.set_run_validators",
+   "type": "py:function",
+   "location": "api-attr.html#attr.set_run_validators",
+   "priority": 1
+  },
+  {
+   "name": "attr.setters",
+   "type": "py:module",
+   "location": "api-attr.html#module-attr.setters",
+   "priority": 0
+  },
+  {
+   "name": "attr.validate",
+   "type": "py:function",
+   "location": "api-attr.html#attr.validate",
+   "priority": 1
+  },
+  {
+   "name": "attr.validators",
+   "type": "py:module",
+   "location": "api-attr.html#module-attr.validators",
+   "priority": 0
+  },
+  {
+   "name": "attrs",
+   "type": "py:module",
+   "location": "api.html#module-attrs",
+   "priority": 0
+  },
+  {
+   "name": "attrs.Attribute",
+   "type": "py:class",
+   "location": "api.html#attrs.Attribute",
+   "priority": 1
+  },
+  {
+   "name": "attrs.Attribute.evolve",
+   "type": "py:method",
+   "location": "api.html#attrs.Attribute.evolve",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps",
+   "type": "py:class",
+   "location": "api.html#attrs.ClassProps",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.Hashability",
+   "type": "py:class",
+   "location": "api.html#attrs.ClassProps.Hashability",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.Hashability.HASHABLE",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.Hashability.HASHABLE",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.Hashability.HASHABLE_CACHED",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.Hashability.HASHABLE_CACHED",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.Hashability.LEAVE_ALONE",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.Hashability.LEAVE_ALONE",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.Hashability.UNHASHABLE",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.Hashability.UNHASHABLE",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.KeywordOnly",
+   "type": "py:class",
+   "location": "api.html#attrs.ClassProps.KeywordOnly",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.KeywordOnly.FORCE",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.KeywordOnly.FORCE",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.KeywordOnly.NO",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.KeywordOnly.NO",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.KeywordOnly.YES",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.KeywordOnly.YES",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_eq",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_eq",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_init",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_init",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_match_args",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_match_args",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_ordering",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_ordering",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_pickling",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_pickling",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_repr",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_repr",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.added_str",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.added_str",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.collected_fields_by_mro",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.collected_fields_by_mro",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.field_transformer",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.field_transformer",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.has_weakref_slot",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.has_weakref_slot",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.hashability",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.hashability",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.is_exception",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.is_exception",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.is_frozen",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.is_frozen",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.is_slotted",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.is_slotted",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.kw_only",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.kw_only",
+   "priority": 1
+  },
+  {
+   "name": "attrs.ClassProps.on_setattr_hook",
+   "type": "py:attribute",
+   "location": "api.html#attrs.ClassProps.on_setattr_hook",
+   "priority": 1
+  },
+  {
+   "name": "attrs.Converter",
+   "type": "py:class",
+   "location": "api.html#attrs.Converter",
+   "priority": 1
+  },
+  {
+   "name": "attrs.Factory",
+   "type": "py:class",
+   "location": "api.html#attrs.Factory",
+   "priority": 1
+  },
+  {
+   "name": "attrs.NOTHING",
+   "type": "py:data",
+   "location": "api.html#attrs.NOTHING",
+   "priority": 1
+  },
+  {
+   "name": "attrs.asdict",
+   "type": "py:function",
+   "location": "api.html#attrs.asdict",
+   "priority": 1
+  },
+  {
+   "name": "attrs.astuple",
+   "type": "py:function",
+   "location": "api.html#attrs.astuple",
+   "priority": 1
+  },
+  {
+   "name": "attrs.cmp_using",
+   "type": "py:function",
+   "location": "api.html#attrs.cmp_using",
+   "priority": 1
+  },
+  {
+   "name": "attrs.converters",
+   "type": "py:module",
+   "location": "api.html#module-attrs.converters",
+   "priority": 0
+  },
+  {
+   "name": "attrs.converters.default_if_none",
+   "type": "py:function",
+   "location": "api.html#attrs.converters.default_if_none",
+   "priority": 1
+  },
+  {
+   "name": "attrs.converters.optional",
+   "type": "py:function",
+   "location": "api.html#attrs.converters.optional",
+   "priority": 1
+  },
+  {
+   "name": "attrs.converters.pipe",
+   "type": "py:function",
+   "location": "api.html#attrs.converters.pipe",
+   "priority": 1
+  },
+  {
+   "name": "attrs.converters.to_bool",
+   "type": "py:function",
+   "location": "api.html#attrs.converters.to_bool",
+   "priority": 1
+  },
+  {
+   "name": "attrs.define",
+   "type": "py:function",
+   "location": "api.html#attrs.define",
+   "priority": 1
+  },
+  {
+   "name": "attrs.evolve",
+   "type": "py:function",
+   "location": "api.html#attrs.evolve",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions",
+   "type": "py:module",
+   "location": "api.html#module-attrs.exceptions",
+   "priority": 0
+  },
+  {
+   "name": "attrs.exceptions.AttrsAttributeNotFoundError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.AttrsAttributeNotFoundError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.DefaultAlreadySetError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.DefaultAlreadySetError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.FrozenAttributeError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.FrozenAttributeError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.FrozenError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.FrozenError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.FrozenInstanceError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.FrozenInstanceError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.NotAnAttrsClassError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.NotAnAttrsClassError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.NotCallableError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.NotCallableError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.PythonTooOldError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.PythonTooOldError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.exceptions.UnannotatedAttributeError",
+   "type": "py:exception",
+   "location": "api.html#attrs.exceptions.UnannotatedAttributeError",
+   "priority": 1
+  },
+  {
+   "name": "attrs.field",
+   "type": "py:function",
+   "location": "api.html#attrs.field",
+   "priority": 1
+  },
+  {
+   "name": "attrs.fields",
+   "type": "py:function",
+   "location": "api.html#attrs.fields",
+   "priority": 1
+  },
+  {
+   "name": "attrs.fields_dict",
+   "type": "py:function",
+   "location": "api.html#attrs.fields_dict",
+   "priority": 1
+  },
+  {
+   "name": "attrs.filters",
+   "type": "py:module",
+   "location": "api.html#module-attrs.filters",
+   "priority": 0
+  },
+  {
+   "name": "attrs.filters.exclude",
+   "type": "py:function",
+   "location": "api.html#attrs.filters.exclude",
+   "priority": 1
+  },
+  {
+   "name": "attrs.filters.include",
+   "type": "py:function",
+   "location": "api.html#attrs.filters.include",
+   "priority": 1
+  },
+  {
+   "name": "attrs.frozen",
+   "type": "py:function",
+   "location": "api.html#attrs.frozen",
+   "priority": 1
+  },
+  {
+   "name": "attrs.has",
+   "type": "py:function",
+   "location": "api.html#attrs.has",
+   "priority": 1
+  },
+  {
+   "name": "attrs.inspect",
+   "type": "py:function",
+   "location": "api.html#attrs.inspect",
+   "priority": 1
+  },
+  {
+   "name": "attrs.make_class",
+   "type": "py:function",
+   "location": "api.html#attrs.make_class",
+   "priority": 1
+  },
+  {
+   "name": "attrs.mutable",
+   "type": "py:function",
+   "location": "api.html#attrs.mutable",
+   "priority": 1
+  },
+  {
+   "name": "attrs.resolve_types",
+   "type": "py:function",
+   "location": "api.html#attrs.resolve_types",
+   "priority": 1
+  },
+  {
+   "name": "attrs.setters",
+   "type": "py:module",
+   "location": "api.html#module-attrs.setters",
+   "priority": 0
+  },
+  {
+   "name": "attrs.setters.NO_OP",
+   "type": "py:data",
+   "location": "api.html#attrs.setters.NO_OP",
+   "priority": 1
+  },
+  {
+   "name": "attrs.setters.convert",
+   "type": "py:function",
+   "location": "api.html#attrs.setters.convert",
+   "priority": 1
+  },
+  {
+   "name": "attrs.setters.frozen",
+   "type": "py:function",
+   "location": "api.html#attrs.setters.frozen",
+   "priority": 1
+  },
+  {
+   "name": "attrs.setters.pipe",
+   "type": "py:function",
+   "location": "api.html#attrs.setters.pipe",
+   "priority": 1
+  },
+  {
+   "name": "attrs.setters.validate",
+   "type": "py:function",
+   "location": "api.html#attrs.setters.validate",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validate",
+   "type": "py:function",
+   "location": "api.html#attrs.validate",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators",
+   "type": "py:module",
+   "location": "api.html#module-attrs.validators",
+   "priority": 0
+  },
+  {
+   "name": "attrs.validators.and_",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.and_",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.deep_iterable",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.deep_iterable",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.deep_mapping",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.deep_mapping",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.disabled",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.disabled",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.ge",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.ge",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.get_disabled",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.get_disabled",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.gt",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.gt",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.in_",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.in_",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.instance_of",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.instance_of",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.is_callable",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.is_callable",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.le",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.le",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.lt",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.lt",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.matches_re",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.matches_re",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.max_len",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.max_len",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.min_len",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.min_len",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.not_",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.not_",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.optional",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.optional",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.or_",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.or_",
+   "priority": 1
+  },
+  {
+   "name": "attrs.validators.set_disabled",
+   "type": "py:function",
+   "location": "api.html#attrs.validators.set_disabled",
+   "priority": 1
+  },
+  {
+   "name": "api",
+   "type": "std:doc",
+   "location": "api.html",
+   "display": "API Reference",
+   "priority": -1
+  },
+  {
+   "name": "api-attr",
+   "type": "std:doc",
+   "location": "api-attr.html",
+   "display": "API Reference for the attr Namespace",
+   "priority": -1
+  },
+  {
+   "name": "api-validators",
+   "type": "std:label",
+   "location": "api.html#api-validators",
+   "display": "Validators",
+   "priority": -1
+  },
+  {
+   "name": "api_setters",
+   "type": "std:label",
+   "location": "api.html#api-setters",
+   "display": "Setters",
+   "priority": -1
+  },
+  {
+   "name": "asdict",
+   "type": "std:label",
+   "location": "examples.html#asdict",
+   "display": "Converting to Collections Types",
+   "priority": -1
+  },
+  {
+   "name": "attribute",
+   "type": "std:term",
+   "location": "glossary.html#term-attribute",
+   "priority": -1
+  },
+  {
+   "name": "changelog",
+   "type": "std:doc",
+   "location": "changelog.html",
+   "display": "Changelog",
+   "priority": -1
+  },
+  {
+   "name": "comparison",
+   "type": "std:doc",
+   "location": "comparison.html",
+   "display": "Comparison",
+   "priority": -1
+  },
+  {
+   "name": "converters",
+   "type": "std:label",
+   "location": "init.html#converters",
+   "display": "Converters",
+   "priority": -1
+  },
+  {
+   "name": "custom-comparison",
+   "type": "std:label",
+   "location": "comparison.html#custom-comparison",
+   "display": "Customization",
+   "priority": -1
+  },
+  {
+   "name": "defaults",
+   "type": "std:label",
+   "location": "init.html#defaults",
+   "display": "Defaults",
+   "priority": -1
+  },
+  {
+   "name": "dict classes",
+   "type": "std:term",
+   "location": "glossary.html#term-dict-classes",
+   "priority": -1
+  },
+  {
+   "name": "dunder methods",
+   "type": "std:term",
+   "location": "glossary.html#term-dunder-methods",
+   "priority": -1
+  },
+  {
+   "name": "examples",
+   "type": "std:doc",
+   "location": "examples.html",
+   "display": "attrs by Example",
+   "priority": -1
+  },
+  {
+   "name": "examples-validators",
+   "type": "std:label",
+   "location": "examples.html#examples-validators",
+   "display": "Validators",
+   "priority": -1
+  },
+  {
+   "name": "extending",
+   "type": "std:doc",
+   "location": "extending.html",
+   "display": "Extending",
+   "priority": -1
+  },
+  {
+   "name": "extending-metadata",
+   "type": "std:label",
+   "location": "extending.html#extending-metadata",
+   "display": "Metadata",
+   "priority": -1
+  },
+  {
+   "name": "field",
+   "type": "std:term",
+   "location": "glossary.html#term-field",
+   "priority": -1
+  },
+  {
+   "name": "genindex",
+   "type": "std:label",
+   "location": "genindex.html",
+   "display": "Index",
+   "priority": -1
+  },
+  {
+   "name": "glossary",
+   "type": "std:doc",
+   "location": "glossary.html",
+   "display": "Glossary",
+   "priority": -1
+  },
+  {
+   "name": "hashing",
+   "type": "std:doc",
+   "location": "hashing.html",
+   "display": "Hashing",
+   "priority": -1
+  },
+  {
+   "name": "helpers",
+   "type": "std:label",
+   "location": "api.html#helpers",
+   "display": "Helpers",
+   "priority": -1
+  },
+  {
+   "name": "how",
+   "type": "std:label",
+   "location": "how-does-it-work.html#how",
+   "display": "How Does It Work?",
+   "priority": -1
+  },
+  {
+   "name": "how-does-it-work",
+   "type": "std:doc",
+   "location": "how-does-it-work.html",
+   "display": "How Does It Work?",
+   "priority": -1
+  },
+  {
+   "name": "how-frozen",
+   "type": "std:label",
+   "location": "how-does-it-work.html#how-frozen",
+   "display": "Immutability",
+   "priority": -1
+  },
+  {
+   "name": "how-slotted-cached_property",
+   "type": "std:label",
+   "location": "how-does-it-work.html#how-slotted-cached-property",
+   "display": "Cached Properties on Slotted Classes",
+   "priority": -1
+  },
+  {
+   "name": "index",
+   "type": "std:doc",
+   "location": "index.html",
+   "display": "attrs: Classes Without Boilerplate",
+   "priority": -1
+  },
+  {
+   "name": "init",
+   "type": "std:doc",
+   "location": "init.html",
+   "display": "Initialization",
+   "priority": -1
+  },
+  {
+   "name": "init-subclass",
+   "type": "std:label",
+   "location": "init.html#init-subclass",
+   "display": "attrs and __init_subclass__",
+   "priority": -1
+  },
+  {
+   "name": "license",
+   "type": "std:doc",
+   "location": "license.html",
+   "display": "License and Credits",
+   "priority": -1
+  },
+  {
+   "name": "metadata",
+   "type": "std:label",
+   "location": "examples.html#metadata",
+   "display": "Metadata",
+   "priority": -1
+  },
+  {
+   "name": "modindex",
+   "type": "std:label",
+   "location": "py-modindex.html",
+   "display": "Module Index",
+   "priority": -1
+  },
+  {
+   "name": "names",
+   "type": "std:doc",
+   "location": "names.html",
+   "display": "On The Core API Names",
+   "priority": -1
+  },
+  {
+   "name": "overview",
+   "type": "std:doc",
+   "location": "overview.html",
+   "display": "Overview",
+   "priority": -1
+  },
+  {
+   "name": "private-attributes",
+   "type": "std:label",
+   "location": "init.html#private-attributes",
+   "display": "Private Attributes and Aliases",
+   "priority": -1
+  },
+  {
+   "name": "py-modindex",
+   "type": "std:label",
+   "location": "py-modindex.html",
+   "display": "Python Module Index",
+   "priority": -1
+  },
+  {
+   "name": "search",
+   "type": "std:label",
+   "location": "search.html",
+   "display": "Search Page",
+   "priority": -1
+  },
+  {
+   "name": "slotted classes",
+   "type": "std:term",
+   "location": "glossary.html#term-slotted-classes",
+   "priority": -1
+  },
+  {
+   "name": "transform-fields",
+   "type": "std:label",
+   "location": "extending.html#transform-fields",
+   "display": "Automatic Field Transformation and Modification",
+   "priority": -1
+  },
+  {
+   "name": "types",
+   "type": "std:doc",
+   "location": "types.html",
+   "display": "Type Annotations",
+   "priority": -1
+  },
+  {
+   "name": "validators",
+   "type": "std:label",
+   "location": "init.html#validators",
+   "display": "Validators",
+   "priority": -1
+  },
+  {
+   "name": "why",
+   "type": "std:doc",
+   "location": "why.html",
+   "display": "Why not…",
+   "priority": -1
+  }
+ ]
+}
