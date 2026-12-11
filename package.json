@@ -45,8 +45,7 @@
     "build": "bun run clean && bun run copy:version && bun run build:esm && bun run build:cli",
     "changeset": "changeset",
     "version": "changeset version && bun install",
-    "release": "bun run build && changeset publish",
-    "publish": "bun run build && bun test && changeset publish && git push --follow-tags"
+    "release": "bun run build && changeset publish"
   },
   "bugs": {
     "url": "https://github.com/continuous-foundation/intersphinx/issues"
