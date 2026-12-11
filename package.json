@@ -1,6 +1,6 @@
 {
   "name": "intersphinx",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "license": "MIT",
   "description": "Read and write Sphinx objects.inv inventories, in Node, Bun, Deno or the browser",
   "author": "Rowan Cockett <rowan@continuousfoundation.org>",
